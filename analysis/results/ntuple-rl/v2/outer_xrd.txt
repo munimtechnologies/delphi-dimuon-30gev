@@ -1,0 +1,55 @@
+outer view of /data/delphi-al9/rootfs (before entry)
+lrwxrwxrwx  1 root root        23 Nov 23 11:18 libXrdAppUtils.so.2 -> libXrdAppUtils.so.2.0.0
+-rwxr-xr-x  1 root root     74608 Aug 14 15:28 libXrdAppUtils.so.2.0.0
+-rwxr-xr-x  1 root root     15608 Aug 14 15:28 libXrdCksCalczcrc32-5.so
+lrwxrwxrwx  1 root root        17 Nov 23 11:18 libXrdCl.so.3 -> libXrdCl.so.3.0.0
+-rwxr-xr-x  1 root root   2570880 Aug 14 15:28 libXrdCl.so.3.0.0
+-rwxr-xr-x  1 root root     40888 Aug 14 15:28 libXrdClProxyPlugin-5.so
+-rwxr-xr-x  1 root root     95480 Aug 14 15:28 libXrdClRecorder-5.so
+lrwxrwxrwx  1 root root        21 Nov 23 11:18 libXrdCrypto.so.2 -> libXrdCrypto.so.2.0.0
+-rwxr-xr-x  1 root root    106488 Aug 14 15:28 libXrdCrypto.so.2.0.0
+lrwxrwxrwx  1 root root        25 Nov 23 11:18 libXrdCryptoLite.so.2 -> libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x  1 root root     19576 Aug 14 15:28 libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x  1 root root    205424 Aug 14 15:28 libXrdCryptossl-5.so
+lrwxrwxrwx  1 root root        17 Nov 23 11:18 libXrdEc.so.1 -> libXrdEc.so.1.0.0
+-rwxr-xr-x  1 root root    494496 Aug 14 15:28 libXrdEc.so.1.0.0
+lrwxrwxrwx  1 root root        18 Nov 23 11:18 libXrdFfs.so.3 -> libXrdFfs.so.3.0.0
+-rwxr-xr-x  1 root root     65328 Aug 14 15:28 libXrdFfs.so.3.0.0
+lrwxrwxrwx  1 root root        19 Nov 23 11:20 libXrdMqClient.so -> libXrdMqClient.so.5
+lrwxrwxrwx  1 root root        24 Nov 23 11:20 libXrdMqClient.so.5 -> libXrdMqClient.so.5.1.27
+-rwxr-xr-x  1 root root  18501792 Aug  7  2023 libXrdMqClient.so.5.1.27
+lrwxrwxrwx  1 root root        20 Nov 23 11:18 libXrdPosix.so.3 -> libXrdPosix.so.3.0.0
+-rwxr-xr-x  1 root root    178184 Aug 14 15:28 libXrdPosix.so.3.0.0
+lrwxrwxrwx  1 root root        23 Nov 23 11:18 libXrdPosixPreload.so -> libXrdPosixPreload.so.2
+lrwxrwxrwx  1 root root        27 Nov 23 11:18 libXrdPosixPreload.so.2 -> libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x  1 root root     74224 Aug 14 15:28 libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x  1 root root     78296 Aug 14 15:28 libXrdSec-5.so
+-rwxr-xr-x  1 root root     23928 Aug 14 15:28 libXrdSecProt-5.so
+-rwxr-xr-x  1 root root    198088 Aug 14 15:28 libXrdSecgsi-5.so
+-rwxr-xr-x  1 root root     24008 Aug 14 15:28 libXrdSecgsiAUTHZVO-5.so
+-rwxr-xr-x  1 root root     23816 Aug 14 15:28 libXrdSecgsiGMAPDN-5.so
+-rwxr-xr-x  1 root root     48600 Aug 14 15:28 libXrdSeckrb5-5.so
+-rwxr-xr-x  1 root root    127048 Aug 14 15:28 libXrdSecpwd-5.so
+-rwxr-xr-x  1 root root     44520 Aug 14 15:28 libXrdSecsss-5.so
+-rwxr-xr-x  1 root root     19736 Aug 14 15:28 libXrdSecunix-5.so
+-rwxr-xr-x  1 root root     36416 Aug 14 15:28 libXrdSecztn-5.so
+lrwxrwxrwx  1 root root        21 Nov 23 11:18 libXrdSsiLib.so.2 -> libXrdSsiLib.so.2.0.0
+-rwxr-xr-x  1 root root    124104 Aug 14 15:28 libXrdSsiLib.so.2.0.0
+lrwxrwxrwx  1 root root        23 Nov 23 11:18 libXrdSsiShMap.so.2 -> libXrdSsiShMap.so.2.0.0
+-rwxr-xr-x  1 root root     40304 Aug 14 15:28 libXrdSsiShMap.so.2.0.0
+lrwxrwxrwx  1 root root        20 Nov 23 11:18 libXrdUtils.so.3 -> libXrdUtils.so.3.0.0
+-rwxr-xr-x  1 root root   1188720 Aug 14 15:28 libXrdUtils.so.3.0.0
+lrwxrwxrwx  1 root root        18 Nov 23 11:18 libXrdXml.so.3 -> libXrdXml.so.3.0.0
+-rwxr-xr-x  1 root root     36312 Aug 14 15:28 libXrdXml.so.3.0.0
+--- find libXrdPosix*
+/data/delphi-al9/rootfs/usr/lib64/libXrdPosixPreload.so.2
+/data/delphi-al9/rootfs/usr/lib64/libXrdPosix.so.3.0.0
+/data/delphi-al9/rootfs/usr/lib64/libXrdPosixPreload.so.2.0.0
+/data/delphi-al9/rootfs/usr/lib64/libXrdPosixPreload.so
+/data/delphi-al9/rootfs/usr/lib64/libXrdPosix.so.3
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosixPreload.so.2
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosix.so.3.0.0
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosixPreload.so.2.0.0
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosixPreload.so
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosix.so.3
+/data/delphi-al9/rootfs/opt/eos/xrootd/lib64/libXrdPosix.so

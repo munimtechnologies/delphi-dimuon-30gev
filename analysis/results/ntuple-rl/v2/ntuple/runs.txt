@@ -1,0 +1,10 @@
+data Y13709.1.al rc=0 events=10 particle_lines=41 xrdcp_s=9 run_s=5
+data Y13709.41.al rc=0 events=10 particle_lines=109 xrdcp_s=7 run_s=1
+data Y13709.81.al rc=0 events=10 particle_lines=73 xrdcp_s=8 run_s=1
+data Y13709.121.al rc=0 events=10 particle_lines=37 xrdcp_s=6 run_s=1
+data Y13709.161.al rc=0 events=10 particle_lines=49 xrdcp_s=7 run_s=1
+data Y13709.201.al rc=0 events=10 particle_lines=2 xrdcp_s=7 run_s=1
+mc kk2f4146_qqpy_91.25_10000.sdst rc=0 events=10 particle_lines=0 xrdcp_s=7 run_s=0
+mc kk2f4146_qqpy_91.25_10020.sdst rc=0 events=10 particle_lines=41 xrdcp_s=8 run_s=0
+mc kk2f4146_qqpy_91.25_10040.sdst rc=0 events=10 particle_lines=128 xrdcp_s=8 run_s=0
+mc kk2f4146_qqpy_91.25_10061.sdst rc=0 events=10 particle_lines=111 xrdcp_s=8 run_s=1
