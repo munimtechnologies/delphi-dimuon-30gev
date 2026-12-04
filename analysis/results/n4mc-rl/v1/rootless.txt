@@ -1,0 +1,522 @@
+delphi-rootless 0.1.1 IMAGE=gitlab-registry.cern.ch/delphi/deployment/delphi/al9_64_xrd:latest CACHE=/data INNER=/work/inner_n4mc.sh
+
+==== 06:12:26 host
+uid=0(root) gid=0(root) groups=0(root)
+Linux b88d83a0d1c2 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+8
+               total        used        free      shared  buff/cache   available
+Mem:            7943         921        5635           4        1572        7022
+Swap:           2048           0        2048
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  140G  816G  15% /
+overlay        1007G  140G  816G  15% /
+/dev/sdd       1007G  140G  816G  15% /data
+CapEff:	00000000000005fb
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+
+==== 06:12:26 1. pull and unpack the image
+OCIPULL: ok=True reused=True layers=0 seconds=2.9 stats=null error=
+9.5G	/data/delphi-al9/rootfs
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+ID="almalinux"
+delphi user id in image: 1000:1000
+/dev/sdd       1007G  140G  816G  15% /data
+
+==== 06:12:36 2. find proot binaries
+system proot: /usr/bin/proot
+  apt Version: 5.1.0-1.3+b1
+static proot sha256 db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0 (release SHA256SUMS: db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0)
+  |__|  |__|__\_____/\_____/\____| v5.5.0-25dc6a31
+static proot: /tmp/proot_static
+
+==== 06:12:37 3. try each way in (bash runs AND statx is translated)
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/colorzgrep.csh': No such file or directory
+ls: cannot access '/etc/profile.d/gawk.sh': No such file or directory
+ls: cannot access '/etc/profile.d/delphi.sh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+METHOD: proot_apt rc=0 inside=yes statx=no in 1 s
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/colorzgrep.csh': No such file or directory
+ls: cannot access '/etc/profile.d/gawk.sh': No such file or directory
+ls: cannot access '/etc/profile.d/delphi.sh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+METHOD: proot_apt_noseccomp rc=0 inside=yes statx=no in 0 s
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+STATX_OK
+total 92
+drwxr-xr-x  2 root root 4096 Dec  3 23:36 .
+drwxr-xr-x 77 root root 4096 Dec  3 23:36 ..
+-rw-r--r--  1 root root  196 Jan 31  2022 colorgrep.csh
+METHOD: proot_static rc=0 inside=yes statx=yes in 0 s
+method: proot_static statx=PASS
+
+==== 06:12:38 4. DELPHI environment: which user id gives the DELPHI tools
+  dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib
+  cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib
+  nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy
+  uid=1000 user=delphi HOME=/home/delphi source=login
+  CERN=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern
+  CERNLIB_XROOTD=ON
+  CERN_LEVEL=pro
+  CERN_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/lib
+  CERN_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/src/car
+  CERN_ROOT=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro
+  DELPHI=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826
+  DELPHI_BATCAVE=/delphi/pdl
+  DELPHI_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+  DELPHI_BLKD=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/blkd
+  DELPHI_CRA=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+  DELPHI_DAT=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/dat
+  DELPHI_DATA_ROOT=/eos/opendata/delphi
+  DELPHI_DDB=/eos/opendata/delphi/condition-data
+  DELPHI_DDB_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb/bin
+  DELPHI_DDB_DIR=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb
+  DELPHI_ENV_SOURCE=login
+  DELPHI_INSTALL_DIR=/delphi
+  DELPHI_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/lib
+  DELPHI_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+  DELPHI_PATH=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+  DELPHI_RELEASE=latest
+  DELPHI_XRD=_xrd
+  DELPHI_ZIP=on
+  FCOMP=gfortran
+  FFLAGS= -g -O0 -fPIC -finit-local-zero -fno-second-underscore -fno-backslash -fno-automatic -fno-f2c -std=legacy -fno-align-commons -Wtabs -Wno-conversion -Wline-truncation -Warray-bounds -Wno-align-commons -Wno-argument-mismatch -no-pie -fcommon -fno-aggressive-loop-optimizations -fstack-protector  -mfpmath=387 -fallow-invalid-boz -fallow-argument-mismatch 
+DELPHIENV: env=PASS id=1000:1000 method=proot_static dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy 
+
+==== 06:12:39 5. DELPHI profile scripts (diagnosis)
+11597 /out/rootless/delphi_profile.txt
+/eos/opendata/delphi/collision-data
+/eos/opendata/delphi/condition-data
+/eos/opendata/delphi/documentation
+/eos/opendata/delphi/logbooks
+/eos/opendata/delphi/raw-data
+/eos/opendata/delphi/simulated-data
+/eos/opendata/delphi/upload
+xrdfs inside: PASS in 4 s
+
+==== 06:12:44 6. run /work/inner_n4mc.sh inside (proot_static, id 1000:1000)
+XRDFIX: XrdCl versioned-default-dir -> /tmp/mv2xrd/libXrdCl.so copied from /usr/lib64/libXrdCl.so.3.0.0
+XRDFIX: XrdPosix versioned-default-dir -> /tmp/mv2xrd/libXrdPosix.so copied from /usr/lib64/libXrdPosix.so.3.0.0
+XRDFIX: XrdPosixPreload unversioned-present -> /tmp/mv2xrd/libXrdPosixPreload.so copied from /usr/lib64/libXrdPosixPreload.so.2.0.0
+XRDFIX: XrdUtils versioned-default-dir -> /tmp/mv2xrd/libXrdUtils.so copied from /usr/lib64/libXrdUtils.so.3.0.0
+XRDFIX: version=0.1.0 result=READY names=XrdCl,XrdPosix,XrdPosixPreload,XrdUtils
+N4SRC: record=81309 dir=Y13734 listed=182 pos=155 next=Y13734.156.al
+EVCAP_HOOK: inserted after the USER02 swap (108)
+DATA_DIRS='Y13734' DATA_STRIDE=1 DATA_START=155 NDATA=2 MC_VERSION='' MC_STRIDE=20 MC_START=1 NMC=0 SLICE=n4mc PERIOD=''
+
+==== 06:12:54 environment
+uid=1000(delphi) gid=1000(delphi) groups=1000(delphi),0(root)
+FCOMP=gfortran DELPHI_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car PLINAM=Linux
+nypatchy  /delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy
+dellib    /delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib
+cernlib   /delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib
+xrdcp     /usr/bin/xrdcp
+xrdfs     /usr/bin/xrdfs
+gfortran  /usr/bin/gfortran
+python3   /usr/bin/python3
+
+==== 06:12:59 locate the dump example
+example dir: /home/delphi/examples/dump
+total 316
+drwxr-xr-x  2 delphi delphi   4096 Dec  3 23:36 .
+drwxr-xr-x 10 delphi delphi   4096 Dec  3 23:36 ..
+-rw-r--r--  1 delphi delphi     68 Oct 17 11:35 PDLINPUT
+-rw-r--r--  1 delphi delphi    362 Oct 17 11:35 README.md
+-rw-r--r--  1 delphi delphi 288502 Oct 17 11:35 dump.car
+-rw-r--r--  1 delphi delphi   4824 Oct 17 11:35 dump.cra
+-rwxr-xr-x  1 delphi delphi    767 Oct 17 11:35 dump.csh
+-rwxr-xr-x  1 delphi delphi    782 Oct 17 11:35 dump.sh
+C SPDX-FileCopyrightText: 1986-2024 Members of the DELPHI collaboration
+C
+C SPDX-License-Identifier: GPL-3.0-or-later
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                                                      %
+%         Machine independent cradle to create SKELANA library         %
+%                                                                      %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
++OPTION VERbose
++USE, ${PLINAM}.
+%
++USE, IBMVM, IF = CERNVM.
++USE, VMS  , IF = ALPHAVMS, VAXVMS.
++USE, UNIX , IF = ALPHAOSF, DECS, HPUX, IBMRT, LINUX, DARWIN.
+%
++EXE.
++PARAM, CLASH, N=1.
++OPT, MAPASM, UREF, LOST, BIGUSE.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   Get all the KEEP's needed for SKELANA
+%
+% PHDST CDE's
++USE,P=PHDSTCDE.
++PAM,11,T=A,C, R=PHDSTCDE, IF=IBMVM.              PHDSTXX CARDS F
++PAM,11,T=A,C, R=PHDSTCDE, IF=VMS.     DELPHI_PAM:PHDSTXX.CAR
++PAM,11,T=A,C, R=PHDSTCDE, IF=UNIX.  (DELPHI_PAM)/phdstxx.car
+%
+% DELPHI standard CDE's
++USE,P=STDCDES.
++PAM,11,T=A,C, R=STDCDES,  IF=IBMVM.              STDCDES CARDS E
++PAM,11,T=A,C, R=STDCDES,  IF=VMS.     DELPHI_PAM:STDCDES.CAR
++PAM,11,T=A,C, R=STDCDES,  IF=UNIX.  (DELPHI_PAM)/stdcdes.car
+%
+% JETSET CDE's
++USE,P=JETCDES.
++PAM,11,T=A,C, R=JETCDES,  IF=IBMVM.              JETSET74 CAR W
++PAM,11,T=A,C, R=JETCDES,  IF=VMS.     DELPHI_PAM:JETSET74.CAR
++PAM,11,T=A,C, R=JETCDES,  IF=UNIX.  (DELPHI_PAM)/jetset74.car
+%
+% VECSUB CDE's
++USE,P=VECDES.
++PAM,11,T=A,C, R=VECDES,   IF=IBMVM.              VECSUB72 CARDS E
++PAM,11,T=A,C, R=VECDES,   IF=VMS.     DELPHI_PAM:VECSUB72.CAR
++PAM,11,T=A,C, R=VECDES,   IF=UNIX.  (DELPHI_PAM)/vecsub72.car
+%
+% MUID CDE's
++USE,P=FMUCDE.
++PAM,11,T=A,C, R=FMUCDE,   IF=IBMVM.              MUFLAG CARDS E
++PAM,11,T=A,C, R=FMUCDE,   IF=VMS.     DELPHI_PAM:MUFLAG.CAR
++PAM,11,T=A,C, R=FMUCDE,   IF=UNIX.  (DELPHI_PAM)/muflag.car
+%
+% HACCOR CDE's
++USE,P=MYCDES.
++PAM,11,T=A,C, R=MYCDES,   IF=IBMVM.              HACCORXX CARDS E
++PAM,11,T=A,C, R=MYCDES,   IF=VMS.     DELPHI_PAM:haccorxx.car
++PAM,11,T=A,C, R=MYCDES,   IF=UNIX.  (DELPHI_PAM)/haccorxx.car
+%
+% ELEPHANT CDE's
++USE,P=ELEPHCDE.
++PAM,11,T=A,C, R=ELEPHCDE, IF=IBMVM.              ELEPHA32 CARDS E
++PAM,11,T=A,C, R=ELEPHCDE, IF=VMS.     DELPHI_PAM:ELEPHA32.CAR
++PAM,11,T=A,C, R=ELEPHCDE, IF=UNIX.  (DELPHI_PAM)/elepha32.car
+%
+% B_TAGGING CDE's
++USE,P=AABTCDE.
++PAM,11,T=A,C, R=AABTCDE,  IF=IBMVM.              AABTAGXX CARDS E
++PAM,11,T=A,C, R=AABTCDE,  IF=VMS.     DELPHI_PAM:AABTAGXX.CAR
++PAM,11,T=A,C, R=AABTCDE,  IF=UNIX.  (DELPHI_PAM)/aabtagxx.car
+%
+% B_TAGGING CDE's
++USE,P=MAMCDE.
++PAM,11,T=A,C, R=MAMCDE,   IF=IBMVM.              MAMMOTH CARDS E
++PAM,11,T=A,C, R=MAMCDE,   IF=VMS.     DELPHI_PAM:MAMMOTH.CAR
++PAM,11,T=A,C, R=MAMCDE,   IF=UNIX.  (DELPHI_PAM)/mammoth.car
+%
+% RICH identification keeps 
++USE,P=PXRIUN,D=RIBCDE.
++PAM,11,T=A,C,             IF=IBMVM.             PXRICH CARDS E  
++PAM,11,T=A,C,             IF=VMS.    DELPHI_PAM:pxrich.car
++PAM,11,T=A,C,             IF=UNIX. (DELPHI_PAM)/pxrich.car
+%
++USE,P=ANA_RIBCDE.
++PAM,11,T=A,C, R=ANA_RIBCDE, IF=IBMVM.             RIBMEAN CARDS E  
++PAM,11,T=A,C, R=ANA_RIBCDE, IF=VMS.    DELPHI_PAM:ribmean.car
++PAM,11,T=A,C, R=ANA_RIBCDE, IF=UNIX. (DELPHI_PAM)/ribmean.car
+%
+%
++USE,P=REMCDE.
++PAM,11,T=A,C,            IF=IBMVM.              REMCLU CARDS E
++PAM,11,T=A,C,            IF=VMS.     DELPHI_PAM:remclu.car
++PAM,11,T=A,C,            IF=UNIX.  (DELPHI_PAM)/remclu.car
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   Define the necessary SKELANA modules/processors  
+%
+%+USE,NOPSHORT.    NO Short DST    information
+%+USE,NOPSFULL.    NO Full  DST    information
+%
+%+USE,NOIFLTRA.    NO Track       information
+%+USE,NOIFLSIM.    NO Simulation  information
+%+USE,NOIFLBSP.    NO Beam Spot   information
+%+USE,NOIFLBTG.    NO Btagging    information
+%+USE,NOIFLEMC.    NO Elm.        calorimetry
+%+USE,NOIFLHAC.    NO Hadron      calorimetry
+%+USE,NOIFLELE.    NO Electron    identification
+%+USE,NOIFLPHO.    NO Photon      identification 
+%+USE,NOIFLPHC.    NO Photon      conversion
+%+USE,NOIFLMUO.    NO Muon        identification
+%+USE,NOIFLHAD.    NO Hadron      identification
+%+USE,NOIFLVDH.    NO Vertex      Detector hits
+%+USE,NOIFLRV0.    NO V0          reconstruction
+%+USE,NOIFLUTE.    NO TE banks    information
+%+USE,NOIFLSTC.    NO STIC        information
+%+USE,NOIFLFIX.    NO Fixing      (full DST only)
+%+USE,NOIFLRNQ.    NO Run quality selection
+%+USE,NOIFLBHP.    NO Bad 97 HPC  event rejections
+%+USE,NOIFLECL.    NO Elm.cluster reconstruction
+%+USE,NOIFLJET.    NO Jet         reconstruction 
+%
+%   Get the code of SKELANA and utility routines
+%
++USE, P=PSMAIN, T=E.
+%
++PAM,11,T=A,C,             IF=UNIX. dump.car
+%
++QUIT.
+90 /out/ntuple/dump_car_structure.txt
+
+==== 06:13:07 swap in MV2 USER02
+USER02 deck found in dump.car
+1
+EVCAP: version=0.1.0 result=LIFTED files=dump.car lines=1
+
+==== 06:13:08 data and simulation file lists
+182 /tmp/data_all.txt
+/eos/opendata/delphi/collision-data/Y13734/Y13734.155.al
+/eos/opendata/delphi/collision-data/Y13734/Y13734.156.al
+
+==== 06:13:10 data Y13734.155.al
+xrdcp rc=0 in 16 s, 130498560 bytes
+run rc=0 in 67 s
+data Y13734.155.al rc=0 events=15836 particle_lines=33372 xrdcp_s=16 run_s=67
+
+==== 06:14:34 data Y13734.156.al
+xrdcp rc=0 in 15 s, 114094080 bytes
+run rc=0 in 48 s
+ MV2FLG MUO ELE BTG TRA HAD VDH       1       1       2       1       1       1
+  MV2MTRACK         300
+ MV2EVT     10001      8881    -48176      2099
+ MV2EVT     12001     10679    -48178        75
+data Y13734.156.al rc=0 events=13837 particle_lines=29320 xrdcp_s=15 run_s=48
+
+==== 06:15:39 validation (blind-safe)
+test_end_to_end_no_window_mass_in_output (test_validate.TestBlinding) ... /work/test_validate.py:93: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp34dfoxx8/v.json' mode='r' encoding='UTF-8'>
+  r = json.load(open(out))["data"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_bad_lines (test_validate.TestParse) ... ok
+test_e_roundtrip (test_validate.TestParse) ... ok
+test_p_roundtrip (test_validate.TestParse) ... ok
+test_back_to_back_mass (test_validate.TestPhysics) ... ok
+test_jpsi_like_mass (test_validate.TestPhysics) ... ok
+test_muon_levels (test_validate.TestPhysics) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.411s
+
+OK
+VALIDATION_JSON_BEGIN
+{
+ "tool": "mv2dimu validate 0.1.0",
+ "blind_min_gev": 5.0,
+ "data": {
+  "n_events": 29673,
+  "n_ihad4": 21,
+  "n_nctr4_ge5": 21,
+  "ecmas_q": [
+   91.25,
+   91.25,
+   91.25
+  ],
+  "btag_event_prob_pos_ip": {
+   "0.01-0.1": 0.04762,
+   "0.1-1": 0.95238
+  },
+  "thrust_q": [
+   0.94953,
+   0.99376,
+   0.99979
+  ],
+  "nlep_per_had_event": {
+   "1": 2,
+   "2": 5,
+   "3": 7,
+   "4": 7
+  },
+  "kmu1_values_p_gt2": {
+   "31": 30344,
+   "15": 7130,
+   "23": 5615,
+   "19": 3145,
+   "7": 1643,
+   "16": 1341,
+   "3": 835,
+   "17": 751,
+   "25": 747,
+   "0": 612,
+   "1": 561,
+   "27": 559
+  },
+  "kel1_values_p_gt2": {
+   "0": 54,
+   "1": 3990,
+   "2": 49177,
+   "3": 34,
+   "4": 241,
+   "5": 150
+  },
+  "muon_lock_bit0": {
+   "0": 52135,
+   "1": 899
+  },
+  "muon_abs_d0_q": [
+   0.00027,
+   0.00206,
+   999.0
+  ],
+  "muon_abs_z0_q": [
+   0.00073,
+   0.14133,
+   999.0
+  ],
+  "muon_abs_d0bs_q": [
+   0.00079,
+   0.00514,
+   0.01952
+  ],
+  "pmiss_lepton_had_events_q": [
+   2.06418,
+   7.71722,
+   58.00674
+  ],
+  "zmumu": {
+   "n": 25336,
+   "hist_60_110_2gev": [
+    65,
+    90,
+    105,
+    110,
+    115,
+    143,
+    135,
+    172,
+    228,
+    233,
+    336,
+    516,
+    869,
+    1668,
+    3958,
+    6988,
+    5349,
+    2167,
+    729,
+    338,
+    192,
+    129,
+    68,
+    58,
+    40
+   ],
+   "q": [
+    83.88802,
+    91.08007,
+    95.08177
+   ]
+  },
+  "jpsi_any": {
+   "n": 9,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "jpsi_standard": {
+   "n": 1,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "blind_pairs_not_computed": 26,
+  "n_files": 2
+ },
+ "mc": {
+  "n_files": 0
+ }
+}
+VALIDATION_JSON_END
+
+==== 06:15:46 done
+total 4640
+drwxr-xr-x 2 delphi delphi    4096 Dec  4 06:15 .
+drwxr-xr-x 4 delphi delphi    4096 Dec  4 06:12 ..
+-rw-r--r-- 1 delphi delphi       0 Dec  4 06:14 build_errors.txt
+-rw-r--r-- 1 delphi delphi    2542 Dec  4 06:14 build_tail.txt
+-rw-r--r-- 1 delphi delphi     618 Dec  4 06:14 data_Y13734.155.al.err.tail
+-rw-r--r-- 1 delphi delphi  694545 Dec  4 06:14 data_Y13734.155.al.ev.txt.gz
+-rw-r--r-- 1 delphi delphi    2897 Dec  4 06:14 data_Y13734.155.al.log.tail
+-rw-r--r-- 1 delphi delphi 1790147 Dec  4 06:14 data_Y13734.155.al.pa.txt.gz
+-rw-r--r-- 1 delphi delphi     618 Dec  4 06:15 data_Y13734.156.al.err.tail
+-rw-r--r-- 1 delphi delphi  606124 Dec  4 06:15 data_Y13734.156.al.ev.txt.gz
+-rw-r--r-- 1 delphi delphi    3000 Dec  4 06:15 data_Y13734.156.al.log.tail
+-rw-r--r-- 1 delphi delphi 1568516 Dec  4 06:15 data_Y13734.156.al.pa.txt.gz
+-rw-r--r-- 1 delphi delphi   10266 Dec  4 06:13 data_all_n4mc.txt
+-rw-r--r-- 1 delphi delphi    4824 Dec  4 06:13 dump.cra.orig
+-rw-r--r-- 1 delphi delphi    6890 Dec  4 06:13 dump_car_structure.txt
+-rw-r--r-- 1 delphi delphi    1816 Dec  4 06:13 evcap_after.txt
+-rw-r--r-- 1 delphi delphi    1813 Dec  4 06:13 evcap_before.txt
+-rw-r--r-- 1 delphi delphi     114 Dec  4 06:13 input_files_n4mc.txt
+-rw-r--r-- 1 delphi delphi     156 Dec  4 06:15 runs.txt
+-rw-r--r-- 1 delphi delphi     244 Dec  4 06:13 skelana_sim_words.txt
+-rw-r--r-- 1 delphi delphi     839 Dec  4 06:13 user02_orig_head.txt
+-rw-r--r-- 1 delphi delphi    1903 Dec  4 06:15 validation_n4mc.json
+4.6M	/out/ntuple
+NTUPLE_RL: run_ntuple rc=0
+NTUPLE_RL_RUN: data Y13734.155.al rc=0 events=15836 particle_lines=33372 xrdcp_s=16 run_s=67
+NTUPLE_RL_RUN: data Y13734.156.al rc=0 events=13837 particle_lines=29320 xrdcp_s=15 run_s=48
+N4SRC_INPUT: /eos/opendata/delphi/collision-data/Y13734/Y13734.155.al
+N4SRC_INPUT: /eos/opendata/delphi/collision-data/Y13734/Y13734.156.al
+inner rc=0 in 183 s
+ROOTLESS: R0=PASS R1=PASS method=proot_static statx=PASS env=PASS id=1000:1000 xrdfs=PASS inner_rc=0 version=0.1.1

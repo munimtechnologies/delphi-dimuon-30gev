@@ -1,0 +1,273 @@
+simulated-data/cern, one level deep (amendment 0.46, 3b)
+/eos/opendata/delphi/simulated-data/cern/4qex202cr
+    /eos/opendata/delphi/simulated-data/cern/4qex202cr/v99_4
+/eos/opendata/delphi/simulated-data/cern/KKmm414
+    /eos/opendata/delphi/simulated-data/cern/KKmm414/v99_4
+/eos/opendata/delphi/simulated-data/cern/KKqq414
+    /eos/opendata/delphi/simulated-data/cern/KKqq414/v99_4
+/eos/opendata/delphi/simulated-data/cern/KORALW
+    /eos/opendata/delphi/simulated-data/cern/KORALW/v98e
+/eos/opendata/delphi/simulated-data/cern/KW142319feb01
+    /eos/opendata/delphi/simulated-data/cern/KW142319feb01/v99_4
+/eos/opendata/delphi/simulated-data/cern/apacic105
+    /eos/opendata/delphi/simulated-data/cern/apacic105/v98e
+/eos/opendata/delphi/simulated-data/cern/bdk
+    /eos/opendata/delphi/simulated-data/cern/bdk/v97g
+    /eos/opendata/delphi/simulated-data/cern/bdk/v98e
+    /eos/opendata/delphi/simulated-data/cern/bdk/v99e
+    /eos/opendata/delphi/simulated-data/cern/bdk/va0e
+    /eos/opendata/delphi/simulated-data/cern/bdk/va0u
+/eos/opendata/delphi/simulated-data/cern/bdk01
+    /eos/opendata/delphi/simulated-data/cern/bdk01/va0e
+/eos/opendata/delphi/simulated-data/cern/bdk02
+    /eos/opendata/delphi/simulated-data/cern/bdk02/v99e
+/eos/opendata/delphi/simulated-data/cern/bdkrc
+    /eos/opendata/delphi/simulated-data/cern/bdkrc/v97g
+    /eos/opendata/delphi/simulated-data/cern/bdkrc/v98e
+    /eos/opendata/delphi/simulated-data/cern/bdkrc/v99e
+    /eos/opendata/delphi/simulated-data/cern/bdkrc/va0e
+    /eos/opendata/delphi/simulated-data/cern/bdkrc/va0u
+/eos/opendata/delphi/simulated-data/cern/bdkrc01
+    /eos/opendata/delphi/simulated-data/cern/bdkrc01/va0e
+/eos/opendata/delphi/simulated-data/cern/bdkrc02
+    /eos/opendata/delphi/simulated-data/cern/bdkrc02/v98e
+    /eos/opendata/delphi/simulated-data/cern/bdkrc02/v99e
+    /eos/opendata/delphi/simulated-data/cern/bdkrc02/va0e
+/eos/opendata/delphi/simulated-data/cern/bhwide101
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/v97g
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/v98e
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/v99_4
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/v99e
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/va0e
+    /eos/opendata/delphi/simulated-data/cern/bhwide101/va0u
+/eos/opendata/delphi/simulated-data/cern/dimu
+    /eos/opendata/delphi/simulated-data/cern/dimu/v93d
+    /eos/opendata/delphi/simulated-data/cern/dimu/v95d
+/eos/opendata/delphi/simulated-data/cern/ex201tau
+    /eos/opendata/delphi/simulated-data/cern/ex201tau/v99_4
+/eos/opendata/delphi/simulated-data/cern/ex202tau
+    /eos/opendata/delphi/simulated-data/cern/ex202tau/v99_4
+/eos/opendata/delphi/simulated-data/cern/ex202taucor
+    /eos/opendata/delphi/simulated-data/cern/ex202taucor/v99_4
+/eos/opendata/delphi/simulated-data/cern/ggpy6156
+    /eos/opendata/delphi/simulated-data/cern/ggpy6156/v99_4
+    /eos/opendata/delphi/simulated-data/cern/ggpy6156/v99e
+/eos/opendata/delphi/simulated-data/cern/ggtwjpsi
+    /eos/opendata/delphi/simulated-data/cern/ggtwjpsi/v99_4
+/eos/opendata/delphi/simulated-data/cern/ggtwogam205
+    /eos/opendata/delphi/simulated-data/cern/ggtwogam205/v99e
+/eos/opendata/delphi/simulated-data/cern/gpym6143c1
+    /eos/opendata/delphi/simulated-data/cern/gpym6143c1/v99_4
+/eos/opendata/delphi/simulated-data/cern/gpym6143c2
+    /eos/opendata/delphi/simulated-data/cern/gpym6143c2/v99_4
+/eos/opendata/delphi/simulated-data/cern/gpym6143wc0
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wc0/v97g
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wc0/v98e
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wc0/v99e
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wc0/va0e
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wc0/va0u
+/eos/opendata/delphi/simulated-data/cern/gpym6143wgg6
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wgg6/v99e
+    /eos/opendata/delphi/simulated-data/cern/gpym6143wgg6/va0e
+/eos/opendata/delphi/simulated-data/cern/gpym6147c3
+    /eos/opendata/delphi/simulated-data/cern/gpym6147c3/v99_4
+/eos/opendata/delphi/simulated-data/cern/gpym6156
+    /eos/opendata/delphi/simulated-data/cern/gpym6156/v99_4
+/eos/opendata/delphi/simulated-data/cern/gpym6156jpsi
+    /eos/opendata/delphi/simulated-data/cern/gpym6156jpsi/v99_4
+/eos/opendata/delphi/simulated-data/cern/gpym6203jpsi
+    /eos/opendata/delphi/simulated-data/cern/gpym6203jpsi/v99e
+/eos/opendata/delphi/simulated-data/cern/hzha
+    /eos/opendata/delphi/simulated-data/cern/hzha/v98e
+    /eos/opendata/delphi/simulated-data/cern/hzha/v99e
+    /eos/opendata/delphi/simulated-data/cern/hzha/va0e
+/eos/opendata/delphi/simulated-data/cern/hzha03
+    /eos/opendata/delphi/simulated-data/cern/hzha03/v99_4
+/eos/opendata/delphi/simulated-data/cern/hzha03pyth6156
+    /eos/opendata/delphi/simulated-data/cern/hzha03pyth6156/v98e
+    /eos/opendata/delphi/simulated-data/cern/hzha03pyth6156/v99_4
+    /eos/opendata/delphi/simulated-data/cern/hzha03pyth6156/v99e
+    /eos/opendata/delphi/simulated-data/cern/hzha03pyth6156/va0e
+    /eos/opendata/delphi/simulated-data/cern/hzha03pyth6156/va0u
+/eos/opendata/delphi/simulated-data/cern/hzha03pythia6156
+    /eos/opendata/delphi/simulated-data/cern/hzha03pythia6156/v94c
+/eos/opendata/delphi/simulated-data/cern/kk2f414
+    /eos/opendata/delphi/simulated-data/cern/kk2f414/v99_4
+/eos/opendata/delphi/simulated-data/cern/kk2f4143
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/v97g
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/v98e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/v99_4
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/v99e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/va0e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4143/va0u
+/eos/opendata/delphi/simulated-data/cern/kk2f4144
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/v94c
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/v97g
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/v98e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/v99e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/va0e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4144/va0u
+/eos/opendata/delphi/simulated-data/cern/kk2f4145
+    /eos/opendata/delphi/simulated-data/cern/kk2f4145/v94c
+    /eos/opendata/delphi/simulated-data/cern/kk2f4145/v97g
+    /eos/opendata/delphi/simulated-data/cern/kk2f4145/v98e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4145/v99e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4145/va0e
+/eos/opendata/delphi/simulated-data/cern/kk2f4146
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v92e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v93d
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v94c
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v95d
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v96g
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v97g
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v98e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/v99e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/va0e
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146/va0u
+/eos/opendata/delphi/simulated-data/cern/kk2f4146sigmaqhigh
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146sigmaqhigh/v98e
+/eos/opendata/delphi/simulated-data/cern/kk2f4146sigmaqlow
+    /eos/opendata/delphi/simulated-data/cern/kk2f4146sigmaqlow/v98e
+/eos/opendata/delphi/simulated-data/cern/mumu
+    /eos/opendata/delphi/simulated-data/cern/mumu/v94c
+    /eos/opendata/delphi/simulated-data/cern/mumu/va0e
+/eos/opendata/delphi/simulated-data/cern/p6143
+    /eos/opendata/delphi/simulated-data/cern/p6143/v99_4
+/eos/opendata/delphi/simulated-data/cern/p6156
+    /eos/opendata/delphi/simulated-data/cern/p6156/v99_4
+/eos/opendata/delphi/simulated-data/cern/phojet110
+    /eos/opendata/delphi/simulated-data/cern/phojet110/v99e
+/eos/opendata/delphi/simulated-data/cern/pyth6156
+    /eos/opendata/delphi/simulated-data/cern/pyth6156/v98e
+    /eos/opendata/delphi/simulated-data/cern/pyth6156/v99e
+    /eos/opendata/delphi/simulated-data/cern/pyth6156/va0e
+/eos/opendata/delphi/simulated-data/cern/pythia5720
+    /eos/opendata/delphi/simulated-data/cern/pythia5720/v94c
+/eos/opendata/delphi/simulated-data/cern/qqps
+    /eos/opendata/delphi/simulated-data/cern/qqps/v92e
+    /eos/opendata/delphi/simulated-data/cern/qqps/v93d
+    /eos/opendata/delphi/simulated-data/cern/qqps/v94c
+    /eos/opendata/delphi/simulated-data/cern/qqps/v95d
+    /eos/opendata/delphi/simulated-data/cern/qqps/v97g
+    /eos/opendata/delphi/simulated-data/cern/qqps/v98e
+    /eos/opendata/delphi/simulated-data/cern/qqps/v99_4
+    /eos/opendata/delphi/simulated-data/cern/qqps/v99e
+    /eos/opendata/delphi/simulated-data/cern/qqps/va0e
+    /eos/opendata/delphi/simulated-data/cern/qqps/va0z
+/eos/opendata/delphi/simulated-data/cern/racoonww12
+    /eos/opendata/delphi/simulated-data/cern/racoonww12/v98e
+    /eos/opendata/delphi/simulated-data/cern/racoonww12/v99_4
+/eos/opendata/delphi/simulated-data/cern/racoonww13
+    /eos/opendata/delphi/simulated-data/cern/racoonww13/v98e
+/eos/opendata/delphi/simulated-data/cern/susygen2
+    /eos/opendata/delphi/simulated-data/cern/susygen2/v99e
+/eos/opendata/delphi/simulated-data/cern/susygen200
+    /eos/opendata/delphi/simulated-data/cern/susygen200/v00_s
+    /eos/opendata/delphi/simulated-data/cern/susygen200/v99_4
+/eos/opendata/delphi/simulated-data/cern/susygen212
+    /eos/opendata/delphi/simulated-data/cern/susygen212/v00_s
+    /eos/opendata/delphi/simulated-data/cern/susygen212/v99_4
+/eos/opendata/delphi/simulated-data/cern/teegg71cmpt
+    /eos/opendata/delphi/simulated-data/cern/teegg71cmpt/v98e
+    /eos/opendata/delphi/simulated-data/cern/teegg71cmpt/v99e
+    /eos/opendata/delphi/simulated-data/cern/teegg71cmpt/va0e
+    /eos/opendata/delphi/simulated-data/cern/teegg71cmpt/va0u
+/eos/opendata/delphi/simulated-data/cern/teegg71hard
+    /eos/opendata/delphi/simulated-data/cern/teegg71hard/v98e
+    /eos/opendata/delphi/simulated-data/cern/teegg71hard/v99e
+    /eos/opendata/delphi/simulated-data/cern/teegg71hard/va0e
+/eos/opendata/delphi/simulated-data/cern/teegg71soft
+    /eos/opendata/delphi/simulated-data/cern/teegg71soft/v98e
+    /eos/opendata/delphi/simulated-data/cern/teegg71soft/v99e
+    /eos/opendata/delphi/simulated-data/cern/teegg71soft/va0e
+/eos/opendata/delphi/simulated-data/cern/wandy2mvud
+    /eos/opendata/delphi/simulated-data/cern/wandy2mvud/v98e
+/eos/opendata/delphi/simulated-data/cern/wandy3mvud
+    /eos/opendata/delphi/simulated-data/cern/wandy3mvud/v98e
+/eos/opendata/delphi/simulated-data/cern/wandy3mvud24
+    /eos/opendata/delphi/simulated-data/cern/wandy3mvud24/v98e
+/eos/opendata/delphi/simulated-data/cern/wandy3scud
+    /eos/opendata/delphi/simulated-data/cern/wandy3scud/v98e
+/eos/opendata/delphi/simulated-data/cern/wandy4mvud
+    /eos/opendata/delphi/simulated-data/cern/wandy4mvud/v98e
+/eos/opendata/delphi/simulated-data/cern/wphact20
+    /eos/opendata/delphi/simulated-data/cern/wphact20/v99_4
+/eos/opendata/delphi/simulated-data/cern/wphact20fw
+    /eos/opendata/delphi/simulated-data/cern/wphact20fw/v99_4
+/eos/opendata/delphi/simulated-data/cern/wphact21
+    /eos/opendata/delphi/simulated-data/cern/wphact21/v97g
+    /eos/opendata/delphi/simulated-data/cern/wphact21/v98e
+    /eos/opendata/delphi/simulated-data/cern/wphact21/v99e
+    /eos/opendata/delphi/simulated-data/cern/wphact21/va0e
+    /eos/opendata/delphi/simulated-data/cern/wphact21/va0u
+/eos/opendata/delphi/simulated-data/cern/wphact211
+    /eos/opendata/delphi/simulated-data/cern/wphact211/v97g
+    /eos/opendata/delphi/simulated-data/cern/wphact211/v98e
+    /eos/opendata/delphi/simulated-data/cern/wphact211/v99e
+    /eos/opendata/delphi/simulated-data/cern/wphact211/va0e
+    /eos/opendata/delphi/simulated-data/cern/wphact211/va0u
+/eos/opendata/delphi/simulated-data/cern/wphact21ar
+    /eos/opendata/delphi/simulated-data/cern/wphact21ar/va0e
+/eos/opendata/delphi/simulated-data/cern/wphact21ccherwig
+    /eos/opendata/delphi/simulated-data/cern/wphact21ccherwig/va0e
+/eos/opendata/delphi/simulated-data/cern/wphact21hw
+    /eos/opendata/delphi/simulated-data/cern/wphact21hw/v99e
+/eos/opendata/delphi/simulated-data/cern/wphact21tgcc
+    /eos/opendata/delphi/simulated-data/cern/wphact21tgcc/va0e
+/eos/opendata/delphi/simulated-data/cern/wphact22
+    /eos/opendata/delphi/simulated-data/cern/wphact22/v97g
+    /eos/opendata/delphi/simulated-data/cern/wphact22/v98e
+    /eos/opendata/delphi/simulated-data/cern/wphact22/v99e
+    /eos/opendata/delphi/simulated-data/cern/wphact22/va0e
+/eos/opendata/delphi/simulated-data/cern/wphact23
+    /eos/opendata/delphi/simulated-data/cern/wphact23/v94c
+    /eos/opendata/delphi/simulated-data/cern/wphact23/v95d
+    /eos/opendata/delphi/simulated-data/cern/wphact23/v98e
+    /eos/opendata/delphi/simulated-data/cern/wphact23/v99_4
+    /eos/opendata/delphi/simulated-data/cern/wphact23/v99e
+    /eos/opendata/delphi/simulated-data/cern/wphact23/va0e
+/eos/opendata/delphi/simulated-data/cern/wphact24
+    /eos/opendata/delphi/simulated-data/cern/wphact24/v97g
+    /eos/opendata/delphi/simulated-data/cern/wphact24/v98e
+    /eos/opendata/delphi/simulated-data/cern/wphact24/v99e
+    /eos/opendata/delphi/simulated-data/cern/wphact24/va0e
+    /eos/opendata/delphi/simulated-data/cern/wphact24/va0u
+/eos/opendata/delphi/simulated-data/cern/wphact4btest
+    /eos/opendata/delphi/simulated-data/cern/wphact4btest/v99_4
+/eos/opendata/delphi/simulated-data/cern/wwex201
+    /eos/opendata/delphi/simulated-data/cern/wwex201/v00_s
+    /eos/opendata/delphi/simulated-data/cern/wwex201/v99_4
+/eos/opendata/delphi/simulated-data/cern/wwex201tau
+    /eos/opendata/delphi/simulated-data/cern/wwex201tau/v99_4
+/eos/opendata/delphi/simulated-data/cern/wwex202b1
+    /eos/opendata/delphi/simulated-data/cern/wwex202b1/v99_4
+/eos/opendata/delphi/simulated-data/cern/wwex202b2
+    /eos/opendata/delphi/simulated-data/cern/wwex202b2/v99_4
+/eos/opendata/delphi/simulated-data/cern/yfsww16
+    /eos/opendata/delphi/simulated-data/cern/yfsww16/v98e
+/eos/opendata/delphi/simulated-data/cern/yfsww16lpab
+    /eos/opendata/delphi/simulated-data/cern/yfsww16lpab/v98e
+/eos/opendata/delphi/simulated-data/cern/yfsww16lpabmvud
+    /eos/opendata/delphi/simulated-data/cern/yfsww16lpabmvud/v98e
+/eos/opendata/delphi/simulated-data/cern/yfsww16lpabscud
+    /eos/opendata/delphi/simulated-data/cern/yfsww16lpabscud/v98e
+/eos/opendata/delphi/simulated-data/cern/z0
+    /eos/opendata/delphi/simulated-data/cern/z0/v95d
+/eos/opendata/delphi/simulated-data/cern/zgar6156
+    /eos/opendata/delphi/simulated-data/cern/zgar6156/va0e
+/eos/opendata/delphi/simulated-data/cern/zgar6156dt
+    /eos/opendata/delphi/simulated-data/cern/zgar6156dt/v94c
+/eos/opendata/delphi/simulated-data/cern/zgpy6125
+    /eos/opendata/delphi/simulated-data/cern/zgpy6125/v99e
+/eos/opendata/delphi/simulated-data/cern/zgpy6156
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156/v99_4
+/eos/opendata/delphi/simulated-data/cern/zgpy6156b2
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156b2/v99_4
+/eos/opendata/delphi/simulated-data/cern/zgpy6156b3
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156b3/v99_4
+/eos/opendata/delphi/simulated-data/cern/zgpy6156dt
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156dt/v94c
+/eos/opendata/delphi/simulated-data/cern/zgpy6156l1test
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156l1test/v99_4
+/eos/opendata/delphi/simulated-data/cern/zgpy6156l3test
+    /eos/opendata/delphi/simulated-data/cern/zgpy6156l3test/v99_4

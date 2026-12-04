@@ -1,0 +1,99 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "dimu-n4mc-rl-v1",
+ "id": "558261f5e0e1",
+ "field": "science",
+ "run": "20261202T130742Z-science",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-04T06:06:38.914902+00:00",
+ "finished_at": "2026-12-04T06:19:04.205936+00:00",
+ "duration_seconds": 745,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 300.0
+ },
+ "peak_memory_gb": null,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-apt-get",
+   "cmd": "(apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq proot > /dev/null 2>&1); command -v proot || echo 'proot not installed by apt (delphi_rootless.sh will try the release binary)'",
+   "exit": 0,
+   "seconds": 10
+  },
+  {
+   "step": "run-01-cd",
+   "cmd": "cd /work && sed -i 's/\\r$//' fetch.sh inner_n4mc.sh xrdfix.sh evcap.sh && bash -n fetch.sh && bash -n inner_n4mc.sh && bash -n xrdfix.sh && bash -n evcap.sh && bash fetch.sh > /out/fetch.txt 2>&1; rc=$?; cat /out/fetch.txt; exit $rc",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-02-cd",
+   "cmd": "cd /work && python -m py_compile ocipull.py validate.py test_validate.py > /out/compile.txt 2>&1; rc=$?; for f in delphi_rootless.sh delphi_env.sh run_ntuple.sh inner_n4mc.sh xrdfix.sh evcap.sh; do bash -n $f >> /out/compile.txt 2>&1 || rc=1; done; echo \"syntax rc=$rc\" >> /out/compile.txt; cat /out/compile.txt; exit $rc",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-03-cd",
+   "cmd": "cd /work && bash delphi_rootless.sh /work/inner_n4mc.sh > /out/rootless.txt 2>&1; rc=$?; head -c 4000 /out/rootless.txt; echo; echo '[...]'; tail -c 12000 /out/rootless.txt; grep -E '^(OCIPULL|ROOTLESS|DELPHIENV|METHOD|XRDFIX|EVCAP|EVCAP_HOOK|N4SRC|N4SRC_INPUT|NTUPLE_RL|NTUPLE_RL_RUN):|inner rc=|FATAL' /out/rootless.txt; echo '--- VALIDATION_JSON'; for f in /out/ntuple/validation_*.json; do echo \"",
+   "exit": 0,
+   "seconds": 201
+  }
+ ],
+ "out_files": [
+  "compile.txt",
+  "fetch.txt",
+  "n4_listing.txt",
+  "ntuple/build_errors.txt",
+  "ntuple/build_tail.txt",
+  "ntuple/data_Y13734.155.al.err.tail",
+  "ntuple/data_Y13734.155.al.ev.txt.gz",
+  "ntuple/data_Y13734.155.al.log.tail",
+  "ntuple/data_Y13734.155.al.pa.txt.gz",
+  "ntuple/data_Y13734.156.al.err.tail",
+  "ntuple/data_Y13734.156.al.ev.txt.gz",
+  "ntuple/data_Y13734.156.al.log.tail",
+  "ntuple/data_Y13734.156.al.pa.txt.gz",
+  "ntuple/data_all_n4mc.txt",
+  "ntuple/dump.cra.orig",
+  "ntuple/dump_car_structure.txt",
+  "ntuple/evcap_after.txt",
+  "ntuple/evcap_before.txt",
+  "ntuple/input_files_n4mc.txt",
+  "ntuple/runs.txt",
+  "ntuple/skelana_sim_words.txt",
+  "ntuple/user02_orig_head.txt",
+  "ntuple/validation_n4mc.json",
+  "rootless/delphi_profile.txt",
+  "rootless/delphi_uid.txt",
+  "rootless/env_1000_1000.txt",
+  "rootless/inside_xrdfs.txt",
+  "rootless/proot_static_sha256.txt",
+  "rootless/pull.json",
+  "rootless/rootfs_size.txt",
+  "rootless/try_proot_apt.txt",
+  "rootless/try_proot_apt_noseccomp.txt",
+  "rootless/try_proot_static.txt",
+  "rootless.txt",
+  "sha256.txt",
+  "xrdfix.txt"
+ ],
+ "out_files_total": 36,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-03-cd stdout] uon_abs_d0bs_q\": [\n   0.00079,\n   0.00514,\n   0.01952\n  ],\n  \"pmiss_lepton_had_events_q\": [\n   2.06418,\n   7.71722,\n   58.00674\n  ],\n  \"zmumu\": {\n   \"n\": 25336,\n   \"hist_60_110_2gev\": [\n    65,\n    90,\n    105,\n    110,\n    115,\n    143,\n    135,\n    172,\n    228,\n    233,\n    336,\n    516,\n    869,\n    1668,\n    3958,\n    6988,\n    5349,\n    2167,\n    729,\n    338,\n    192,\n    129,\n    68,\n    58,\n    40\n   ],\n   \"q\": [\n    83.88802,\n    91.08007,\n    95.08177\n   ]\n  },\n  \"jpsi_any\": {\n   \"n\": 9,\n   \"hist_2_4p5_0p1\": [\n    0,\n    0,\n    0,\n    0,\n    1,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0\n   ]\n  },\n  \"jpsi_standard\": {\n   \"n\": 1,\n   \"hist_2_4p5_0p1\": [\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0,\n    0\n   ]\n  },\n  \"blind_pairs_not_computed\": 26,\n  \"n_files\": 2\n },\n \"mc\": {\n  \"n_files\": 0\n }\n}\n--- runs.txt\ndata Y13734.155.al rc=0 events=15836 particle_lines=33372 xrdcp_s=16 run_s=67\ndata Y13734.156.al rc=0 events=13837 particle_lines=29320 xrdcp_s=15 run_s=48\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261202T130742Z-science\\dn4mc)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-delphi-al9-rootfs, kept for later jobs)"
+ },
+ "note": ""
+}
