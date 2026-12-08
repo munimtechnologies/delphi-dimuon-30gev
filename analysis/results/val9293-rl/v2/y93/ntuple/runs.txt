@@ -1,0 +1,5 @@
+data Y12340.1.al rc=0 events=15434 particle_lines=36852 xrdcp_s=11 run_s=26
+data Y12340.61.al rc=0 events=13565 particle_lines=50394 xrdcp_s=9 run_s=20
+data Y12340.121.al rc=0 events=19063 particle_lines=31056 xrdcp_s=9 run_s=25
+mc kk2f4146_qqpy_91.25_31001.sdst rc=0 events=2999 particle_lines=25011 xrdcp_s=7 run_s=9
+mc kk2f4146_qqpy_91.25_31201.sdst rc=0 events=3000 particle_lines=28226 xrdcp_s=9 run_s=8

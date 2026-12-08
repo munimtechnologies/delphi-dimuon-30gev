@@ -1,0 +1,139 @@
+xrdfix 0.1.0 at 22:16:23 uid=1000
+--- A1. libXrd* in default library dirs
+ls: cannot access '/usr/lib/libXrd*': No such file or directory
+ls: cannot access '/usr/local/lib64/libXrd*': No such file or directory
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /lib64/libXrdAppUtils.so.2 -> libXrdAppUtils.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    74608 Aug 14 15:28 /lib64/libXrdAppUtils.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    15608 Aug 14 15:28 /lib64/libXrdCksCalczcrc32-5.so
+lrwxrwxrwx 1 delphi delphi       17 Dec  3 23:29 /lib64/libXrdCl.so.3 -> libXrdCl.so.3.0.0
+-rwxr-xr-x 1 delphi delphi  2570880 Aug 14 15:28 /lib64/libXrdCl.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    40888 Aug 14 15:28 /lib64/libXrdClProxyPlugin-5.so
+-rwxr-xr-x 1 delphi delphi    95480 Aug 14 15:28 /lib64/libXrdClRecorder-5.so
+lrwxrwxrwx 1 delphi delphi       21 Dec  3 23:29 /lib64/libXrdCrypto.so.2 -> libXrdCrypto.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   106488 Aug 14 15:28 /lib64/libXrdCrypto.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       25 Dec  3 23:29 /lib64/libXrdCryptoLite.so.2 -> libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    19576 Aug 14 15:28 /lib64/libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   205424 Aug 14 15:28 /lib64/libXrdCryptossl-5.so
+lrwxrwxrwx 1 delphi delphi       17 Dec  3 23:29 /lib64/libXrdEc.so.1 -> libXrdEc.so.1.0.0
+-rwxr-xr-x 1 delphi delphi   494496 Aug 14 15:28 /lib64/libXrdEc.so.1.0.0
+lrwxrwxrwx 1 delphi delphi       18 Dec  3 23:29 /lib64/libXrdFfs.so.3 -> libXrdFfs.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    65328 Aug 14 15:28 /lib64/libXrdFfs.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       19 Dec  3 23:30 /lib64/libXrdMqClient.so -> libXrdMqClient.so.5
+lrwxrwxrwx 1 delphi delphi       24 Dec  3 23:30 /lib64/libXrdMqClient.so.5 -> libXrdMqClient.so.5.1.27
+-rwxr-xr-x 1 delphi delphi 18501792 Aug  7  2023 /lib64/libXrdMqClient.so.5.1.27
+lrwxrwxrwx 1 delphi delphi       20 Dec  3 23:29 /lib64/libXrdPosix.so.3 -> libXrdPosix.so.3.0.0
+-rwxr-xr-x 1 delphi delphi   178184 Aug 14 15:28 /lib64/libXrdPosix.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /lib64/libXrdPosixPreload.so -> libXrdPosixPreload.so.2
+lrwxrwxrwx 1 delphi delphi       27 Dec  3 23:29 /lib64/libXrdPosixPreload.so.2 -> libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    74224 Aug 14 15:28 /lib64/libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    78296 Aug 14 15:28 /lib64/libXrdSec-5.so
+-rwxr-xr-x 1 delphi delphi    23928 Aug 14 15:28 /lib64/libXrdSecProt-5.so
+-rwxr-xr-x 1 delphi delphi   198088 Aug 14 15:28 /lib64/libXrdSecgsi-5.so
+-rwxr-xr-x 1 delphi delphi    24008 Aug 14 15:28 /lib64/libXrdSecgsiAUTHZVO-5.so
+-rwxr-xr-x 1 delphi delphi    23816 Aug 14 15:28 /lib64/libXrdSecgsiGMAPDN-5.so
+-rwxr-xr-x 1 delphi delphi    48600 Aug 14 15:28 /lib64/libXrdSeckrb5-5.so
+-rwxr-xr-x 1 delphi delphi   127048 Aug 14 15:28 /lib64/libXrdSecpwd-5.so
+-rwxr-xr-x 1 delphi delphi    44520 Aug 14 15:28 /lib64/libXrdSecsss-5.so
+-rwxr-xr-x 1 delphi delphi    19736 Aug 14 15:28 /lib64/libXrdSecunix-5.so
+-rwxr-xr-x 1 delphi delphi    36416 Aug 14 15:28 /lib64/libXrdSecztn-5.so
+lrwxrwxrwx 1 delphi delphi       21 Dec  3 23:29 /lib64/libXrdSsiLib.so.2 -> libXrdSsiLib.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   124104 Aug 14 15:28 /lib64/libXrdSsiLib.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /lib64/libXrdSsiShMap.so.2 -> libXrdSsiShMap.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    40304 Aug 14 15:28 /lib64/libXrdSsiShMap.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       20 Dec  3 23:29 /lib64/libXrdUtils.so.3 -> libXrdUtils.so.3.0.0
+-rwxr-xr-x 1 delphi delphi  1188720 Aug 14 15:28 /lib64/libXrdUtils.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       18 Dec  3 23:29 /lib64/libXrdXml.so.3 -> libXrdXml.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    36312 Aug 14 15:28 /lib64/libXrdXml.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /usr/lib64/libXrdAppUtils.so.2 -> libXrdAppUtils.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    74608 Aug 14 15:28 /usr/lib64/libXrdAppUtils.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    15608 Aug 14 15:28 /usr/lib64/libXrdCksCalczcrc32-5.so
+lrwxrwxrwx 1 delphi delphi       17 Dec  3 23:29 /usr/lib64/libXrdCl.so.3 -> libXrdCl.so.3.0.0
+-rwxr-xr-x 1 delphi delphi  2570880 Aug 14 15:28 /usr/lib64/libXrdCl.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    40888 Aug 14 15:28 /usr/lib64/libXrdClProxyPlugin-5.so
+-rwxr-xr-x 1 delphi delphi    95480 Aug 14 15:28 /usr/lib64/libXrdClRecorder-5.so
+lrwxrwxrwx 1 delphi delphi       21 Dec  3 23:29 /usr/lib64/libXrdCrypto.so.2 -> libXrdCrypto.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   106488 Aug 14 15:28 /usr/lib64/libXrdCrypto.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       25 Dec  3 23:29 /usr/lib64/libXrdCryptoLite.so.2 -> libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    19576 Aug 14 15:28 /usr/lib64/libXrdCryptoLite.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   205424 Aug 14 15:28 /usr/lib64/libXrdCryptossl-5.so
+lrwxrwxrwx 1 delphi delphi       17 Dec  3 23:29 /usr/lib64/libXrdEc.so.1 -> libXrdEc.so.1.0.0
+-rwxr-xr-x 1 delphi delphi   494496 Aug 14 15:28 /usr/lib64/libXrdEc.so.1.0.0
+lrwxrwxrwx 1 delphi delphi       18 Dec  3 23:29 /usr/lib64/libXrdFfs.so.3 -> libXrdFfs.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    65328 Aug 14 15:28 /usr/lib64/libXrdFfs.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       19 Dec  3 23:30 /usr/lib64/libXrdMqClient.so -> libXrdMqClient.so.5
+lrwxrwxrwx 1 delphi delphi       24 Dec  3 23:30 /usr/lib64/libXrdMqClient.so.5 -> libXrdMqClient.so.5.1.27
+-rwxr-xr-x 1 delphi delphi 18501792 Aug  7  2023 /usr/lib64/libXrdMqClient.so.5.1.27
+lrwxrwxrwx 1 delphi delphi       20 Dec  3 23:29 /usr/lib64/libXrdPosix.so.3 -> libXrdPosix.so.3.0.0
+-rwxr-xr-x 1 delphi delphi   178184 Aug 14 15:28 /usr/lib64/libXrdPosix.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /usr/lib64/libXrdPosixPreload.so -> libXrdPosixPreload.so.2
+lrwxrwxrwx 1 delphi delphi       27 Dec  3 23:29 /usr/lib64/libXrdPosixPreload.so.2 -> libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    74224 Aug 14 15:28 /usr/lib64/libXrdPosixPreload.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    78296 Aug 14 15:28 /usr/lib64/libXrdSec-5.so
+-rwxr-xr-x 1 delphi delphi    23928 Aug 14 15:28 /usr/lib64/libXrdSecProt-5.so
+-rwxr-xr-x 1 delphi delphi   198088 Aug 14 15:28 /usr/lib64/libXrdSecgsi-5.so
+-rwxr-xr-x 1 delphi delphi    24008 Aug 14 15:28 /usr/lib64/libXrdSecgsiAUTHZVO-5.so
+-rwxr-xr-x 1 delphi delphi    23816 Aug 14 15:28 /usr/lib64/libXrdSecgsiGMAPDN-5.so
+-rwxr-xr-x 1 delphi delphi    48600 Aug 14 15:28 /usr/lib64/libXrdSeckrb5-5.so
+-rwxr-xr-x 1 delphi delphi   127048 Aug 14 15:28 /usr/lib64/libXrdSecpwd-5.so
+-rwxr-xr-x 1 delphi delphi    44520 Aug 14 15:28 /usr/lib64/libXrdSecsss-5.so
+-rwxr-xr-x 1 delphi delphi    19736 Aug 14 15:28 /usr/lib64/libXrdSecunix-5.so
+-rwxr-xr-x 1 delphi delphi    36416 Aug 14 15:28 /usr/lib64/libXrdSecztn-5.so
+lrwxrwxrwx 1 delphi delphi       21 Dec  3 23:29 /usr/lib64/libXrdSsiLib.so.2 -> libXrdSsiLib.so.2.0.0
+-rwxr-xr-x 1 delphi delphi   124104 Aug 14 15:28 /usr/lib64/libXrdSsiLib.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       23 Dec  3 23:29 /usr/lib64/libXrdSsiShMap.so.2 -> libXrdSsiShMap.so.2.0.0
+-rwxr-xr-x 1 delphi delphi    40304 Aug 14 15:28 /usr/lib64/libXrdSsiShMap.so.2.0.0
+lrwxrwxrwx 1 delphi delphi       20 Dec  3 23:29 /usr/lib64/libXrdUtils.so.3 -> libXrdUtils.so.3.0.0
+-rwxr-xr-x 1 delphi delphi  1188720 Aug 14 15:28 /usr/lib64/libXrdUtils.so.3.0.0
+lrwxrwxrwx 1 delphi delphi       18 Dec  3 23:29 /usr/lib64/libXrdXml.so.3 -> libXrdXml.so.3.0.0
+-rwxr-xr-x 1 delphi delphi    36312 Aug 14 15:28 /usr/lib64/libXrdXml.so.3.0.0
+--- A2. libXrdPosix* anywhere in the image
+/usr/lib64/libXrdPosix.so.3.0.0
+/usr/lib64/libXrdPosix.so.3
+/usr/lib64/libXrdPosixPreload.so
+/usr/lib64/libXrdPosixPreload.so.2.0.0
+/usr/lib64/libXrdPosixPreload.so.2
+/opt/eos/xrootd/lib64/libXrdPosix.so.3.0.0
+/opt/eos/xrootd/lib64/libXrdPosix.so.3
+/opt/eos/xrootd/lib64/libXrdPosixPreload.so
+/opt/eos/xrootd/lib64/libXrdPosixPreload.so.2.0.0
+/opt/eos/xrootd/lib64/libXrdPosixPreload.so.2
+/opt/eos/xrootd/lib64/libXrdPosix.so
+--- A3. xrootd packages
+eos-xrootd-5.5.10-1.el9.x86_64
+xrootd-client-5.9.7-1.el9.x86_64
+xrootd-client-libs-5.9.7-1.el9.x86_64
+xrootd-libs-5.9.7-1.el9.x86_64
+--- A4. Xrd in the cernlib script
+cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib
+249:find_xrdposix(){
+251:	if [ -e /usr/local/lib/libXrdPosixPreload.so -o -e /usr/local/lib/libXrdPosixPreload.dylib ]; then
+252:	    XRDPOSIX="-L/usr/local/lib -lXrdPosix -lXrdPosixPreload"
+253:	else if  [ -e /opt/homebrew/lib/libXrdPosixPreload.so -o -e /opt/homebrew/lib/libXrdPosixPreload.dylib ]; then
+254:		 XRDPOSIX="-L/opt/homebrew/lib -lXrdPosix -lXrdPosixPreload"
+255:	     else if  [ -e /usr/lib/libXrdPosixPreload.so -o -e /usr/lib/libXrdPosixPreload.dylib ]; then
+256:		      XRDPOSIX="-L/usr/lib -lXrdPosix -lXrdPosixPreload"
+257:		  else if  [ -e /usr/lib64/libXrdPosixPreload.so ]; then
+258:			   XRDPOSIX="-L/usr/lib64 -lXrdPosix -lXrdPosixPreload"
+260:			   XrdPosix=`find /usr/lib -maxdepth 2 -name libXrdPosixPreload.so 2>/dev/null`
+261:			   if [ -n $XrdPosix ]; then
+262:			       XrdPath=`dirname $XrdPosix`
+263:			       XRDPOSIX="-L$XrdPath -lXrdPosix -lXrdPosixPreload"
+270:	XRDPOSIX=""
+272:    echo $XRDPOSIX
+332:				DEPS="$DEPS `find_xrdposix`"
+--- A5. ld search dirs
+SEARCH_DIR("=/usr/x86_64-redhat-linux/lib64") SEARCH_DIR("=/usr/lib64") SEARCH_DIR("=/usr/local/lib64") SEARCH_DIR("=/lib64") SEARCH_DIR("=/usr/x86_64-redhat-linux/lib") SEARCH_DIR("=/usr/local/lib") SEARCH_DIR("=/lib") SEARCH_DIR("=/usr/lib") 
+--- A6. LIBRARY_PATH before: <unset>  LD_LIBRARY_PATH before: <unset>
+XRDFIX: XrdCl versioned-default-dir -> /tmp/mv2xrd/libXrdCl.so copied from /usr/lib64/libXrdCl.so.3.0.0
+XRDFIX: XrdPosix versioned-default-dir -> /tmp/mv2xrd/libXrdPosix.so copied from /usr/lib64/libXrdPosix.so.3.0.0
+XRDFIX: XrdPosixPreload unversioned-present -> /tmp/mv2xrd/libXrdPosixPreload.so copied from /usr/lib64/libXrdPosixPreload.so.2.0.0
+XRDFIX: XrdUtils versioned-default-dir -> /tmp/mv2xrd/libXrdUtils.so copied from /usr/lib64/libXrdUtils.so.3.0.0
+--- after: LIBRARY_PATH=/tmp/mv2xrd LD_LIBRARY_PATH=<unset>
+total 3936
+drwxr-xr-x 2 delphi delphi    4096 Dec  5 22:16 .
+drwxrwxrwt 1 delphi delphi    4096 Dec  5 22:16 ..
+-rwxr-xr-x 1 delphi delphi 2570880 Dec  5 22:16 libXrdCl.so
+-rwxr-xr-x 1 delphi delphi  178184 Dec  5 22:16 libXrdPosix.so
+-rwxr-xr-x 1 delphi delphi   74224 Dec  5 22:16 libXrdPosixPreload.so
+-rwxr-xr-x 1 delphi delphi 1188720 Dec  5 22:16 libXrdUtils.so
+XRDFIX: version=0.1.0 result=READY names=XrdCl,XrdPosix,XrdPosixPreload,XrdUtils

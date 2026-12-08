@@ -1,0 +1,1715 @@
+===== setup-01-apt-get: (apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq proot > /dev/null 2>&1); command -v proot || echo 'proot not installed by apt (delphi_rootless.sh will try the release bina
+/usr/bin/proot
+
+===== run-01-cd: cd /work && sed -i 's/\r$//' fetch.sh inner_val9293.sh hook_evcap.sh evcap.sh && bash -n fetch.sh && bash -n inner_val9293.sh && bash -n hook_evcap.sh && bash -n evcap.sh && bash fetch.sh > /out/fetch
+ORDER OK PLAN-amendment-0.47.md on main 09e16666ea753fc8f5e482762dee696965121511467540b304c73728a92e877e
+PIN OK rootless/ocipull.py bb3230f0a211e1d9974ca65197f20863349f25c243c8c9fed841116a7df2b303
+fetched rootless/ocipull.py at 9f575600c13b (15098 bytes)
+PIN OK rootless/delphi_rootless.sh b57b83c5fc514ea4904f806df332ff60d8af6d1c46f0f9d006971a9c75d40ab2
+fetched rootless/delphi_rootless.sh at 9f575600c13b (9820 bytes)
+PIN OK rootless/delphi_env.sh fe14fd968d99dd95e1fec20ffed658b8f30dab632cb367916e47c953748b4689
+fetched rootless/delphi_env.sh at 9f575600c13b (1035 bytes)
+PIN OK jobs/dimu-ntuple-rl-v2/xrdfix.sh c816f9426d20dad5f37863065fa6d6165f1c8ae6772bea0f41dee1bc25955ce2
+PIN OK jobs/dimu-ntuple-rl-v3/evcap.sh 04ed7c8036120567473c2005c510565874794b56420452a7a94f1db816ce2643 (repository copy used)
+PIN RECORDED val9293/run_val9293.sh at 0b674847dc41 1292e23f4982ddea9ecbece6f1693f40a1abf4ba8ff7a0b72124a28cae3c8238
+bb3230f0a211e1d9974ca65197f20863349f25c243c8c9fed841116a7df2b303  ocipull.py
+b57b83c5fc514ea4904f806df332ff60d8af6d1c46f0f9d006971a9c75d40ab2  delphi_rootless.sh
+fe14fd968d99dd95e1fec20ffed658b8f30dab632cb367916e47c953748b4689  delphi_env.sh
+1292e23f4982ddea9ecbece6f1693f40a1abf4ba8ff7a0b72124a28cae3c8238  run_val9293.sh
+c816f9426d20dad5f37863065fa6d6165f1c8ae6772bea0f41dee1bc25955ce2  xrdfix.sh
+04ed7c8036120567473c2005c510565874794b56420452a7a94f1db816ce2643  evcap.sh
+f34741463f7a410e86eabbf4afdbec420db4e3f73f58ba388ecf4d223a8467a3  hook_evcap.sh
+eb71cd52334a827fe0b0b1337f3cf7b76600348a159b0d1beeb994e68ce7b240  inner_val9293.sh
+793ffdf9aafcc23ddcb952d5f6015507d931aac029304258275d06e4c81e1e25  fetch.sh
+fetch rc=0
+
+===== run-02-cd: cd /work && python -m py_compile ocipull.py > /out/compile.txt 2>&1; rc=$?; for f in delphi_rootless.sh delphi_env.sh run_val9293.sh inner_val9293.sh hook_evcap.sh xrdfix.sh evcap.sh; do bash -n $f >>
+syntax rc=0
+
+===== run-03-cd: cd /work && bash delphi_rootless.sh /work/inner_val9293.sh > /out/rootless.txt 2>&1; rc=$?; head -c 4000 /out/rootless.txt; echo; echo '[...]'; tail -c 12000 /out/rootless.txt; grep -E '^(OCIPULL|ROOT
+delphi-rootless 0.1.1 IMAGE=gitlab-registry.cern.ch/delphi/deployment/delphi/al9_64_xrd:latest CACHE=/data INNER=/work/inner_val9293.sh
+
+==== 22:16:08 host
+uid=0(root) gid=0(root) groups=0(root)
+Linux 242ce04780fd 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+8
+               total        used        free      shared  buff/cache   available
+Mem:            7943         630        5951           4        1545        7312
+Swap:           2048           0        2048
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  143G  814G  15% /
+overlay        1007G  143G  814G  15% /
+/dev/sdd       1007G  143G  814G  15% /data
+CapEff:	00000000000005fb
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+
+==== 22:16:08 1. pull and unpack the image
+OCIPULL: ok=True reused=True layers=0 seconds=1.9 stats=null error=
+9.5G	/data/delphi-al9/rootfs
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+ID="almalinux"
+delphi user id in image: 1000:1000
+/dev/sdd       1007G  143G  814G  15% /data
+
+==== 22:16:15 2. find proot binaries
+system proot: /usr/bin/proot
+  apt Version: 5.1.0-1.3+b1
+static proot sha256 db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0 (release SHA256SUMS: db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0)
+  |__|  |__|__\_____/\_____/\____| v5.5.0-25dc6a31
+static proot: /tmp/proot_static
+
+==== 22:16:16 3. try each way in (bash runs AND statx is translated)
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/colorzgrep.csh': No such file or directory
+ls: cannot access '/etc/profile.d/gawk.sh': No such file or directory
+ls: cannot access '/etc/profile.d/delphi.sh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+METHOD: proot_apt rc=0 inside=yes statx=no in 0 s
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/colorzgrep.csh': No such file or directory
+ls: cannot access '/etc/profile.d/gawk.sh': No such file or directory
+ls: cannot access '/etc/profile.d/delphi.sh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+METHOD: proot_apt_noseccomp rc=0 inside=yes statx=no in 1 s
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+STATX_OK
+total 92
+drwxr-xr-x  2 root root 4096 Dec  3 23:36 .
+drwxr-xr-x 77 root root 4096 Dec  3 23:36 ..
+-rw-r--r--  1 root root  196 Jan 31  2022 colorgrep.csh
+METHOD: proot_static rc=0 inside=yes statx=yes in 0 s
+method: proot_static statx=PASS
+
+==== 22:16:17 4. DELPHI environment: which user id gives the DELPHI tools
+  dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib
+  cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib
+  nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy
+  uid=1000 user=delphi HOME=/home/delphi source=login
+  CERN=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern
+  CERNLIB_XROOTD=ON
+  CERN_LEVEL=pro
+  CERN_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/lib
+  CERN_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/src/car
+  CERN_ROOT=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro
+  DELPHI=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826
+  DELPHI_BATCAVE=/delphi/pdl
+  DELPHI_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+  DELPHI_BLKD=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/blkd
+  DELPHI_CRA=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+  DELPHI_DAT=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/dat
+  DELPHI_DATA_ROOT=/eos/opendata/delphi
+  DELPHI_DDB=/eos/opendata/delphi/condition-data
+  DELPHI_DDB_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb/bin
+  DELPHI_DDB_DIR=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb
+  DELPHI_ENV_SOURCE=lo
+[...]
+elphi    4824 Dec  5 22:20 dump.cra.orig
+-rw-r--r-- 1 delphi delphi    6890 Dec  5 22:20 dump_car_structure.txt
+-rw-r--r-- 1 delphi delphi    1816 Dec  5 22:20 evcap_after.txt
+-rw-r--r-- 1 delphi delphi    1813 Dec  5 22:20 evcap_before.txt
+-rw-r--r-- 1 delphi delphi     352 Dec  5 22:20 input_files_val93.txt
+-rw-r--r-- 1 delphi delphi      61 Dec  5 22:20 mc_energies.txt
+-rw-r--r-- 1 delphi delphi       0 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31001.sdst.err.tail
+-rw-r--r-- 1 delphi delphi  244542 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31001.sdst.ev.txt.gz
+-rw-r--r-- 1 delphi delphi    3000 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31001.sdst.log.tail
+-rw-r--r-- 1 delphi delphi 1144014 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31001.sdst.pa.txt.gz
+-rw-r--r-- 1 delphi delphi       0 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31201.sdst.err.tail
+-rw-r--r-- 1 delphi delphi  245840 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31201.sdst.ev.txt.gz
+-rw-r--r-- 1 delphi delphi    3000 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31201.sdst.log.tail
+-rw-r--r-- 1 delphi delphi 1292966 Dec  5 22:22 mc_kk2f4146_qqpy_91.25_31201.sdst.pa.txt.gz
+-rw-r--r-- 1 delphi delphi     550 Dec  5 22:20 mc_versions.txt
+-rw-r--r-- 1 delphi delphi     409 Dec  5 22:22 runs.txt
+-rw-r--r-- 1 delphi delphi     244 Dec  5 22:20 skelana_sim_words.txt
+-rw-r--r-- 1 delphi delphi   70262 Dec  5 22:23 spectra_val93.json
+-rw-r--r-- 1 delphi delphi   70261 Dec  5 22:23 spectra_val93_hemi_w1e-2.json
+-rw-r--r-- 1 delphi delphi   70265 Dec  5 22:23 spectra_val93_hemi_w1e-3.json
+-rw-r--r-- 1 delphi delphi   70262 Dec  5 22:23 spectra_val93_hemi_w1e-4.json
+-rw-r--r-- 1 delphi delphi   70264 Dec  5 22:23 spectra_val93_hemi_w3e-3.json
+-rw-r--r-- 1 delphi delphi   70260 Dec  5 22:24 spectra_val93_hemi_w3e-4.json
+-rw-r--r-- 1 delphi delphi     839 Dec  5 22:20 user02_orig_head.txt
+-rw-r--r-- 1 delphi delphi    4107 Dec  5 22:22 validation_val93.json
+11M	/out/y93/ntuple
+1993 exit 0
+== y92 validation summary
+{
+ "tool": "mv2dimu validate 0.1.0",
+ "blind_min_gev": 5.0,
+ "data": {
+  "n_events": 45651,
+  "n_ihad4": 10412,
+  "n_nctr4_ge5": 10917,
+  "ecmas_q": [
+   91.25,
+   91.346,
+   91.362
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.07011,
+   "0.0001-0.001": 0.0339,
+   "0.001-0.01": 0.06425,
+   "0.01-0.1": 0.1504,
+   "0.1-1": 0.67297,
+   "out_of_range": 0.00836
+  },
+  "thrust_q": [
+   0.84475,
+   0.95555,
+   0.98428
+  ],
+  "nlep_per_had_event": {
+   "0": 4680,
+   "1": 3223,
+   "2": 1540,
+   "3": 610,
+   "4": 359
+  },
+  "kmu1_values_p_gt2": {
+   "0": 19263,
+   "1": 2789,
+   "31": 1424,
+   "17": 1279,
+   "16": 662,
+   "15": 639,
+   "19": 531,
+   "23": 527,
+   "3": 518,
+   "7": 283
+  },
+  "kel1_values_p_gt2": {
+   "0": 610,
+   "1": 13708,
+   "2": 10251,
+   "3": 768,
+   "4": 1577,
+   "5": 1001
+  },
+  "muon_lock_bit0": {
+   "1": 3556,
+   "0": 5096
+  },
+  "muon_abs_d0_q": [
+   0.00089,
+   0.17066,
+   999.0
+  ],
+  "muon_abs_z0_q": [
+   0.16127,
+   1.23995,
+   999.0
+  ],
+  "muon_abs_d0bs_q": [
+   0.00233,
+   0.10509,
+   6.5428
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.27533,
+   10.07357,
+   28.10724
+  ],
+  "zmumu": {
+   "n": 1126,
+   "hist_60_110_2gev": [
+    22,
+    12,
+    17,
+    12,
+    18,
+    15,
+    15,
+    18,
+    7,
+    14,
+    12,
+    28,
+    23,
+    38,
+    102,
+    116,
+    90,
+    36,
+    23,
+    11,
+    8,
+    9,
+    10,
+    7,
+    8
+   ],
+   "q": [
+    43.13945,
+    88.85234,
+    151.82258
+   ]
+  },
+  "jpsi_any": {
+   "n": 979,
+   "hist_2_4p5_0p1": [
+    11,
+    8,
+    9,
+    5,
+    5,
+    4,
+    6,
+    7,
+    2,
+    1,
+    0,
+    6,
+    3,
+    0,
+    1,
+    3,
+    0,
+    2,
+    1,
+    4,
+    2,
+    3,
+    3,
+    2,
+    3
+   ]
+  },
+  "jpsi_standard": {
+   "n": 20,
+   "hist_2_4p5_0p1": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "blind_pairs_not_computed": 429,
+  "n_files": 3
+ },
+ "mc": {
+  "n_events": 3057,
+  "n_ihad4": 2923,
+  "n_nctr4_ge5": 2983,
+  "ecmas_q": [
+   91.25,
+   91.25,
+   91.25
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06603,
+   "0.0001-0.001": 0.03182,
+   "0.001-0.01": 0.05337,
+   "0.01-0.1": 0.14266,
+   "0.1-1": 0.70612
+  },
+  "thrust_q": [
+   0.84012,
+   0.95356,
+   0.98375
+  ],
+  "nlep_per_had_event": {
+   "0": 1369,
+   "1": 863,
+   "2": 413,
+   "3": 192,
+   "4": 86
+  },
+  "kmu1_values_p_gt2": {
+   "0": 5453,
+   "1": 490,
+   "16": 86,
+   "17": 79,
+   "31": 71,
+   "3": 61,
+   "15": 60,
+   "19": 41,
+   "23": 31,
+   "7": 29,
+   "25": 2,
+   "27": 1
+  },
+  "kel1_values_p_gt2": {
+   "0": 154,
+   "1": 3204,
+   "2": 2147,
+   "3": 245,
+   "4": 449,
+   "5": 206
+  },
+  "muon_lock_bit0": {
+   "0": 860,
+   "1": 92
+  },
+  "muon_abs_d0_q": [
+   0.00046,
+   0.00724,
+   0.57378
+  ],
+  "muon_abs_z0_q": [
+   0.09185,
+   0.61071,
+   1.82518
+  ],
+  "muon_abs_d0bs_q": [
+   0.00159,
+   0.01144,
+   0.57397
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.07487,
+   9.47625,
+   23.92227
+  ],
+  "zmumu": {
+   "n": 0,
+   "hist_60_110_2gev": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "q": null
+  },
+  "jpsi_any": {
+   "n": 232,
+   "hist_2_4p5_0p1": [
+    2,
+    2,
+    0,
+    1,
+    3,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  "jpsi_standard": {
+   "n": 2,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "blind_pairs_not_computed": 0,
+  "mc_os_dimuon_had_0_50_2p5gev": [
+   217,
+   15,
+   26,
+   20,
+   20,
+   14,
+   8,
+   3,
+   2,
+   3,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "mc_os_dimuon_had_btag001_0_50_2p5gev": [
+   76,
+   5,
+   9,
+   11,
+   13,
+   5,
+   
+== y92 runs
+data Y13723.1.al rc=0 events=15941 particle_lines=29040 xrdcp_s=10 run_s=33
+data Y13723.58.al rc=0 events=14549 particle_lines=44002 xrdcp_s=10 run_s=21
+data Y13723.115.al rc=0 events=15161 particle_lines=49478 xrdcp_s=11 run_s=21
+mc kk2f4146_qqpy_91.25_21001.sdst rc=0 events=2999 particle_lines=31059 xrdcp_s=8 run_s=8
+mc kk2f4146_qqpy_91.25_21102.sdst rc=0 events=58 particle_lines=712 xrdcp_s=3 run_s=0
+== y93 validation summary
+{
+ "tool": "mv2dimu validate 0.1.0",
+ "blind_min_gev": 5.0,
+ "data": {
+  "n_events": 48062,
+  "n_ihad4": 12200,
+  "n_nctr4_ge5": 12834,
+  "ecmas_q": [
+   89.482,
+   91.254,
+   91.372
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06713,
+   "0.0001-0.001": 0.03361,
+   "0.001-0.01": 0.05877,
+   "0.01-0.1": 0.14459,
+   "0.1-1": 0.67795,
+   "out_of_range": 0.01795
+  },
+  "thrust_q": [
+   0.84285,
+   0.95677,
+   0.98596
+  ],
+  "nlep_per_had_event": {
+   "0": 6154,
+   "1": 3495,
+   "2": 1648,
+   "3": 608,
+   "4": 295
+  },
+  "kmu1_values_p_gt2": {
+   "0": 20223,
+   "1": 2815,
+   "31": 914,
+   "17": 859,
+   "15": 824,
+   "3": 542,
+   "16": 490,
+   "23": 364,
+   "7": 343,
+   "19": 339
+  },
+  "kel1_values_p_gt2": {
+   "0": 588,
+   "1": 14087,
+   "2": 9234,
+   "3": 772,
+   "4": 1826,
+   "5": 1206
+  },
+  "muon_lock_bit0": {
+   "0": 4772,
+   "1": 2718
+  },
+  "muon_abs_d0_q": [
+   0.00087,
+   0.10112,
+   999.0
+  ],
+  "muon_abs_z0_q": [
+   0.15429,
+   1.07531,
+   999.0
+  ],
+  "muon_abs_d0bs_q": [
+   0.00266,
+   0.07038,
+   6.0933
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.25865,
+   10.42267,
+   28.71704
+  ],
+  "zmumu": {
+   "n": 921,
+   "hist_60_110_2gev": [
+    12,
+    16,
+    20,
+    15,
+    10,
+    8,
+    13,
+    8,
+    15,
+    13,
+    17,
+    17,
+    42,
+    44,
+    59,
+    102,
+    63,
+    36,
+    18,
+    11,
+    9,
+    6,
+    4,
+    7,
+    7
+   ],
+   "q": [
+    44.17181,
+    88.8286,
+    158.55409
+   ]
+  },
+  "jpsi_any": {
+   "n": 1058,
+   "hist_2_4p5_0p1": [
+    7,
+    6,
+    6,
+    3,
+    4,
+    2,
+    6,
+    6,
+    3,
+    1,
+    3,
+    4,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    4,
+    6,
+    0,
+    2,
+    2,
+    4,
+    2
+   ]
+  },
+  "jpsi_standard": {
+   "n": 26,
+   "hist_2_4p5_0p1": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "blind_pairs_not_computed": 321,
+  "n_files": 3
+ },
+ "mc": {
+  "n_events": 5999,
+  "n_ihad4": 5719,
+  "n_nctr4_ge5": 5869,
+  "ecmas_q": [
+   91.25,
+   91.25,
+   91.25
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06732,
+   "0.0001-0.001": 0.03532,
+   "0.001-0.01": 0.05945,
+   "0.01-0.1": 0.14286,
+   "0.1-1": 0.69505
+  },
+  "thrust_q": [
+   0.84675,
+   0.95705,
+   0.98465
+  ],
+  "nlep_per_had_event": {
+   "0": 2833,
+   "1": 1684,
+   "2": 759,
+   "3": 296,
+   "4": 147
+  },
+  "kmu1_values_p_gt2": {
+   "0": 9491,
+   "1": 889,
+   "16": 175,
+   "17": 160,
+   "31": 159,
+   "3": 101,
+   "15": 93,
+   "19": 69,
+   "23": 52,
+   "7": 51,
+   "25": 5,
+   "9": 4
+  },
+  "kel1_values_p_gt2": {
+   "0": 283,
+   "1": 6062,
+   "2": 3509,
+   "3": 378,
+   "4": 727,
+   "5": 295
+  },
+  "muon_lock_bit0": {
+   "0": 1609,
+   "1": 154
+  },
+  "muon_abs_d0_q": [
+   0.00057,
+   0.00743,
+   0.6581
+  ],
+  "muon_abs_z0_q": [
+   0.11287,
+   0.58953,
+   1.85659
+  ],
+  "muon_abs_d0bs_q": [
+   0.00229,
+   0.01457,
+   0.65714
+  ],
+  "pmiss_lepton_had_events_q": [
+   2.85199,
+   10.01982,
+   25.73693
+  ],
+  "zmumu": {
+   "n": 0,
+   "hist_60_110_2gev": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "q": null
+  },
+  "jpsi_any": {
+   "n": 396,
+   "hist_2_4p5_0p1": [
+    2,
+    4,
+    1,
+    1,
+    4,
+    1,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "jpsi_standard": {
+   "n": 7,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "blind_pairs_not_computed": 0,
+  "mc_os_dimuon_had_0_50_2p5gev": [
+   368,
+   28,
+   56,
+   46,
+   27,
+   20,
+   9,
+   7,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "mc_os_dimuon_had_btag001_0_50_2p5gev": [
+   89,
+   7,
+   19,
+   11,
+   10,
+   5,
+
+== y93 runs
+data Y12340.1.al rc=0 events=15434 particle_lines=36852 xrdcp_s=11 run_s=26
+data Y12340.61.al rc=0 events=13565 particle_lines=50394 xrdcp_s=9 run_s=20
+data Y12340.121.al rc=0 events=19063 particle_lines=31056 xrdcp_s=9 run_s=25
+mc kk2f4146_qqpy_91.25_31001.sdst rc=0 events=2999 particle_lines=25011 xrdcp_s=7 run_s=9
+mc kk2f4146_qqpy_91.25_31201.sdst rc=0 events=3000 particle_lines=28226 xrdcp_s=9 run_s=8
+VAL9293_RL: run_val9293 rc=0
+VAL9293_RL_RUN: y92 data Y13723.1.al rc=0 events=15941 particle_lines=29040 xrdcp_s=10 run_s=33
+VAL9293_RL_RUN: y92 data Y13723.58.al rc=0 events=14549 particle_lines=44002 xrdcp_s=10 run_s=21
+VAL9293_RL_RUN: y92 data Y13723.115.al rc=0 events=15161 particle_lines=49478 xrdcp_s=11 run_s=21
+VAL9293_RL_RUN: y92 mc kk2f4146_qqpy_91.25_21001.sdst rc=0 events=2999 particle_lines=31059 xrdcp_s=8 run_s=8
+VAL9293_RL_RUN: y92 mc kk2f4146_qqpy_91.25_21102.sdst rc=0 events=58 particle_lines=712 xrdcp_s=3 run_s=0
+VAL9293_RL_RUN: y93 data Y12340.1.al rc=0 events=15434 particle_lines=36852 xrdcp_s=11 run_s=26
+VAL9293_RL_RUN: y93 data Y12340.61.al rc=0 events=13565 particle_lines=50394 xrdcp_s=9 run_s=20
+VAL9293_RL_RUN: y93 data Y12340.121.al rc=0 events=19063 particle_lines=31056 xrdcp_s=9 run_s=25
+VAL9293_RL_RUN: y93 mc kk2f4146_qqpy_91.25_31001.sdst rc=0 events=2999 particle_lines=25011 xrdcp_s=7 run_s=9
+VAL9293_RL_RUN: y93 mc kk2f4146_qqpy_91.25_31201.sdst rc=0 events=3000 particle_lines=28226 xrdcp_s=9 run_s=8
+inner rc=0 in 462 s
+ROOTLESS: R0=PASS R1=PASS method=proot_static statx=PASS env=PASS id=1000:1000 xrdfs=PASS inner_rc=0 version=0.1.1
+OCIPULL: ok=True reused=True layers=0 seconds=1.9 stats=null error=
+METHOD: proot_apt rc=0 inside=yes statx=no in 0 s
+METHOD: proot_apt_noseccomp rc=0 inside=yes statx=no in 1 s
+METHOD: proot_static rc=0 inside=yes statx=yes in 0 s
+DELPHIENV: env=PASS id=1000:1000 method=proot_static dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy 
+XRDFIX: XrdCl versioned-default-dir -> /tmp/mv2xrd/libXrdCl.so copied from /usr/lib64/libXrdCl.so.3.0.0
+XRDFIX: XrdPosix versioned-default-dir -> /tmp/mv2xrd/libXrdPosix.so copied from /usr/lib64/libXrdPosix.so.3.0.0
+XRDFIX: XrdPosixPreload unversioned-present -> /tmp/mv2xrd/libXrdPosixPreload.so copied from /usr/lib64/libXrdPosixPreload.so.2.0.0
+XRDFIX: XrdUtils versioned-default-dir -> /tmp/mv2xrd/libXrdUtils.so copied from /usr/lib64/libXrdUtils.so.3.0.0
+XRDFIX: version=0.1.0 result=READY names=XrdCl,XrdPosix,XrdPosixPreload,XrdUtils
+VAL9293_PIN: analysis downloads at 5daccc46608c7a47c577bdbaa974745778e7f2e9; hook at line 66
+EVCAP_HOOK: inserted after the USER02 swap (108)
+EVCAP: version=0.1.0 result=LIFTED files=dump.car lines=1
+1992 exit 0
+EVCAP: version=0.1.0 result=LIFTED files=dump.car lines=1
+1993 exit 0
+VAL9293_RL: run_val9293 rc=0
+VAL9293_RL_RUN: y92 data Y13723.1.al rc=0 events=15941 particle_lines=29040 xrdcp_s=10 run_s=33
+VAL9293_RL_RUN: y92 data Y13723.58.al rc=0 events=14549 particle_lines=44002 xrdcp_s=10 run_s=21
+VAL9293_RL_RUN: y92 data Y13723.115.al rc=0 events=15161 particle_lines=49478 xrdcp_s=11 run_s=21
+VAL9293_RL_RUN: y92 mc kk2f4146_qqpy_91.25_21001.sdst rc=0 events=2999 particle_lines=31059 xrdcp_s=8 run_s=8
+VAL9293_RL_RUN: y92 mc kk2f4146_qqpy_91.25_21102.sdst rc=0 events=58 particle_lines=712 xrdcp_s=3 run_s=0
+VAL9293_RL_RUN: y93 data Y12340.1.al rc=0 events=15434 particle_lines=36852 xrdcp_s=11 run_s=26
+VAL9293_RL_RUN: y93 data Y12340.61.al rc=0 events=13565 particle_lines=50394 xrdcp_s=9 run_s=20
+VAL9293_RL_RUN: y93 data Y12340.121.al rc=0 events=19063 particle_lines=31056 xrdcp_s=9 run_s=25
+VAL9293_RL_RUN: y93 mc kk2f4146_qqpy_91.25_31001.sdst rc=0 events=2999 particle_lines=25011 xrdcp_s=7 run_s=9
+VAL9293_RL_RUN: y93 mc kk2f4146_qqpy_91.25_31201.sdst rc=0 events=3000 particle_lines=28226 xrdcp_s=9 run_s=8
+inner rc=0 in 462 s
+ROOTLESS: R0=PASS R1=PASS method=proot_static statx=PASS env=PASS id=1000:1000 xrdfs=PASS inner_rc=0 version=0.1.1
+--- VALIDATION_JSON y92
+{
+ "tool": "mv2dimu validate 0.1.0",
+ "blind_min_gev": 5.0,
+ "data": {
+  "n_events": 45651,
+  "n_ihad4": 10412,
+  "n_nctr4_ge5": 10917,
+  "ecmas_q": [
+   91.25,
+   91.346,
+   91.362
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.07011,
+   "0.0001-0.001": 0.0339,
+   "0.001-0.01": 0.06425,
+   "0.01-0.1": 0.1504,
+   "0.1-1": 0.67297,
+   "out_of_range": 0.00836
+  },
+  "thrust_q": [
+   0.84475,
+   0.95555,
+   0.98428
+  ],
+  "nlep_per_had_event": {
+   "0": 4680,
+   "1": 3223,
+   "2": 1540,
+   "3": 610,
+   "4": 359
+  },
+  "kmu1_values_p_gt2": {
+   "0": 19263,
+   "1": 2789,
+   "31": 1424,
+   "17": 1279,
+   "16": 662,
+   "15": 639,
+   "19": 531,
+   "23": 527,
+   "3": 518,
+   "7": 283
+  },
+  "kel1_values_p_gt2": {
+   "0": 610,
+   "1": 13708,
+   "2": 10251,
+   "3": 768,
+   "4": 1577,
+   "5": 1001
+  },
+  "muon_lock_bit0": {
+   "1": 3556,
+   "0": 5096
+  },
+  "muon_abs_d0_q": [
+   0.00089,
+   0.17066,
+   999.0
+  ],
+  "muon_abs_z0_q": [
+   0.16127,
+   1.23995,
+   999.0
+  ],
+  "muon_abs_d0bs_q": [
+   0.00233,
+   0.10509,
+   6.5428
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.27533,
+   10.07357,
+   28.10724
+  ],
+  "zmumu": {
+   "n": 1126,
+   "hist_60_110_2gev": [
+    22,
+    12,
+    17,
+    12,
+    18,
+    15,
+    15,
+    18,
+    7,
+    14,
+    12,
+    28,
+    23,
+    38,
+    102,
+    116,
+    90,
+    36,
+    23,
+    11,
+    8,
+    9,
+    10,
+    7,
+    8
+   ],
+   "q": [
+    43.13945,
+    88.85234,
+    151.82258
+   ]
+  },
+  "jpsi_any": {
+   "n": 979,
+   "hist_2_4p5_0p1": [
+    11,
+    8,
+    9,
+    5,
+    5,
+    4,
+    6,
+    7,
+    2,
+    1,
+    0,
+    6,
+    3,
+    0,
+    1,
+    3,
+    0,
+    2,
+    1,
+    4,
+    2,
+    3,
+    3,
+    2,
+    3
+   ]
+  },
+  "jpsi_standard": {
+   "n": 20,
+   "hist_2_4p5_0p1": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "blind_pairs_not_computed": 429,
+  "n_files": 3
+ },
+ "mc": {
+  "n_events": 3057,
+  "n_ihad4": 2923,
+  "n_nctr4_ge5": 2983,
+  "ecmas_q": [
+   91.25,
+   91.25,
+   91.25
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06603,
+   "0.0001-0.001": 0.03182,
+   "0.001-0.01": 0.05337,
+   "0.01-0.1": 0.14266,
+   "0.1-1": 0.70612
+  },
+  "thrust_q": [
+   0.84012,
+   0.95356,
+   0.98375
+  ],
+  "nlep_per_had_event": {
+   "0": 1369,
+   "1": 863,
+   "2": 413,
+   "3": 192,
+   "4": 86
+  },
+  "kmu1_values_p_gt2": {
+   "0": 5453,
+   "1": 490,
+   "16": 86,
+   "17": 79,
+   "31": 71,
+   "3": 61,
+   "15": 60,
+   "19": 41,
+   "23": 31,
+   "7": 29,
+   "25": 2,
+   "27": 1
+  },
+  "kel1_values_p_gt2": {
+   "0": 154,
+   "1": 3204,
+   "2": 2147,
+   "3": 245,
+   "4": 449,
+   "5": 206
+  },
+  "muon_lock_bit0": {
+   "0": 860,
+   "1": 92
+  },
+  "muon_abs_d0_q": [
+   0.00046,
+   0.00724,
+   0.57378
+  ],
+  "muon_abs_z0_q": [
+   0.09185,
+   0.61071,
+   1.82518
+  ],
+  "muon_abs_d0bs_q": [
+   0.00159,
+   0.01144,
+   0.57397
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.07487,
+   9.47625,
+   23.92227
+  ],
+  "zmumu": {
+   "n": 0,
+   "hist_60_110_2gev": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "q": null
+  },
+  "jpsi_any": {
+   "n": 232,
+   "hist_2_4p5_0p1": [
+    2,
+    2,
+    0,
+    1,
+    3,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  "jpsi_standard": {
+   "n": 2,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "blind_pairs_not_computed": 0,
+  "mc_os_dimuon_had_0_50_2p5gev": [
+   217,
+   15,
+   26,
+   20,
+   20,
+   14,
+   8,
+   3,
+   2,
+   3,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "mc_os_dimuon_had_btag001_0_50_2p5gev": [
+   76,
+   5,
+   9,
+   11,
+   13,
+   5,
+   4,
+   2,
+   1,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_files": 2
+ }
+}
+--- VALIDATION_JSON y93
+{
+ "tool": "mv2dimu validate 0.1.0",
+ "blind_min_gev": 5.0,
+ "data": {
+  "n_events": 48062,
+  "n_ihad4": 12200,
+  "n_nctr4_ge5": 12834,
+  "ecmas_q": [
+   89.482,
+   91.254,
+   91.372
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06713,
+   "0.0001-0.001": 0.03361,
+   "0.001-0.01": 0.05877,
+   "0.01-0.1": 0.14459,
+   "0.1-1": 0.67795,
+   "out_of_range": 0.01795
+  },
+  "thrust_q": [
+   0.84285,
+   0.95677,
+   0.98596
+  ],
+  "nlep_per_had_event": {
+   "0": 6154,
+   "1": 3495,
+   "2": 1648,
+   "3": 608,
+   "4": 295
+  },
+  "kmu1_values_p_gt2": {
+   "0": 20223,
+   "1": 2815,
+   "31": 914,
+   "17": 859,
+   "15": 824,
+   "3": 542,
+   "16": 490,
+   "23": 364,
+   "7": 343,
+   "19": 339
+  },
+  "kel1_values_p_gt2": {
+   "0": 588,
+   "1": 14087,
+   "2": 9234,
+   "3": 772,
+   "4": 1826,
+   "5": 1206
+  },
+  "muon_lock_bit0": {
+   "0": 4772,
+   "1": 2718
+  },
+  "muon_abs_d0_q": [
+   0.00087,
+   0.10112,
+   999.0
+  ],
+  "muon_abs_z0_q": [
+   0.15429,
+   1.07531,
+   999.0
+  ],
+  "muon_abs_d0bs_q": [
+   0.00266,
+   0.07038,
+   6.0933
+  ],
+  "pmiss_lepton_had_events_q": [
+   3.25865,
+   10.42267,
+   28.71704
+  ],
+  "zmumu": {
+   "n": 921,
+   "hist_60_110_2gev": [
+    12,
+    16,
+    20,
+    15,
+    10,
+    8,
+    13,
+    8,
+    15,
+    13,
+    17,
+    17,
+    42,
+    44,
+    59,
+    102,
+    63,
+    36,
+    18,
+    11,
+    9,
+    6,
+    4,
+    7,
+    7
+   ],
+   "q": [
+    44.17181,
+    88.8286,
+    158.55409
+   ]
+  },
+  "jpsi_any": {
+   "n": 1058,
+   "hist_2_4p5_0p1": [
+    7,
+    6,
+    6,
+    3,
+    4,
+    2,
+    6,
+    6,
+    3,
+    1,
+    3,
+    4,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    4,
+    6,
+    0,
+    2,
+    2,
+    4,
+    2
+   ]
+  },
+  "jpsi_standard": {
+   "n": 26,
+   "hist_2_4p5_0p1": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "blind_pairs_not_computed": 321,
+  "n_files": 3
+ },
+ "mc": {
+  "n_events": 5999,
+  "n_ihad4": 5719,
+  "n_nctr4_ge5": 5869,
+  "ecmas_q": [
+   91.25,
+   91.25,
+   91.25
+  ],
+  "btag_event_prob_pos_ip": {
+   "0-0.0001": 0.06732,
+   "0.0001-0.001": 0.03532,
+   "0.001-0.01": 0.05945,
+   "0.01-0.1": 0.14286,
+   "0.1-1": 0.69505
+  },
+  "thrust_q": [
+   0.84675,
+   0.95705,
+   0.98465
+  ],
+  "nlep_per_had_event": {
+   "0": 2833,
+   "1": 1684,
+   "2": 759,
+   "3": 296,
+   "4": 147
+  },
+  "kmu1_values_p_gt2": {
+   "0": 9491,
+   "1": 889,
+   "16": 175,
+   "17": 160,
+   "31": 159,
+   "3": 101,
+   "15": 93,
+   "19": 69,
+   "23": 52,
+   "7": 51,
+   "25": 5,
+   "9": 4
+  },
+  "kel1_values_p_gt2": {
+   "0": 283,
+   "1": 6062,
+   "2": 3509,
+   "3": 378,
+   "4": 727,
+   "5": 295
+  },
+  "muon_lock_bit0": {
+   "0": 1609,
+   "1": 154
+  },
+  "muon_abs_d0_q": [
+   0.00057,
+   0.00743,
+   0.6581
+  ],
+  "muon_abs_z0_q": [
+   0.11287,
+   0.58953,
+   1.85659
+  ],
+  "muon_abs_d0bs_q": [
+   0.00229,
+   0.01457,
+   0.65714
+  ],
+  "pmiss_lepton_had_events_q": [
+   2.85199,
+   10.01982,
+   25.73693
+  ],
+  "zmumu": {
+   "n": 0,
+   "hist_60_110_2gev": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "q": null
+  },
+  "jpsi_any": {
+   "n": 396,
+   "hist_2_4p5_0p1": [
+    2,
+    4,
+    1,
+    1,
+    4,
+    1,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "jpsi_standard": {
+   "n": 7,
+   "hist_2_4p5_0p1": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "blind_pairs_not_computed": 0,
+  "mc_os_dimuon_had_0_50_2p5gev": [
+   368,
+   28,
+   56,
+   46,
+   27,
+   20,
+   9,
+   7,
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "mc_os_dimuon_had_btag001_0_50_2p5gev": [
+   89,
+   7,
+   19,
+   11,
+   10,
+   5,
+   2,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_files": 2
+ }
+}

@@ -1,0 +1,5 @@
+/eos/opendata/delphi/collision-data/Y12340/Y12340.1.al
+/eos/opendata/delphi/collision-data/Y12340/Y12340.61.al
+/eos/opendata/delphi/collision-data/Y12340/Y12340.121.al
+/eos/opendata/delphi/simulated-data/cern/kk2f4146/v93d/91.25/kk2f4146_qqpy_91.25_31001.sdst
+/eos/opendata/delphi/simulated-data/cern/kk2f4146/v93d/91.25/kk2f4146_qqpy_91.25_31201.sdst
