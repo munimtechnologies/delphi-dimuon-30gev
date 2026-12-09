@@ -1,0 +1,177 @@
+00000    
+          - MAX. DZ AFTER FIT                  0.500000000    
+          - MAX. R FROM TKCIRC             :    80.0000000    
+          - MIN. R FROM TKCIRC             :    0.00000000    
+          - SCALED DIST. TO PRIM. VERTEX   :    20.0000000    
+          - SCALED DIST. IN FRONT OF R=5CM :    2.00000000    
+          - SC. DIST. OF FMP IN FRONT OF R :    5.00000000    
+          - MIN. ANGLE PVSV TO COMB. MOM.  :    1.99999996E-02
+          - MIN. PROBABILITY FOR CHI2 FIT  :    1.99999996E-02
+                                             
+          3) FOR CAND. TO MULTI-VERTEX       
+          - MAX. DIST. TO VERTEX IN XY     :   0.600000024    
+          - MAX. DIST. TO VERTEX IN Z      :   0.600000024    
+          - MAX. DIST. TO VERTEX IN R      :    1.00000000E+09
+          - MAX. DIST. TO VERTEX IN PHI    :    1.00000000E+09
+          - MAX. CONTRIBUTION TO CHI2      :    1.00000000    
+                                             
+          4) FOR PAIRS OF VERTICES:          
+             DO NOT CREATE NEW VERTEX, IF    
+             CONSISTENT WITHIN FOLLOWING     
+             VALUES:                         
+          - DISTANCE IN PHI                :    0.00000000    
+          - DISTANCE IN R                  :    0.00000000    
+          - DISTANCE IN Z                  :    0.00000000    
+                                             
+ ********************************************
+ ********************************************
+
+ --> FIRST CALL TO PXIVHAD !
+
+ ************************************************************************
+ *                                                                      *
+ *          RECDSR - D*+ Reconstruction Program V1.0                    *
+ *                                                                      *
+ *          Version Date: 26/10/17 Time:  7:54                          *
+ *                                                                      *
+ *          Comments and Suggestions to Dietrich.Liko@cern.ch           *
+ *                                                                      *
+ ************************************************************************
+  
+ %PHDST-I-CREPDS, Start of DES-file compilation
+ %PHDST-I-MINIDST, List of new banks:
+                   MVDH   Link = -21
+                   V0ID   Link = -22
+                   UTER   Link = -23
+                   PXPC   Link = -24
+                   BTAG   Link = -25
+                   NTRK   Link = -26
+                   V0TK   Link = -27
+                   PVS    Link = -28
+                   STSH   Link = -29
+                   EFLO   Link = -30
+                   DSTR   Link = -31
+ %PHDST-I-MINIDST, List of new pilot blocklets:
+                   VERS   ID  1   SUBID       0
+                   NTRI   ID  2   SUBID       0
+                   IDEN   ID  7   SUBID       0
+ %PHDST-I-MINIDST, List of new extra modules:
+                   PA.EMNC            NB  22
+                   PA.HCNC            NB  23
+                   PA.MUID            NB  24
+                   PA.ELID            NB  25
+                   PA.HAID            NB  26
+                   PA.MUFI            NB  27
+                   PA.ELTR            NB  28
+                   PA.ODHI            NB  29
+                   PA.PHOT            NB  30
+                   PA.OTRK            NB  31
+                   PA.NMUS            NB  32
+                   PA.SSTC            NB  33
+ %PHDST-I-CREPDS, End of DES-file compilation
+  
+
+    +---------------------------------------------+
+    | Fold=1 MCBS=1 Sigma's= 0.0150 0.0010 0.7000 |
+    +---------------------------------------------+
+
+   -1000/     2--I-VDMCBS: 3 PV is at  -0.1013  -0.0004   0.2791               
+   -1000/     2--I-VDMCBS: 4 XYZV is at  -0.0915  -0.0014   0.9101             
+   -1000/     3--I-VDMCBS: 3 PV is at  -0.0969  -0.0002  -1.0934               
+   -1000/     3--I-VDMCBS: 4 XYZV is at  -0.0772   0.0017  -0.2375             
+ %PHDST-I-PHQUES, system End-Of-File
+ %PHDST-I-PHPERI, close file simana.fadana
+  
+ %PHDST-I-PHENDO, END OF WORK with disk file ( stream 1 )
+                  "simana.sdst"
+                  Total of            4  d/s saved
+  
+ %PHDST-I-PHPERI, close file simana.sdst
+   1. Total number  of input events       3
+   2. Number of SOR or SOS  records       1
+   3. Hadronic  Z0  selected events       0
+   4.  //      Team4 cut     events       0
+   5.  //      open  cut     events       0
+   6.  //      Ch   tr P>0.2 events       0
+   7.  //      Ch   tr P>0.4 events       0
+   8.  //      Ch+N tr P>0.2 events       0
+   9.  //      Ch+N tr P>0.4 events       0
+  10. Tagged Mu (P>3 Gev) in events       6
+  11. Events with tagged Muons            3
+  12. Number of STL Muons in events       6
+  13. Number of all Muons in events       6
+  14. Muons identified as thight          5
+  15. Muons identified as standard        6
+  16. Muons identified as loose           6
+  17. Muons identified by HAC only        2
+  18. Tagged El (P>3 Gev) in events       6
+  19. Events with tagged Electrons        3
+  20. Number of STL Elect.in events       6
+  21. Number of ST  Elect.in events       0
+  22. Number of all Elect.in events       6
+  23. Elect. identified as loose          0
+  24. Elect. identified as standard       0
+  25. Elect. identified as thight         0
+  26. Kaons identified as loose           0
+  27. Kaons identified as standard        0
+  28. Kaons identified as thight          0
+  29. Protons identified as loose         0
+  30. Protons identified as thight        0
+  31. Protons identified as loose         0
+
+ MZEND.   Usage statistics for  3 dynamic stores.
+
+   Map of store  0 /PHDST/ 
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1        61     19369   1400006       4     0     0     0     0
+    2 QDIV2    1 1   1370488         0   1400006       0     0     0     0     0
+    3 RUN_DATA 0 1   1370488     16148    300000       0     0     0     0     0
+   20 system   1 8   1400006     12560   1400006       0     0     1     0     0
+
+   Map of store  1 /PAWC/  
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         2         0     99585       0     0     0     0     0
+    2 QDIV2    1 1     99185      1080     99585       0     0     0     0     0
+   20 system   1 8     99585       111     99585       0     0     0     0     0
+
+   Map of store  2 /PHMSTO/
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         1      1235     99603       3     0     0     0     0
+    2 QDIV2    1 1     99203         0     99603       0     0     0     0     0
+   20 system   1 8     99603       111     99603       0     0     0     0     0
+ %PHDST-I-PHEND, Processed         1 Files
+ %PHDST-I-PHEND, Processed         5 Records
+ %PHDST-I-PHEND, Processed         4 Selected records
+ %PHDST-I-PHEND, Processed         3 DST records
+ %PHDST-I-PHEND, Processed         3 Selected DST records
+  
+ %PHDST-I-PHEND, Written           1 Files
+ %PHDST-I-PHEND, Written           4 Records
+## INFO ::  
+## INFO :: RunShortDST:: started  Tue Dec  8 21:09:50 2026
+## INFO :: RunShortDST:: finished Tue Dec  8 21:09:50 2026
+## INFO :: 
+
+*************************************************
+***
+*** Running on 879e8bca1247
+*** Started at  Tue Dec  8 21:09:47 2026
+*** Finished at Tue Dec  8 21:09:50 2026
+***
+*************************************************
+

@@ -1,0 +1,14 @@
+3:NEVMAX 400
+58:EBEAM 45.594
+66:XYZP    -0.100 0.0000 -.800
+67:XYZW     0.012 0.0005 0.740
+68:C-- XYZP    -0.29  0.0116 -.5
+69:C-- XYZW     0.011 0.001 0.750
+74:IGENER 0
+84:JSHORT   TRUE
+85:LUDECV   TRUE
+95:C *********************** PARAMETERS FOR IGENER= 1 OR 14 **************
+99:C-- IGENER   14
+106:C *********************** PARAMETERS FOR IGENER= 2 ********************
+117:C *********************** PARAMETERS FOR IGENER= 3 ********************
+126:C *********************** PARAMETERS FOR IGENER= 5 ********************

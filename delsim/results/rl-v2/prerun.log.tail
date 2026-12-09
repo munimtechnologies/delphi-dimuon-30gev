@@ -1,0 +1,96 @@
+ End-Of-File
+ %PHDST-I-PHPERI, close file simana.fadana
+  
+ %PHDST-I-PHENDO, END OF WORK with disk file ( stream 1 )
+                  "simana.sdst"
+                  Total of            6  d/s saved
+  
+ %PHDST-I-PHPERI, close file simana.sdst
+   1. Total number  of input events       5
+   2. Number of SOR or SOS  records       1
+   3. Hadronic  Z0  selected events       4
+   4.  //      Team4 cut     events       4
+   5.  //      open  cut     events       4
+   6.  //      Ch   tr P>0.2 events       4
+   7.  //      Ch   tr P>0.4 events       4
+   8.  //      Ch+N tr P>0.2 events       4
+   9.  //      Ch+N tr P>0.4 events       4
+  10. Tagged Mu (P>3 Gev) in events       8
+  11. Events with tagged Muons            5
+  12. Number of STL Muons in events       7
+  13. Number of all Muons in events       8
+  14. Muons identified as thight          6
+  15. Muons identified as standard        6
+  16. Muons identified as loose           7
+  17. Muons identified by HAC only        5
+  18. Tagged El (P>3 Gev) in events      10
+  19. Events with tagged Electrons        5
+  20. Number of STL Elect.in events      15
+  21. Number of ST  Elect.in events       1
+  22. Number of all Elect.in events      21
+  23. Elect. identified as loose          7
+  24. Elect. identified as standard       4
+  25. Elect. identified as thight         2
+  26. Kaons identified as loose           9
+  27. Kaons identified as standard        7
+  28. Kaons identified as thight          7
+  29. Protons identified as loose         5
+  30. Protons identified as thight        4
+  31. Protons identified as loose         4
+
+ MZEND.   Usage statistics for  3 dynamic stores.
+
+   Map of store  0 /PHDST/ 
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1        61     39272   1400006       6     0     0     0     0
+    2 QDIV2    1 1   1371117         0   1400006       0     0     0     0     0
+    3 RUN_DATA 0 1   1371117     15519    300000       0     0     0     0     0
+   20 system   1 8   1400006     12560   1400006       0     0     1     0     0
+
+   Map of store  1 /PAWC/  
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         2         0     99585       0     0     0     0     0
+    2 QDIV2    1 1     99185      1080     99585       0     0     0     0     0
+   20 system   1 8     99585       111     99585       0     0     0     0     0
+
+   Map of store  2 /PHMSTO/
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         1     13824     99603       5     0     0     0     0
+    2 QDIV2    1 1     99203         0     99603       0     0     0     0     0
+   20 system   1 8     99603       111     99603       0     0     0     0     0
+ %PHDST-I-PHEND, Processed         1 Files
+ %PHDST-I-PHEND, Processed         7 Records
+ %PHDST-I-PHEND, Processed         6 Selected records
+ %PHDST-I-PHEND, Processed         5 DST records
+ %PHDST-I-PHEND, Processed         5 Selected DST records
+  
+ %PHDST-I-PHEND, Written           1 Files
+ %PHDST-I-PHEND, Written           6 Records
+## INFO ::  
+## INFO :: RunShortDST:: started  Tue Dec  8 21:09:57 2026
+## INFO :: RunShortDST:: finished Tue Dec  8 21:09:57 2026
+## INFO :: 
+
+*************************************************
+***
+*** Running on 879e8bca1247
+*** Started at  Tue Dec  8 21:09:51 2026
+*** Finished at Tue Dec  8 21:09:57 2026
+***
+*************************************************
+

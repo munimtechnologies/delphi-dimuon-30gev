@@ -1,0 +1,80 @@
+ MZSTOR.  ZEBRA table base TAB(0) in /MZCC/ at adr    10870199      A5DDB7 HEX
+ DDAPP.   Open Data Base for DDAPP initialisation.
+                  0 Read or Data errors
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+   3.10    3.10    Error  per ADC channel 
+0 +++ DTMAX  =    0.01    (Maximum error on mag. field over a step)
+                      NO. OF CRUDE EVENTS      AVERAGE WEIGHT    EXACT  X SECTION       PERCENT ERROR
+                  0 Number of errors
+ ***** DATA CARD CONTENT     C-- Scale individual detector's errors                                          
+ ***** DATA CARD CONTENT     C-- Stop at first end of file or abort                                          
+0Error scaling factors for VD        1.00    1.20    1.00    1.00    1.00
+0Error scaling factors for ID        1.03    1.00    1.00    1.04    1.04
+0Error scaling factors for TPC       0.85    0.81    1.00    0.81    0.85
+0Error scaling factors for OD        1.00    0.75    1.00    0.40    1.00
+0Error scaling factors for IDT       0.92    0.25    0.22    1.00    1.00
+ DDAPP.   Open Data Base for DDAPP initialisation.
+ EICHK ERROR CODES :
+ # of ERRORS: Tanagra  Digitisation  Liq#pho    Liq  Gas#pho    Gas            Anyother
+ No. times error at Pointer 3 Lecroy TDC:                        0
+ No. times error at Pointer 4 Lecroy TDC:                        0
+ No. times error of different SLOT at Pointer:                   0
+ No. times Lecroy trailing edge not found:                       0
+ ***** ERROR in HROUT : Current Directory must be a RZ file :  
+ H P C data/cluster overfls - dectrg errors         0         0         0         0         0         0
+ H P C gdc errors summary                           0         0         0         0         1         1         0         1
+ H P C fatal gdc errors                             0         0         0         0         0
+ H P C error blocklets                              0         0         0         0         0         0
+ H P C error bits                                   0         0         0         0         0         0
+ H P C data corruption errors                       0         0         0         0         0         0         0         0
+ EAEND. *********** SUMMARY OF READOUT ERRORS
+ NUMBER OF ERROR BLOCKLETS FOUND   =    0
+ NUMBER OF POINTER BLOCKLET ERRORS =    0    0    0    0
+ NUMBER OF DIRECTION AND LTD BLOCKLET ERRORS
+ DIR BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ LTD BL.    1 ERRORS    0    0    0    0
+ DIR BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ LTD BL.    2 ERRORS    0    0    0    0
+ DIR BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ LTD BL.    3 ERRORS    0    0    0    0
+ DIR BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ LTD BL.    4 ERRORS    0    0    0    0
+ DIR BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ LTD BL.    5 ERRORS    0    0    0    0
+ DIR BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ LTD BL.    6 ERRORS    0    0    0    0
+ # of ERRORS: Tanagra  Digitisation  Liq#pho    Liq  Gas#pho    Gas            Anyother
+     EMEND ERROR SUMMARY FOR B2
+     EMEND ERROR SUMMARY FOR D2
+     EMEND GENERAL ERROR SUMMARY

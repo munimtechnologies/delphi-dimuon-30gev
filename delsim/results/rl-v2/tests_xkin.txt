@@ -1,0 +1,8 @@
+./tmp/code/test_xkin.py:176: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0p0jjzni/t.lhe' mode='r' encoding='UTF-8'>
+  txt = open(path).read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.........
+----------------------------------------------------------------------
+Ran 16 tests in 0.961s
+
+OK

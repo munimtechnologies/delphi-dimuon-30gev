@@ -1,0 +1,12 @@
+runsim=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim
+python=/tmp/venv/bin/python
+fadgen_events=462
+ddb_files=7
+ddb_bytes=64
+smoke default rc=0 t=3s sdst=simana.sdst bytes=61440
+sim_mode=default
+nev_simulated=400
+sim_run_mode=twopass_ludecv
+sim_rc=124
+sim_seconds=18001
+sdst=none
