@@ -1,0 +1,34 @@
+total 75796
+drwxr-xr-x 2 delphi delphi     4096 Dec 10 02:46 .
+drwxrwxrwt 1 delphi delphi     4096 Dec 10 02:46 ..
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR050 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR050
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR051 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR051
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR052 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR052
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR053 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR053
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR054 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR054
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR055 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR055
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR056 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR056
+-rw-r--r-- 1 delphi delphi    10827 Dec 10 02:46 delana.tit
+-rwxr-xr-x 1 delphi delphi 28279768 Dec 10 02:46 delana43.exe
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.01 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/simdec.data
+lrwxrwxrwx 1 delphi delphi       13 Dec 10 02:46 fort.03 -> delsimrn.out3
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.1 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/simdec.data
+lrwxrwxrwx 1 delphi delphi       14 Dec 10 02:46 fort.15 -> simlocal.title
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.16 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/pegsdat.data
+lrwxrwxrwx 1 delphi delphi       16 Dec 10 02:46 fort.18 -> my_events.fadgen
+lrwxrwxrwx 1 delphi delphi       13 Dec 10 02:46 fort.20 -> simana.fadsim
+lrwxrwxrwx 1 delphi delphi       10 Dec 10 02:46 fort.39 -> rndm.store
+lrwxrwxrwx 1 delphi delphi       11 Dec 10 02:46 fort.58 -> igtots.logn
+lrwxrwxrwx 1 delphi delphi       77 Dec 10 02:46 fort.59 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/dtbzeb.datwri
+lrwxrwxrwx 1 delphi delphi       78 Dec 10 02:46 fort.78 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/fcabtrig.window
+lrwxrwxrwx 1 delphi delphi       78 Dec 10 02:46 fort.79 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/fcabtrig.logics
+lrwxrwxrwx 1 delphi delphi       14 Dec 10 02:46 fort.88 -> delsimrn.out88
+-rw-r--r-- 1 delphi delphi        0 Dec 10 02:46 igtots.logn
+-rw-r--r-- 1 delphi delphi   113385 Dec 10 02:47 main.log
+-rw-r--r-- 1 delphi delphi  2319156 Dec 10 02:46 my_events.fadgen
+-rw-r--r-- 1 delphi delphi   344206 Dec 10 02:46 prerun.log
+-rw-r--r-- 1 delphi delphi 27755520 Dec 10 02:47 simana.fadsim
+-rw-r--r-- 1 delphi delphi    11282 Dec 10 02:46 simlocal.title
+-rw-r--r-- 1 delphi delphi    11282 Dec 10 02:46 simlocal_edit.title
+-rwxr-xr-x 1 delphi delphi 18656960 Dec 10 02:46 simrun36
+-rw-r--r-- 1 delphi delphi    28981 Dec 10 02:46 survey.sumr

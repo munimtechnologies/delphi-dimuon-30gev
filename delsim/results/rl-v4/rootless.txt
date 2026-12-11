@@ -1,0 +1,450 @@
+delphi-rootless 0.1.1 IMAGE=gitlab-registry.cern.ch/delphi/deployment/delphi/al9_64_xrd:latest CACHE=/data INNER=/work/inner_delsim.sh
+
+==== 02:45:30 host
+uid=0(root) gid=0(root) groups=0(root)
+Linux 6dd81c600432 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 GNU/Linux
+16
+               total        used        free      shared  buff/cache   available
+Mem:           10952         800        7256           1        3101       10152
+Swap:          16384         200       16183
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  223G  733G  24% /
+overlay        1007G  223G  733G  24% /
+/dev/sdd       1007G  223G  733G  24% /data
+CapEff:	00000000000005fb
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	2
+
+==== 02:45:30 1. pull and unpack the image
+OCIPULL: ok=True reused=True layers=0 seconds=3.1 stats=null error=
+9.5G	/data/delphi-al9/rootfs
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+ID="almalinux"
+delphi user id in image: 1000:1000
+/dev/sdd       1007G  223G  733G  24% /data
+
+==== 02:45:34 2. find proot binaries
+system proot: /usr/bin/proot
+  apt Version: 5.1.0-1.3+b1
+static proot sha256 db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0 (release SHA256SUMS: db185300a9daabbce86aca7632d8c7fdc4249f6f153171954013b70c5f491ec0)
+  |__|  |__|__\_____/\_____/\____| v5.5.0-25dc6a31
+static proot: /tmp/proot_static
+
+==== 02:45:35 3. try each way in (bash runs AND statx is translated)
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/less.csh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+ls: cannot access '/etc/profile.d/debuginfod.sh': No such file or directory
+ls: cannot access '/etc/profile.d/lang.csh': No such file or directory
+METHOD: proot_apt rc=0 inside=yes statx=no in 0 s
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+ls: cannot access '/etc/profile.d/less.csh': No such file or directory
+ls: cannot access '/etc/profile.d/which2.sh': No such file or directory
+ls: cannot access '/etc/profile.d/debuginfod.sh': No such file or directory
+ls: cannot access '/etc/profile.d/lang.csh': No such file or directory
+METHOD: proot_apt_noseccomp rc=0 inside=yes statx=no in 0 s
+VERSION="9.8 (Olive Jaguar)"
+uid=0(root) gid=0(root) groups=0(root)
+INSIDE_OK
+STATX_OK
+total 92
+drwxr-xr-x  2 root root 4096 Nov 23 11:25 .
+drwxr-xr-x 77 root root 4096 Nov 23 11:26 ..
+-rw-r--r--  1 root root  196 Jan 31  2022 colorgrep.csh
+METHOD: proot_static rc=0 inside=yes statx=yes in 0 s
+method: proot_static statx=PASS
+
+==== 02:45:35 4. DELPHI environment: which user id gives the DELPHI tools
+  dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib
+  cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib
+  nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy
+  uid=1000 user=delphi HOME=/home/delphi source=login
+  CERN=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern
+  CERNLIB_XROOTD=ON
+  CERN_LEVEL=pro
+  CERN_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/lib
+  CERN_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/src/car
+  CERN_ROOT=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro
+  DELPHI=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826
+  DELPHI_BATCAVE=/delphi/pdl
+  DELPHI_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+  DELPHI_BLKD=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/blkd
+  DELPHI_CRA=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+  DELPHI_DAT=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/dat
+  DELPHI_DATA_ROOT=/eos/opendata/delphi
+  DELPHI_DDB=/eos/opendata/delphi/condition-data
+  DELPHI_DDB_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb/bin
+  DELPHI_DDB_DIR=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb
+  DELPHI_ENV_SOURCE=login
+  DELPHI_INSTALL_DIR=/delphi
+  DELPHI_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/lib
+  DELPHI_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+  DELPHI_PATH=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+  DELPHI_RELEASE=latest
+  DELPHI_XRD=_xrd
+  DELPHI_ZIP=on
+  FCOMP=gfortran
+  FFLAGS= -g -O0 -fPIC -finit-local-zero -fno-second-underscore -fno-backslash -fno-automatic -fno-f2c -std=legacy -fno-align-commons -Wtabs -Wno-conversion -Wline-truncation -Warray-bounds -Wno-align-commons -Wno-argument-mismatch -no-pie -fcommon -fno-aggressive-loop-optimizations -fstack-protector  -mfpmath=387 -fallow-invalid-boz -fallow-argument-mismatch 
+DELPHIENV: env=PASS id=1000:1000 method=proot_static dellib=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/dellib cernlib=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/cernlib nypatchy=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy 
+
+==== 02:45:36 5. DELPHI profile scripts (diagnosis)
+11597 /out/rootless/delphi_profile.txt
+/eos/opendata/delphi/collision-data
+/eos/opendata/delphi/condition-data
+/eos/opendata/delphi/documentation
+/eos/opendata/delphi/logbooks
+/eos/opendata/delphi/raw-data
+/eos/opendata/delphi/simulated-data
+/eos/opendata/delphi/upload
+xrdfs inside: PASS in 2 s
+
+==== 02:45:39 6. run /work/inner_delsim.sh inside (proot_static, id 1000:1000)
+XRDFIX: XrdCl versioned-default-dir -> /tmp/mv2xrd/libXrdCl.so copied from /usr/lib64/libXrdCl.so.3.0.0
+XRDFIX: XrdPosix versioned-default-dir -> /tmp/mv2xrd/libXrdPosix.so copied from /usr/lib64/libXrdPosix.so.3.0.0
+XRDFIX: XrdPosixPreload unversioned-present -> /tmp/mv2xrd/libXrdPosixPreload.so copied from /usr/lib64/libXrdPosixPreload.so.2.0.0
+XRDFIX: XrdUtils versioned-default-dir -> /tmp/mv2xrd/libXrdUtils.so copied from /usr/lib64/libXrdUtils.so.3.0.0
+XRDFIX: version=0.1.0 result=READY names=XrdCl,XrdPosix,XrdPosixPreload,XrdUtils
+DELSIM_RL: prepared run_delsim.sh; edited lines follow (line number: text)
+22:REPO=https://raw.githubusercontent.com/munimtechnologies/delphi-dimuon-30gev/87504c33cd461286f251697e6b0ffac2ac98d99f
+155:  source /work/fadfix_hook.sh
+156:  timeout 1800 runsim -VERSION $VERSION -LABO CERN -NRUN 1001 -EBEAM $EBEAM -NEVMAX 5 -gext my_events.fadgen > prerun.log 2>&1
+173:    timeout 1800 runsim -VERSION $VERSION -LABO CERN -NRUN 1001 -EBEAM $EBEAM -NEVMAX $NEVRUN -gext my_events.fadgen -STITL simlocal_edit.title > main.log 2>&1
+175:    timeout 1800 runsim -VERSION $VERSION -LABO CERN -NRUN 1001 -EBEAM $EBEAM -NEVMAX $NEVRUN -gext my_events.fadgen > main.log 2>&1
+178:  source /work/simretry.sh
+208:    source /work/evcap.sh
+DELSIM_RL: repo pin OK 87504c33cd461286f251697e6b0ffac2ac98d99f; main-run limits 1800 s on 2 lines, pre-run line unchanged
+EVCAP_HOOK: inserted at line 208
+FADFIX_HOOK: inserted at line 155
+SIMRETRY_HOOK: inserted at line 178
+total 44
+drwxr-xr-x 2 delphi delphi  4096 Dec 10 02:45 .
+drwxrwxrwt 1 delphi delphi  4096 Dec 10 02:45 ..
+-rw-r--r-- 1 delphi delphi 10435 Dec 10 02:45 btagcal.py
+-rw-r--r-- 1 delphi delphi 23615 Dec 10 02:45 dimusel.py
+
+==== 02:45:44 0 environment
+uid=1000(delphi) gid=1000(delphi) groups=1000(delphi),0(root)
+NAME="AlmaLinux"
+VERSION="9.8 (Olive Jaguar)"
+16
+               total        used        free      shared  buff/cache   available
+Mem:           10952         786        7066           1        3304       10165
+Swap:          16384         200       16183
+Filesystem      Size  Used Avail Use% Mounted on
+-              1007G  223G  733G  24% /tmp
+/dev/sdd       1007G  223G  733G  24% /out
+ADDLIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/blkd/delblkd.o
+CERN=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern
+CERNLIB_XROOTD=ON
+CERN_LEVEL=pro
+CERN_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/lib
+CERN_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/src/car
+CERN_ROOT=/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro
+DELPHI=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826
+DELPHI_BATCAVE=/delphi/pdl
+DELPHI_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+DELPHI_BLKD=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/blkd
+DELPHI_CRA=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+DELPHI_DAT=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/dat
+DELPHI_DATA_ROOT=/eos/opendata/delphi
+DELPHI_DDB=/eos/opendata/delphi/condition-data
+DELPHI_DDB_BIN=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb/bin
+DELPHI_DDB_DIR=/delphi/releases/almalinux-9-x86_64_xrd/latest/ddb
+DELPHI_ENV_SOURCE=login
+DELPHI_INSTALL_DIR=/delphi
+DELPHI_LIB=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/lib
+DELPHI_PAM=/delphi/releases/almalinux-9-x86_64_xrd/latest/dstana/270826/src/car
+DELPHI_PATH=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+DELPHI_RELEASE=latest
+DELPHI_XRD=_xrd
+DELPHI_ZIP=on
+DELSIM_ROOT=/delphi/releases/almalinux-9-x86_64_xrd/latest/simana
+DES_HOME=/delphi/releases/almalinux-9-x86_64_xrd/latest/evserv
+GRA_PLACE=/delphi/releases/almalinux-9-x86_64_xrd/latest/delgra
+GROUPPATH=/delphi/releases/almalinux-9-x86_64_xrd/latest/bin
+GROUP_DIR=/delphi/releases/almalinux-9-x86_64_xrd/latest
+HOME=/home/delphi
+LIBRARY_PATH=/tmp/mv2xrd
+LOGNAME=delphi
+MAIL=/var/spool/mail/delphi
+OPENPHIGS=/delphi/releases/almalinux-9-x86_64_xrd/latest/openphigs
+OPGS_RUN_TIME=/delphi/releases/almalinux-9-x86_64_xrd/latest/delgra/run_time
+PATH=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts:/delphi/scripts:/delphi/releases/almalinux-9-x86_64_xrd/latest/bin:/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin:/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts:/delphi/scripts:/delphi/releases/almalinux-9-x86_64_xrd/latest/bin:/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin:/home/delphi/.local/bin:/home/delphi/bin:/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts:/delphi/scripts:/delphi/releases/almalinux-9-x86_64_xrd/latest/bin:/delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:.:.:.
+SCRATCH=/tmp/delphi
+SCRATCH_WEEK=/tmp/delphi
+USER=delphi
+XDG_DATA_DIRS=/home/delphi/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+XROOTD_VMP=eospublic.cern.ch:/eos=/eos
+runsim    /delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim
+xrdcp     /usr/bin/xrdcp
+xrdfs     /usr/bin/xrdfs
+curl      /usr/bin/curl
+git       /usr/bin/git
+python3   /usr/bin/python3
+gfortran  /usr/bin/gfortran
+nypatchy  /delphi/releases/almalinux-9-x86_64_xrd/latest/cern/pro/bin/nypatchy
+runsim=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim
+
+==== 02:45:46 1 python via uv (isolated from the DELPHI LD_LIBRARY_PATH)
+uv: /tmp/uv/uv-x86_64-unknown-linux-gnu/uv
+python=/tmp/venv/bin/python
+
+==== 02:45:53 2 code and unit tests
+8a7ccbc139c2e24dcd79e4d23995ce34c387527faa0afef21232967ae96b624d  /tmp/code/btagcal.py
+e5b7ef656f2da90ed2611a9fff58652abf647cc7b8cca806c7f74c1161f1571b  /tmp/code/dimusel.py
+7cd2a85a31b916cc583d5c78db1e18503cec4071f1908df4bef7db86cdfed292  /tmp/code/evana.py
+659745c9fe314fdfb109f072c952085bb1ffac15e36c713182475ea2a47bdfc9  /tmp/code/fadgen.py
+c874636d57b4c48b0eb72879f75eca299975fa66b7f8ce6d67adcb67ae561c96  /tmp/code/gen_signal.py
+19314e545876fd11ba773a3b52f68d31f5767158784b44b570cf72c135852c09  /tmp/code/run_xkin.py
+2f6e6de2a0999840f79f83ba817778f30ac57db5e42ac6fa05e56a8fc0775f31  /tmp/code/sigana.py
+7bbde686f2399c73a1846308fe9c7e1c920ad67e06f8ea27d874a25ed42dc6e8  /tmp/code/test_sigana.py
+851bc7ed6b3b9d13ee5e5ec82e1330ec6a2dc3356f45c51f39556d1a3e3b28e7  /tmp/code/test_xkin.py
+fcf26cdca5ef4c8871f44cff6ed02b57c60fbd355834600040fef734a313f90a  /tmp/code/xme.py
+test_dimusel_exact_thrust_and_d0z0 (test_sigana.TestAnalysis.test_dimusel_exact_thrust_and_d0z0) ... ok
+test_eff_track_all_counts_lost_events (test_sigana.TestAnalysis.test_eff_track_all_counts_lost_events) ... ok
+test_eff_track_all_respects_nsim (test_sigana.TestAnalysis.test_eff_track_all_respects_nsim) ... ok
+test_hemi_grid_matches_btagcal (test_sigana.TestAnalysis.test_hemi_grid_matches_btagcal) ... ok
+test_hemi_no_valid_hemisphere_is_untagged (test_sigana.TestAnalysis.test_hemi_no_valid_hemisphere_is_untagged) ... ok
+test_hemi_tag_matches_dimusel_rule (test_sigana.TestAnalysis.test_hemi_tag_matches_dimusel_rule) ... ok
+test_hemi_thrust_sample_for_rho_d (test_sigana.TestAnalysis.test_hemi_thrust_sample_for_rho_d) ... ok
+test_match_and_mass (test_sigana.TestAnalysis.test_match_and_mass) ... ok
+test_rho_d (test_sigana.TestAnalysis.test_rho_d) ... ok
+test_thrust_cut_matches_dimusel (test_sigana.TestAnalysis.test_thrust_cut_matches_dimusel) ... ok
+test_wrong_charge_not_matched (test_sigana.TestAnalysis.test_wrong_charge_not_matched) ... ok
+test_parse_lines_from_fortran_format (test_sigana.TestParse.test_parse_lines_from_fortran_format) ... ok
+test_background_muon_not_signal (test_sigana.TestTruth.test_background_muon_not_signal) ... ok
+test_fadgen_roundtrip (test_sigana.TestTruth.test_fadgen_roundtrip) ... ok
+test_signal_muons_through_fsr_copy (test_sigana.TestTruth.test_signal_muons_through_fsr_copy) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.100s
+
+OK
+./tmp/code/test_xkin.py:176: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpri8ileay/t.lhe' mode='r' encoding='UTF-8'>
+  txt = open(path).read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.........
+----------------------------------------------------------------------
+Ran 16 tests in 0.782s
+
+OK
+
+==== 02:45:57 3 generate 470 V-model events (xkin + Pythia 8) as FADGEN
+  },
+  "R1.0": {
+   "n_defined": 273,
+   "n_undefined": 101,
+   "f_amin_lt15": 0.0366,
+   "f_aoth_lt20": 0.0,
+   "f_both": 0.0,
+   "f_aoth_gt30": 1.0,
+   "median_amin": 56.97,
+   "median_aoth": 88.38,
+   "hist_amin_5deg": [
+    2,
+    4,
+    4,
+    7,
+    8,
+    11,
+    18,
+    20,
+    21,
+    21,
+    15,
+    25,
+    23,
+    14,
+    19,
+    17,
+    23,
+    8
+   ],
+   "hist_aoth_5deg": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    4,
+    6,
+    9,
+    13,
+    14,
+    16,
+    23,
+    25,
+    33
+   ]
+  },
+  "nearest_jet_R0.4": {
+   "f_min_lt15": 0.0588,
+   "f_both_lt20": 0.0,
+   "f_both_gt20": 0.9198
+  }
+ }
+}
+GEN_JSON_END
+FADGEN_EVENTS 462
+fadgen_events=462
+total 2280
+drwxr-xr-x 2 delphi delphi    4096 Dec 10 02:46 .
+drwxr-xr-x 3 delphi delphi    4096 Dec 10 02:45 ..
+-rw-r--r-- 1 delphi delphi 2319156 Dec 10 02:46 fadgen_V.fort26
+-rw-r--r-- 1 delphi delphi    2551 Dec 10 02:46 gen_stats.json
+
+==== 02:46:04 4 condition data and DELSIM smoke test
+DELPHI_DDB=/eos/opendata/delphi/condition-data
+-rw-r----- simko us 1497251840 2015-10-30 12:42:05 /eos/opendata/delphi/condition-data/DBcalb.dat
+-rw-r----- simko us   32432128 2015-10-30 05:14:18 /eos/opendata/delphi/condition-data/DBgeom.dat
+-rw-r----- simko us 1655250944 2015-10-29 04:39:19 /eos/opendata/delphi/condition-data/DBlepm.dat
+-rw-r----- simko us      40960 2015-10-30 03:23:09 /eos/opendata/delphi/condition-data/DBmisc.dat
+-rw-r----- simko us   20307968 2015-10-31 13:20:53 /eos/opendata/delphi/condition-data/DBrunt.dat
+-rw-r----- simko us     450560 2015-10-31 16:54:29 /eos/opendata/delphi/condition-data/DBscon.dat
+-rw-r----- simko us     131072 2015-10-28 11:32:54 /eos/opendata/delphi/condition-data/DBsysf.dat
+ddb_files=7
+ddb_bytes=64
+smoke default rc=0 t=3s sdst=simana.sdst bytes=61440
+sim_mode=default
+nev_simulated=400
+
+==== 02:46:11 5 DELSIM v94c on 400 signal events (EBEAM 45.594)
+FADFIX: version=0.1.0 result=OK events=462 decayed_entries=10201 changed=7 forced=[] changes={"-4124->-4122": {"first_event": 453, "n": 1}, "100443->30443": {"first_event": 73, "n": 3}, "9010221->10221": {"first_event": 66, "n": 3}} unmapped={}
+fadfix_rc=0
+/work/fadfix_hook.sh: line 12: cmp: command not found
+FADFIX_HOOK: my_events.fadgen differs from the generated file in 0 bytes
+prerun rc=0
+3:NEVMAX 400
+58:EBEAM 45.594
+66:XYZP    -0.100 0.0000 -.800
+67:XYZW     0.012 0.0005 0.740
+68:C-- XYZP    -0.29  0.0116 -.5
+69:C-- XYZW     0.011 0.001 0.750
+74:IGENER 0
+84:JSHORT   TRUE
+85:LUDECV   TRUE
+95:C *********************** PARAMETERS FOR IGENER= 1 OR 14 **************
+99:C-- IGENER   14
+106:C *********************** PARAMETERS FOR IGENER= 2 ********************
+117:C *********************** PARAMETERS FOR IGENER= 3 ********************
+126:C *********************** PARAMETERS FOR IGENER= 5 ********************
+SIMRETRY: no short DST and no rejected particle code in main.log (rc=124); not retrying
+sim_retries=0
+sim_forced_codes= none
+sim_events_timed=68
+SIMRETRY: version=0.1.0 retries=0 forced= none final_rc=124
+sim_run_mode=twopass_ludecv
+sim_rc=124
+sim_seconds=1800
+total 75796
+drwxr-xr-x 2 delphi delphi     4096 Dec 10 02:46 .
+drwxrwxrwt 1 delphi delphi     4096 Dec 10 02:46 ..
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR050 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR050
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR051 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR051
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR052 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR052
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR053 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR053
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR054 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR054
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR055 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR055
+lrwxrwxrwx 1 delphi delphi       69 Dec 10 02:46 FOR056 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/FOR056
+-rw-r--r-- 1 delphi delphi    10827 Dec 10 02:46 delana.tit
+-rwxr-xr-x 1 delphi delphi 28279768 Dec 10 02:46 delana43.exe
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.01 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/simdec.data
+lrwxrwxrwx 1 delphi delphi       13 Dec 10 02:46 fort.03 -> delsimrn.out3
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.1 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/simdec.data
+lrwxrwxrwx 1 delphi delphi       14 Dec 10 02:46 fort.15 -> simlocal.title
+lrwxrwxrwx 1 delphi delphi       75 Dec 10 02:46 fort.16 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/pegsdat.data
+lrwxrwxrwx 1 delphi delphi       16 Dec 10 02:46 fort.18 -> my_events.fadgen
+lrwxrwxrwx 1 delphi delphi       13 Dec 10 02:46 fort.20 -> simana.fadsim
+lrwxrwxrwx 1 delphi delphi       10 Dec 10 02:46 fort.39 -> rndm.store
+lrwxrwxrwx 1 delphi delphi       11 Dec 10 02:46 fort.58 -> igtots.logn
+lrwxrwxrwx 1 delphi delphi       77 Dec 10 02:46 fort.59 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/blkd/dtbzeb.datwri
+lrwxrwxrwx 1 delphi delphi       78 Dec 10 02:46 fort.78 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/fcabtrig.window
+lrwxrwxrwx 1 delphi delphi       78 Dec 10 02:46 fort.79 -> /delphi/releases/almalinux-9-x86_64_xrd/latest/simana/v94c/dat/fcabtrig.logics
+lrwxrwxrwx 1 delphi delphi       14 Dec 10 02:46 fort.88 -> delsimrn.out88
+-rw-r--r-- 1 delphi delphi        0 Dec 10 02:46 igtots.logn
+-rw-r--r-- 1 delphi delphi   113385 Dec 10 02:47 main.log
+-rw-r--r-- 1 delphi delphi  2319156 Dec 10 02:46 my_events.fadgen
+-rw-r--r-- 1 delphi delphi   344206 Dec 10 02:46 prerun.log
+-rw-r--r-- 1 delphi delphi 27755520 Dec 10 02:47 simana.fadsim
+-rw-r--r-- 1 delphi delphi    11282 Dec 10 02:46 simlocal.title
+-rw-r--r-- 1 delphi delphi    11282 Dec 10 02:46 simlocal_edit.title
+-rwxr-xr-x 1 delphi delphi 18656960 Dec 10 02:46 simrun36
+-rw-r--r-- 1 delphi delphi    28981 Dec 10 02:46 survey.sumr
+sdst=none
+
+==== 03:16:19 done
+runsim=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim
+python=/tmp/venv/bin/python
+fadgen_events=462
+ddb_files=7
+ddb_bytes=64
+smoke default rc=0 t=3s sdst=simana.sdst bytes=61440
+sim_mode=default
+nev_simulated=400
+fadfix_rc=0
+sim_retries=0
+sim_forced_codes= none
+sim_events_timed=68
+sim_run_mode=twopass_ludecv
+sim_rc=124
+sim_seconds=1800
+sdst=none
+total 148
+drwxr-xr-x 3 delphi delphi  4096 Dec 10 03:16 .
+drwxr-xr-x 4 delphi delphi  4096 Dec 10 02:45 ..
+-rw-r--r-- 1 delphi delphi   872 Dec 10 02:45 code_sha256.txt
+-rw-r--r-- 1 delphi delphi   303 Dec 10 02:45 commands.txt
+-rw-r--r-- 1 delphi delphi   151 Dec 10 02:46 ddb_env_ls.txt
+-rw-r--r-- 1 delphi delphi   686 Dec 10 02:46 ddb_top.txt
+-rw-r--r-- 1 delphi delphi   686 Dec 10 02:46 ddb_tree_head.txt
+-rw-r--r-- 1 delphi delphi  2732 Dec 10 02:45 env.txt
+-rw-r--r-- 1 delphi delphi  1501 Dec 10 02:46 fadfix.json
+-rw-r--r-- 1 delphi delphi   245 Dec 10 02:46 fadfix.txt
+drwxr-xr-x 2 delphi delphi  4096 Dec 10 03:16 gen
+-rw-r--r-- 1 delphi delphi  1312 Dec 10 03:16 main.log.grep
+-rw-r--r-- 1 delphi delphi 12000 Dec 10 03:16 main.log.tail
+-rw-r--r-- 1 delphi delphi  4000 Dec 10 02:46 prerun.log.tail
+-rw-r--r-- 1 delphi delphi 20000 Dec 10 02:45 runsim_script_head.txt
+-rw-r--r-- 1 delphi delphi  3041 Dec 10 03:16 sim_ls.txt
+-rw-r--r-- 1 delphi delphi 11266 Dec 10 02:46 simlocal.title.orig
+-rw-r--r-- 1 delphi delphi 11282 Dec 10 02:46 simlocal_edit.title
+-rw-r--r-- 1 delphi delphi  4399 Dec 10 02:46 smoke_default.errors.txt
+-rw-r--r-- 1 delphi delphi  8000 Dec 10 02:46 smoke_default.log.tail
+-rw-r--r-- 1 delphi delphi   852 Dec 10 02:46 smoke_default.ls.txt
+-rw-r--r-- 1 delphi delphi   363 Dec 10 03:16 status.txt
+-rw-r--r-- 1 delphi delphi  2163 Dec 10 02:45 tests_sigana.txt
+-rw-r--r-- 1 delphi delphi   345 Dec 10 02:45 tests_xkin.txt
+-rw-r--r-- 1 delphi delphi   526 Dec 10 02:46 title_lines.txt
+1.1M	/out/delsim
+DELSIM_RL: run_delsim rc=0
+DELSIM_RL_STATUS: runsim=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim
+DELSIM_RL_STATUS: python=/tmp/venv/bin/python
+DELSIM_RL_STATUS: fadgen_events=462
+DELSIM_RL_STATUS: ddb_files=7
+DELSIM_RL_STATUS: ddb_bytes=64
+DELSIM_RL_STATUS: smoke default rc=0 t=3s sdst=simana.sdst bytes=61440
+DELSIM_RL_STATUS: sim_mode=default
+DELSIM_RL_STATUS: nev_simulated=400
+DELSIM_RL_STATUS: fadfix_rc=0
+DELSIM_RL_STATUS: sim_retries=0
+DELSIM_RL_STATUS: sim_forced_codes= none
+DELSIM_RL_STATUS: sim_events_timed=68
+DELSIM_RL_STATUS: sim_run_mode=twopass_ludecv
+DELSIM_RL_STATUS: sim_rc=124
+DELSIM_RL_STATUS: sim_seconds=1800
+DELSIM_RL_STATUS: sdst=none
+DELSIM_RL: sigana.json MISSING
+inner rc=0 in 1840 s
+ROOTLESS: R0=PASS R1=PASS method=proot_static statx=PASS env=PASS id=1000:1000 xrdfs=PASS inner_rc=0 version=0.1.1

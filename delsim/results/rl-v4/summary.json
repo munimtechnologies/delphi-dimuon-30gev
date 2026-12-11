@@ -1,0 +1,109 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "delsim-signal-rl-v4",
+ "id": "fc6e06ae22a8",
+ "field": "science",
+ "run": "20261209T190852Z-science",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-10T02:43:08.277483+00:00",
+ "finished_at": "2026-12-10T04:16:51.087315+00:00",
+ "duration_seconds": 5622,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.5,
+  "timeout_minutes": 420.0
+ },
+ "peak_memory_gb": 0.08,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-apt-get",
+   "cmd": "(apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq proot > /dev/null 2>&1); command -v proot || echo 'proot not installed by apt (delphi_rootless.sh will try the release binary)'",
+   "exit": 0,
+   "seconds": 4
+  },
+  {
+   "step": "run-01-cd",
+   "cmd": "cd /work && bash fetch.sh > /out/fetch.txt 2>&1; rc=$?; cat /out/fetch.txt | cut -c1-300; exit $rc",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "run-02-cd",
+   "cmd": "cd /work && sed -i 's/\\r$//' fetch.sh inner_delsim.sh fadfix_hook.sh simretry.sh fadfix.py test_fadfix.py && bash -n fetch.sh && bash -n inner_delsim.sh && bash -n fadfix_hook.sh && bash -n simretry.sh && python -m unittest -v test_fadfix > /out/tests_fadfix.txt 2>&1; rc=$?; grep -E '^Ran |^OK|FAILED' /out/tests_fadfix.txt; if [ $rc -ne 0 ]; then tail -n 60 /out/tests_fadfix.txt; fi; exit $rc",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-03-cd",
+   "cmd": "cd /work && python -m py_compile ocipull.py gen_signal.py sigana.py test_sigana.py dimusel.py btagcal.py fadfix.py test_fadfix.py > /out/compile.txt 2>&1; rc=$?; for f in delphi_rootless.sh delphi_env.sh run_delsim.sh inner_delsim.sh xrdfix.sh evcap.sh fadfix_hook.sh simretry.sh; do bash -n $f >> /out/compile.txt 2>&1 || rc=1; done; echo \"syntax rc=$rc\" >> /out/compile.txt; cat /out/compile.txt; e",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-04-cd",
+   "cmd": "cd /work && bash delphi_rootless.sh /work/inner_delsim.sh > /out/rootless.txt 2>&1; rc=$?; head -c 3000 /out/rootless.txt; echo; echo '[...]'; tail -c 6000 /out/rootless.txt; grep -E '^(OCIPULL|ROOTLESS|DELPHIENV|METHOD|XRDFIX|EVCAP|EVCAP_HOOK|FADFIX|FADFIX_HOOK|SIMRETRY|SIMRETRY_HOOK|DELSIM_RL|DELSIM_RL_STATUS):|inner rc=|FATAL|UPNACO|^Ran |^OK|FAILED|exit [0-9]' /out/rootless.txt | head -n 140; ",
+   "exit": 0,
+   "seconds": 1849
+  }
+ ],
+ "out_files": [
+  "compile.txt",
+  "delsim/code_sha256.txt",
+  "delsim/commands.txt",
+  "delsim/ddb_env_ls.txt",
+  "delsim/ddb_top.txt",
+  "delsim/ddb_tree_head.txt",
+  "delsim/env.txt",
+  "delsim/fadfix.json",
+  "delsim/fadfix.txt",
+  "delsim/gen/fadgen_V.fort26.gz",
+  "delsim/gen/gen_stats.json",
+  "delsim/main.log.grep",
+  "delsim/main.log.tail",
+  "delsim/prerun.log.tail",
+  "delsim/runsim_script_head.txt",
+  "delsim/sim_ls.txt",
+  "delsim/simlocal.title.orig",
+  "delsim/simlocal_edit.title",
+  "delsim/smoke_default.errors.txt",
+  "delsim/smoke_default.log.tail",
+  "delsim/smoke_default.ls.txt",
+  "delsim/status.txt",
+  "delsim/tests_sigana.txt",
+  "delsim/tests_xkin.txt",
+  "delsim/title_lines.txt",
+  "fetch.txt",
+  "rootless/delphi_profile.txt",
+  "rootless/delphi_uid.txt",
+  "rootless/env_1000_1000.txt",
+  "rootless/inside_xrdfs.txt",
+  "rootless/proot_static_sha256.txt",
+  "rootless/pull.json",
+  "rootless/rootfs_size.txt",
+  "rootless/try_proot_apt.txt",
+  "rootless/try_proot_apt_noseccomp.txt",
+  "rootless/try_proot_static.txt",
+  "rootless.txt",
+  "sha256.txt",
+  "tests_fadfix.txt",
+  "xrdfix.txt"
+ ],
+ "out_files_total": 40,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-04-cd stdout]  sdst=simana.sdst bytes=61440\nDELSIM_RL_STATUS: sim_mode=default\nDELSIM_RL_STATUS: nev_simulated=400\nDELSIM_RL_STATUS: fadfix_rc=0\nDELSIM_RL_STATUS: sim_retries=0\nDELSIM_RL_STATUS: sim_forced_codes= none\nDELSIM_RL_STATUS: sim_events_timed=68\nDELSIM_RL_STATUS: sim_run_mode=twopass_ludecv\nDELSIM_RL_STATUS: sim_rc=124\nDELSIM_RL_STATUS: sim_seconds=1800\nDELSIM_RL_STATUS: sdst=none\nDELSIM_RL: sigana.json MISSING\ninner rc=0 in 1840 s\nROOTLESS: R0=PASS R1=PASS method=proot_static statx=PASS env=PASS id=1000:1000 xrdfs=PASS inner_rc=0 version=0.1.1\n--- status.txt\nrunsim=/delphi/releases/almalinux-9-x86_64_xrd/latest/scripts/runsim\npython=/tmp/venv/bin/python\nfadgen_events=462\nddb_files=7\nddb_bytes=64\nsmoke default rc=0 t=3s sdst=simana.sdst bytes=61440\nsim_mode=default\nnev_simulated=400\nfadfix_rc=0\nsim_retries=0\nsim_forced_codes= none\nsim_events_timed=68\nsim_run_mode=twopass_ludecv\nsim_rc=124\nsim_seconds=1800\nsdst=none\n--- fadfix.txt\nFADFIX: version=0.1.0 result=OK events=462 decayed_entries=10201 changed=7 forced=[] changes={\"-4124->-4122\": {\"first_event\": 453, \"n\": 1}, \"100443->30443\": {\"first_event\": 73, \"n\": 3}, \"9010221->10221\": {\"first_event\": 66, \"n\": 3}} unmapped={}\n--- sigana.json\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261209T190852Z-science\\delsim4)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-delphi-al9-rootfs, kept for later jobs)"
+ },
+ "note": ""
+}

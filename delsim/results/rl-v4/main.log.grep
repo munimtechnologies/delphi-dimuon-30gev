@@ -1,0 +1,16 @@
+ ***** DATA CARD CONTENT     IGENER 0                                                                        
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 1 OR 14 **************         
+ ***** DATA CARD CONTENT     C-- IGENER   14                                                                 
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 2 ********************         
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 3 ********************         
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 5 ********************         
+                             IFIXEN IFPREV IFPRFI IFPRLA IFSTAT IGENER ILEVDB IMOUT  INTERF IPRNT  IRDCOR IREAD      
++                     +++ Events written on disk in ZEBRA-mode 
+                  0 Read or Data errors
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+   3.10    3.10    Error  per ADC channel 
+0 +++ IGENER =    0
+0 +++ DTMAX  =    0.01    (Maximum error on mag. field over a step)
+0 SXLUZE event      1 adds primary XYZ = (   -0.0944,   -0.0001,   -0.8114)
+0 SXLUZE event      2 adds primary XYZ = (   -0.1052,    0.0005,   -0.7616)
