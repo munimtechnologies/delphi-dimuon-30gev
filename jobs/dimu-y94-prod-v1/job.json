@@ -1,0 +1,20 @@
+{
+  "name": "dimu-y94-prod-v1",
+  "kind": "compete",
+  "workdir": "E:/MV2-Pursuit/work/20261212T074821Z-science/prod94",
+  "image": "python:3.12",
+  "setup": ["(apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq proot > /dev/null 2>&1); command -v proot || echo 'proot not installed by apt (delphi_rootless.sh will try the release binary)'"],
+  "run": [
+    "cd /work && date +%s > /out/t0.txt && sed -i 's/\\r$//' fetch.sh inner_prod.sh prodana.py test_prodana.py && bash -n fetch.sh && bash -n inner_prod.sh && bash fetch.sh > /out/fetch.txt 2>&1; rc=$?; cut -c1-300 /out/fetch.txt; exit $rc",
+    "cd /work/ana && python -m unittest -v test_dimusel test_btagcal > /out/tests_ana.txt 2>&1; r1=$?; cd /work && PRODANA_ANA=/work/ana python -m unittest -v test_prodana > /out/tests_prodana.txt 2>&1; r2=$?; grep -E '^Ran |^OK|FAILED|skipped' /out/tests_ana.txt /out/tests_prodana.txt; if [ $r1 -ne 0 ]; then tail -n 40 /out/tests_ana.txt; fi; if [ $r2 -ne 0 ]; then tail -n 60 /out/tests_prodana.txt; fi; exit $(( r1 | r2 ))",
+    "cd /work && python -m py_compile ocipull.py validate.py test_validate.py prodana.py test_prodana.py ana/dimusel.py ana/btagcal.py > /out/compile.txt 2>&1; rc=$?; for f in delphi_rootless.sh delphi_env.sh run_ntuple.sh inner_prod.sh xrdfix.sh evcap.sh; do bash -n $f >> /out/compile.txt 2>&1 || rc=1; done; echo \"syntax rc=$rc\" >> /out/compile.txt; cat /out/compile.txt; exit $rc",
+    "cd /work && mkdir -p /out/prod && chmod 777 /out/prod && bash delphi_rootless.sh /work/inner_prod.sh > /out/rootless.txt 2>&1; rc=$?; echo \"rootless rc=$rc\" > /out/rootless_rc.txt; head -c 3000 /out/rootless.txt; echo; echo '[...]'; tail -c 5000 /out/rootless.txt; grep -E '^(OCIPULL|ROOTLESS|DELPHIENV|METHOD|XRDFIX|EVCAP_HOOK|PROD_INNER|PROD_SLICE|PROD_MC):|^PROD_SLICE_|^PROD_MC |inner rc=|FATAL' /out/rootless.txt | head -n 80; exit 0",
+    "cd /work && export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PRODANA_ANA=/work/ana && python prodana.py --prod /out/prod --out /out/grade --spectra /out/spectra --t0-file /out/t0.txt --budget-min 690 > /out/prodana.txt 2>&1; rc=$?; grep -E '^PRODANA' /out/prodana.txt; tail -c 3000 /out/prodana.txt | grep -v '^PRODANA'; for s in y94s01 y94s02 y94s03 y94s04 y94s05 y94s06 y94s07 y94s08 y94mc01; do cp /out/prod/$s/ntuple/runs.txt /out/grade/runs_$s.txt 2>/dev/null; done; exit $rc"
+  ],
+  "network": true,
+  "data_urls": [],
+  "data_key": "delphi-al9-rootfs",
+  "cpu": 1,
+  "memory_gb": 1.25,
+  "timeout_minutes": 720
+}
