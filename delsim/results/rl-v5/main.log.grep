@@ -1,0 +1,80 @@
+ ***** DATA CARD CONTENT     IGENER 0                                                                        
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 1 OR 14 **************         
+ ***** DATA CARD CONTENT     C-- IGENER   14                                                                 
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 2 ********************         
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 3 ********************         
+ ***** DATA CARD CONTENT     C *********************** PARAMETERS FOR IGENER= 5 ********************         
+                             IFIXEN IFPREV IFPRFI IFPRLA IFSTAT IGENER ILEVDB IMOUT  INTERF IPRNT  IRDCOR IREAD      
++                     +++ Events written on disk in ZEBRA-mode 
+                  0 Read or Data errors
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+ MAXIMUM RELATIVE ERROR IN CUMULATIVEDISTRIBUTION WILL BE    0.19864E-03
+   3.10    3.10    Error  per ADC channel 
+0 +++ IGENER =    0
+0 +++ DTMAX  =    0.01    (Maximum error on mag. field over a step)
+0 SXLUZE event      1 adds primary XYZ = (   -0.0944,   -0.0001,   -0.8114)
+0 SXLUZE event      2 adds primary XYZ = (   -0.1052,    0.0005,   -0.7616)
+ SXSAVE. ***** FATAL error *****
+     Track   950031. Error in length, ITYPE is    1 from STC  length is     40.026 should be GT    40.136
+ Number of events read :      400
+ Type of events read, IGENER =  0 :
+    Summary Routine not set up for this IGENER
+  NUMBER OF EVENTS WRITTEN             :        401
+                  0 Number of errors
+  ** STSUM ** End of the run after  400 events processed through TPC module.
+          Number of events processed             :        400
+ # events processed:                                     400
+ ***** DATA CARD CONTENT     C-- Scale individual detector's errors                                          
+0Error scaling factors for VD        1.00    1.20    1.00    1.00    1.00
+0Error scaling factors for ID        1.03    1.00    1.00    1.04    1.04
+0Error scaling factors for TPC       0.85    0.81    1.00    0.81    0.85
+0Error scaling factors for OD        1.00    0.75    1.00    0.40    1.00
+0Error scaling factors for IDT       0.92    0.25    0.22    1.00    1.00
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+  SIGN ERROR IN EMMEXQ INVERSE                   COVARIANCE MATRIX 
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+  SIGN ERROR IN EMMEXQ INVERSE                   COVARIANCE MATRIX 
+ ERROR: FK3TRK called from FSTKFT has not
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+ ERROR: FK3TRK called from FSTKFT has not
+ ERROR: FK3TRK called from FSTKFT has not
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+ ERROR: FK3TRK called from FSTKFT has not
+  FKTFIT(TKF) : error in FKWGMN
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+ ERROR: FK3TRK called from FSTKFT has not
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+       ***** CERN G100 PROB ERROR G100.1: N =      0 < 1
+ EICHK ERROR CODES :
+ # of ERRORS: Tanagra  Digitisation  Liq#pho    Liq  Gas#pho    Gas            Anyother
+ Number of events processed:      400
+ No. times error at Pointer 3 Lecroy TDC:                        0
+ No. times error at Pointer 4 Lecroy TDC:                        0
+ No. times error of different SLOT at Pointer:                   0
+ ***** ERROR in HROUT : Current Directory must be a RZ file :  
+ H P C data/cluster overfls - dectrg errors         0         0         0         0         0         0
+ H P C gdc errors summary                           0         0         0         0         1         1         1         1
+ H P C fatal gdc errors                             0         0         0         0         0
+ H P C error blocklets                              0         0         0         0         0         0
+ H P C error bits                                   0         0         0         0         0         0
+ H P C data corruption errors                       0         0         0         0         0         0         0         0
+          Number of events processed with TOF data :        400
+ EAEND. *********** SUMMARY OF READOUT ERRORS
+ NUMBER OF ERROR BLOCKLETS FOUND   =    0

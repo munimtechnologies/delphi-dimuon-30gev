@@ -1,0 +1,26 @@
+test_align_with_dropped_event (test_sigana.TestAnalysis.test_align_with_dropped_event) ... ok
+test_analyse_counts (test_sigana.TestAnalysis.test_analyse_counts) ... ok
+test_dimusel_exact_agrees_with_dimusel_selector (test_sigana.TestAnalysis.test_dimusel_exact_agrees_with_dimusel_selector) ... ok
+test_dimusel_exact_all_selected (test_sigana.TestAnalysis.test_dimusel_exact_all_selected) ... ok
+test_dimusel_exact_config_override_and_unknown_key (test_sigana.TestAnalysis.test_dimusel_exact_config_override_and_unknown_key) ... ok
+test_dimusel_exact_respects_nsim (test_sigana.TestAnalysis.test_dimusel_exact_respects_nsim) ... ok
+test_dimusel_exact_thrust_and_d0z0 (test_sigana.TestAnalysis.test_dimusel_exact_thrust_and_d0z0) ... ok
+test_eff_track_all_counts_lost_events (test_sigana.TestAnalysis.test_eff_track_all_counts_lost_events) ... ok
+test_eff_track_all_respects_nsim (test_sigana.TestAnalysis.test_eff_track_all_respects_nsim) ... ok
+test_hemi_grid_matches_btagcal (test_sigana.TestAnalysis.test_hemi_grid_matches_btagcal) ... ok
+test_hemi_no_valid_hemisphere_is_untagged (test_sigana.TestAnalysis.test_hemi_no_valid_hemisphere_is_untagged) ... ok
+test_hemi_tag_matches_dimusel_rule (test_sigana.TestAnalysis.test_hemi_tag_matches_dimusel_rule) ... ok
+test_hemi_thrust_sample_for_rho_d (test_sigana.TestAnalysis.test_hemi_thrust_sample_for_rho_d) ... ok
+test_match_and_mass (test_sigana.TestAnalysis.test_match_and_mass) ... ok
+test_rho_d (test_sigana.TestAnalysis.test_rho_d) ... ok
+test_thrust_cut_matches_dimusel (test_sigana.TestAnalysis.test_thrust_cut_matches_dimusel) ... ok
+test_wrong_charge_not_matched (test_sigana.TestAnalysis.test_wrong_charge_not_matched) ... ok
+test_parse_lines_from_fortran_format (test_sigana.TestParse.test_parse_lines_from_fortran_format) ... ok
+test_background_muon_not_signal (test_sigana.TestTruth.test_background_muon_not_signal) ... ok
+test_fadgen_roundtrip (test_sigana.TestTruth.test_fadgen_roundtrip) ... ok
+test_signal_muons_through_fsr_copy (test_sigana.TestTruth.test_signal_muons_through_fsr_copy) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.093s
+
+OK

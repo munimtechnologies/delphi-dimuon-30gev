@@ -1,0 +1,19 @@
+total 237984
+drwxr-xr-x 2 delphi delphi      4096 Dec 12 01:15 .
+drwxrwxrwt 1 delphi delphi      4096 Dec 12 01:14 ..
+-rw-r--r-- 1 delphi delphi     10829 Dec 12 01:13 delana.tit
+-rwxr-xr-x 1 delphi delphi  28279768 Dec 12 01:13 delana43.exe
+-rw-r--r-- 1 delphi delphi      1725 Dec 12 01:13 delsimrn.out88
+-rw-r--r-- 1 delphi delphi     11200 Dec 12 01:13 igtots.logn
+-rw-r--r-- 1 delphi delphi    579588 Dec 12 01:15 main.log
+-rw-r--r-- 1 delphi delphi   2295768 Dec 12 01:08 my_events.fadgen
+-rw-r--r-- 1 delphi delphi      2186 Dec 12 00:38 my_events.fadgen.orig.json
+-rw-r--r-- 1 delphi delphi    343532 Dec 11 22:38 prerun.log
+-rw-r--r-- 1 delphi delphi     59037 Dec 12 01:14 scanlist.sumr
+-rw-r--r-- 1 delphi delphi  30474240 Dec 12 01:14 simana.fadana
+-rw-r--r-- 1 delphi delphi 153507840 Dec 12 01:13 simana.fadsim
+-rw-r--r-- 1 delphi delphi   9384960 Dec 12 01:15 simana.sdst
+-rw-r--r-- 1 delphi delphi     11282 Dec 12 01:08 simlocal.title
+-rw-r--r-- 1 delphi delphi     11282 Dec 11 22:38 simlocal_edit.title
+-rwxr-xr-x 1 delphi delphi  18656960 Dec 12 01:08 simrun36
+-rw-r--r-- 1 delphi delphi     28981 Dec 12 01:14 survey.sumr

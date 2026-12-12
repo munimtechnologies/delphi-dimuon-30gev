@@ -1,0 +1,285 @@
+               PA.SSTC            NB  33
+ %PHDST-I-CREPDS, End of DES-file compilation
+  
+
+    +---------------------------------------------+
+    | Fold=1 MCBS=1 Sigma's= 0.0150 0.0010 0.7000 |
+    +---------------------------------------------+
+
+   -1001/     2--I-VDMCBS: 3 PV is at  -0.1052   0.0005  -0.7616               
+   -1001/     2--I-VDMCBS: 4 XYZV is at  -0.1177   0.0004  -0.4914             
+   -1001/     3--I-VDMCBS: 3 PV is at  -0.1228   0.0014  -1.3102               
+   -1001/     3--I-VDMCBS: 4 XYZV is at  -0.1347   0.0007  -1.4658             
+   -1001/     4--I-VDMCBS: 3 PV is at  -0.1114  -0.0002  -1.0569               
+   -1001/     4--I-VDMCBS: 4 XYZV is at  -0.1300  -0.0020  -1.9588             
+   -1001/     5--I-VDMCBS: 3 PV is at  -0.0937   0.0004   0.0773               
+   -1001/     5--I-VDMCBS: 4 XYZV is at  -0.0824   0.0005   2.1127             
+   -1001/     6--I-VDMCBS: 3 PV is at  -0.1054  -0.0005   0.5374               
+   -1001/     6--I-VDMCBS: 4 XYZV is at  -0.0965  -0.0010  -0.1780             
+   -1001/     7--I-VDMCBS: 3 PV is at  -0.1010  -0.0007  -1.7767               
+   -1001/     7--I-VDMCBS: 4 XYZV is at  -0.0991  -0.0023  -2.2951             
+   -1001/     8--I-VDMCBS: 3 PV is at  -0.0766   0.0003  -1.0403               
+ This message will be supressed in future
+   -1001/     8--I-VDMCBS: 4 XYZV is at  -0.0758   0.0011   0.0919             
+ This message will be supressed in future
+       ***** CERN G100 PROB ERROR G100.2: X =    -1.6648297310E+00 < 0
+
+ --> PXIVHAD (MAMMOTH) :
+ --> THE INCOMING TRACK WHICH WOULD BE
+ --> DROPPED NOW IS NOT THE PSEUDO-PA !
+ --> THE PA, PXPHOT-CODE IS  :       25866        -122
+ --> SKIP !!!!
+       ***** CERN G100 PROB ERROR G100.2: X =    -4.1395549774E+00 < 0
+>>>   DCELEP: -1001    17 WARN-UNEXPECTED CHARGE CODE                  
+>>>   DCELEP: -1001    17 WARN-UNEXPECTED CHARGE CODE      60       1  
+>>>   DCELEP: -1001    20 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          20
+>>>   DCELEP: -1001    23 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          23
+       ***** CERN G100 PROB ERROR G100.2: X =    -5.1837224960E+00 < 0
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+>>>   DCELEP: -1001    35 WARN-E-CODE    103                           
+>>>   DCELEP: -1001    43 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          43
+       ***** CERN G100 PROB ERROR G100.2: X =    -2.6902570724E+00 < 0
+ EVUATK-E:  -1001/    53 Hit   14 is not associated to track   12
+>>>   DCELEP: -1001    63 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          63
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+>>>   DCELEP: -1001    75 WARN-PV PROBLEM - NO SECONDARY               
+>>>   DCELEP: -1001    78 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          78
+>>>   DCELEP: ERROR REPORTING WILL BE SUPRESSED
+>>>   DCELEP: -1001    88 WARN-PV PROBLEM - NO SECONDARY               
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001          88
+ EVUATK-E:  -1001/   106 Hit   25 is not associated to track   16
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RFMAIN: Sign error in matrix inverse!
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ EVCFIT:possible missing strip info
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         136
+       ***** CERN G100 PROB ERROR G100.2: X =    -1.1126796007E+00 < 0
+ EVUATK-E:  -1001/   153 Hit   66 is not associated to track   15
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         155
+ EVCFIT:possible missing strip info
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         169
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ RBMAIN: Error in calculation of ATB!
+ Undefined coordinates
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         241
+       ***** CERN G100 PROB ERROR G100.2: X =    -6.1122546196E+00 < 0
+ EVUATK-E:  -1001/   248 Hit   51 is not associated to track   16
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         280
+
+ --> PXIVHAD (MAMMOTH) :
+ --> THE INCOMING TRACK WHICH WOULD BE
+ --> DROPPED NOW IS NOT THE PSEUDO-PA !
+ --> THE PA, PXPHOT-CODE IS  :       28093        -122
+ --> SKIP !!!!
+       ***** CERN G100 PROB ERROR G100.2: X =    -1.2076413631E+00 < 0
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         325
+ EVUATK-E:  -1001/   330 Hit   19 is not associated to track   11
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         339
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         344
+ EVUATK-E:  -1001/   353 Hit   17 is not associated to track   16
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         359
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         373
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         375
+ STORPA:FIRST LPA IS 0 FOR EVT:       -1001         392
+ %PHDST-I-PHQUES, system End-Of-File
+ %PHDST-I-PHPERI, close file simana.fadana
+  
+ %PHDST-I-PHENDO, END OF WORK with disk file ( stream 1 )
+                  "simana.sdst"
+                  Total of          401  d/s saved
+  
+ %PHDST-I-PHPERI, close file simana.sdst
+   1. Total number  of input events     400
+   2. Number of SOR or SOS  records       1
+   3. Hadronic  Z0  selected events     399
+   4.  //      Team4 cut     events     397
+   5.  //      open  cut     events     399
+   6.  //      Ch   tr P>0.2 events     393
+   7.  //      Ch   tr P>0.4 events     388
+   8.  //      Ch+N tr P>0.2 events     376
+   9.  //      Ch+N tr P>0.4 events     370
+  10. Tagged Mu (P>3 Gev) in events     866
+  11. Events with tagged Muons          397
+  12. Number of STL Muons in events     800
+  13. Number of all Muons in events     979
+  14. Muons identified as thight        566
+  15. Muons identified as standard      679
+  16. Muons identified as loose         786
+  17. Muons identified by HAC only      642
+  18. Tagged El (P>3 Gev) in events     981
+  19. Events with tagged Electrons      382
+  20. Number of STL Elect.in events    1705
+  21. Number of ST  Elect.in events     105
+  22. Number of all Elect.in events    2254
+  23. Elect. identified as loose        692
+  24. Elect. identified as standard     467
+  25. Elect. identified as thight        88
+  26. Kaons identified as loose         660
+  27. Kaons identified as standard      497
+  28. Kaons identified as thight        423
+  29. Protons identified as loose       421
+  30. Protons identified as thight      321
+  31. Protons identified as loose       251
+
+ MZEND.   Usage statistics for  3 dynamic stores.
+
+   Map of store  0 /PHDST/ 
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1        61     57694   1400006     401     0     0     0     0
+    2 QDIV2    1 1   1369344         0   1400006       0     0     0     0     0
+    3 RUN_DATA 0 1   1369344     15519    300000       0     0     0     0     0
+   20 system   1 8   1400006     14040   1400006       0     0    12     0     0
+
+   Map of store  1 /PAWC/  
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         2         0     99585       0     0     0     0     0
+    2 QDIV2    1 1     99185      1080     99585       0     0     0     0     0
+   20 system   1 8     99585       111     99585       0     0     0     0     0
+
+   Map of store  2 /PHMSTO/
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1         1     22756     99603     400     0     0     0     0
+    2 QDIV2    1 1     99203         0     99603       0     0     0     0     0
+   20 system   1 8     99603       111     99603       0     0     0     0     0
+ %PHDST-I-PHEND, Processed         1 Files
+ %PHDST-I-PHEND, Processed       402 Records
+ %PHDST-I-PHEND, Processed       401 Selected records
+ %PHDST-I-PHEND, Processed       400 DST records
+ %PHDST-I-PHEND, Processed       400 Selected DST records
+  
+ %PHDST-I-PHEND, Written           1 Files
+ %PHDST-I-PHEND, Written         401 Records
+
+ %PHDST-I-TIMING, total time     :   20.300 sec
+ %PHDST-I-TIMING, initialisation :    0.000 sec
+ %PHDST-I-TIMING, longest event  :    1.000 sec
+ %PHDST-I-TIMING, termination    :    0.000 sec
+## INFO ::  
+## INFO :: RunShortDST:: started  Sat Dec 12 01:14:46 2026
+## INFO :: RunShortDST:: finished Sat Dec 12 01:15:07 2026
+## INFO :: 
+
+*************************************************
+***
+*** Running on 4bd9b95884b1
+*** Started at  Sat Dec 12 01:08:26 2026
+*** Finished at Sat Dec 12 01:15:07 2026
+***
+*************************************************
+

@@ -1,0 +1,76 @@
+0 is taken from ShortDST) - .TRUE. 
+  IFJETS (Jets are used for IP sign determination)  - .TRUE. 
+  IFSPOT (Use beamspot in the primary vertex fit)   - .TRUE. 
+  ----------------------------------------------- 
+  | Start of impact parameter resolution fixing | 
+  | Prepared by:                                | 
+  |          G.Borisov  (Serpukhov/IHEP)        | 
+  |          C.Mariotti (CERN and INFN-Torino)  | 
+  | (Description in  DELPHI Note 95-142)        | 
+  | Last update:   10-sep-1997                  | 
+  ----------------------------------------------- 
+ BBCRSZ - start of fixing routine for resolution in Z
+  AAK0LS - Search of V0's is started
+  AAK0LS - Information on V0's is taken from ShortDST.
+ PHOPEN. Cannot open file P94C2FMC.710 on LUN           49
+ PHOPEN. Cannot open file P94C2FMC.703 on LUN           49
+ PHOPEN. Cannot open file P94C2FMC.701 on LUN           49
+ PHOPEN. Cannot open file P94C2FMC.612 on LUN           49
+ PHOPEN. Cannot open file P94C2FMC.611 on LUN           49
+  AAOPEN - Open file of type MC:P94C2FMC.610                                                                                                                        
+  AAOPEN - From the default DELPHI directory
+
+
+ %REMCLU-E-REMCLU, NOT TO BE USED FOR YEAR 94C2
+ not running REMCLU for this data set
+
+
+ HADSIGN PACKAGE: DSTTYPE           2  VERSION 94C2
+ HADSIGN PACKAGE: DSTTYPE           2  VERSION 94C2
+ MV2EVT         1         0     -1001         1
+   -1001/     2--I-VDMCBS: 3 PV is at  -0.1052   0.0005  -0.7616               
+   -1001/     2--I-VDMCBS: 4 XYZV is at  -0.0980   0.0013  -1.2261             
+   -1001/     3--I-VDMCBS: 3 PV is at  -0.1228   0.0014  -1.3102               
+   -1001/     3--I-VDMCBS: 4 XYZV is at  -0.1231   0.0013  -0.5336             
+   -1001/     4--I-VDMCBS: 3 PV is at  -0.1114  -0.0002  -1.0569               
+   -1001/     4--I-VDMCBS: 4 XYZV is at  -0.1147   0.0013  -0.2590             
+   -1001/     5--I-VDMCBS: 3 PV is at  -0.0937   0.0004   0.0773               
+   -1001/     5--I-VDMCBS: 4 XYZV is at  -0.1103   0.0009  -0.5992             
+   -1001/     6--I-VDMCBS: 3 PV is at  -0.1054  -0.0005   0.5374               
+   -1001/     6--I-VDMCBS: 4 XYZV is at  -0.1199  -0.0002   1.0779             
+   -1001/     7--I-VDMCBS: 3 PV is at  -0.1010  -0.0007  -1.7767               
+   -1001/     7--I-VDMCBS: 4 XYZV is at  -0.1153  -0.0010  -1.8670             
+   -1001/     8--I-VDMCBS: 3 PV is at  -0.0766   0.0003  -1.0403               
+ This message will be supressed in future
+   -1001/     8--I-VDMCBS: 4 XYZV is at  -0.0753   0.0004  -0.3293             
+ This message will be supressed in future
+ --> CART_P: CALLED FOR NEUTRAL!
+ --> WILL DO CALCULATION WITH P=1 GEV!
+ --> YOU HAVE TO RESCALE IT!!!!!!!
+ MV2EVT       201       200     -1001       201
+ %PHDST-I-PHQUES, system End-Of-File
+ %PHDST-I-PHPERI, close file /tmp/sig/simana.sdst
+
+ MZEND.   Usage statistics for  1 dynamic stores.
+
+   Map of store  0 /PHDST/ 
+   ------------------------
+
+   Division                                        Number of times
+              Kind                Max-size                Garb-coll.
+            Mode    Position      used   allowed   Wiped  user  auto Pushd Redcd
+
+    1 QDIV1    0 1        61     33132   1400006     400     0     0   102     0
+    2 QDIV2    1 1   1391373         0   1400006       0     0     0     0     0
+    3 RUN_DATA 0 1   1391373         0    300000       0     0     0     0     0
+   20 system   1 8   1400006      8119   1400006       0     0     0     0     0
+ %PHDST-I-PHEND, Processed         1 Files
+ %PHDST-I-PHEND, Processed       401 Records
+ %PHDST-I-PHEND, Processed       400 Selected records
+ %PHDST-I-PHEND, Processed       400 DST records
+ %PHDST-I-PHEND, Processed       400 Selected DST records
+
+ %PHDST-I-TIMING, total time     :    1.100 sec
+ %PHDST-I-TIMING, initialisation :    0.000 sec
+ %PHDST-I-TIMING, longest event  :    1.000 sec
+ %PHDST-I-TIMING, termination    :    0.000 sec

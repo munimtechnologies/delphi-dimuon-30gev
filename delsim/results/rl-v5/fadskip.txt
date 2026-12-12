@@ -1,0 +1,4 @@
+FADSKIP: version=0.1.0 result=OK dropped_position=69 original_event=69 entries=110 events_after=461 also=fadgen_V.fort26
+FADSKIP: version=0.1.0 result=OK dropped_position=69 original_event=70 entries=121 events_after=460 also=fadgen_V.fort26
+FADSKIP: version=0.1.0 result=OK dropped_position=69 original_event=71 entries=69 events_after=459 also=fadgen_V.fort26
+FADSKIP: version=0.1.0 result=OK dropped_position=69 original_event=72 entries=89 events_after=458 also=fadgen_V.fort26

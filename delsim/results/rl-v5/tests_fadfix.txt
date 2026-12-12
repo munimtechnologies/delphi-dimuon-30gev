@@ -1,0 +1,38 @@
+test_fallback_drops_excitation (test_fadfix.TestCode.test_fallback_drops_excitation) ... ok
+test_forced_codes (test_fadfix.TestCode.test_forced_codes) ... ok
+test_known_codes_unchanged (test_fadfix.TestCode.test_known_codes_unchanged) ... ok
+test_known_table_spot_checks (test_fadfix.TestCode.test_known_table_spot_checks) ... ok
+test_no_mapping_is_none (test_fadfix.TestCode.test_no_mapping_is_none) ... ok
+test_renames_keep_sign (test_fadfix.TestCode.test_renames_keep_sign) ... ok
+test_cli_in_place (test_fadfix.TestFile.test_cli_in_place) ... FADFIX: version=0.1.0 result=OK events=2 decayed_entries=4 changed=2 forced=[] changes={"-9000211->-10211": {"first_event": 2, "n": 1}, "9010221->10221": {"first_event": 1, "n": 1}} unmapped={"99": {"first_event": 2, "n": 1}}
+FADFIX: version=0.1.0 result=FAILED file ended without end marker (file left unchanged)
+ok
+test_everything_but_the_code_is_untouched (test_fadfix.TestFile.test_everything_but_the_code_is_untouched) ... ok
+test_forced_second_pass (test_fadfix.TestFile.test_forced_second_pass) ... ok
+test_idempotent (test_fadfix.TestFile.test_idempotent) ... ok
+test_malformed_raises (test_fadfix.TestFile.test_malformed_raises) ... ok
+test_only_decayed_entries_change (test_fadfix.TestFile.test_only_decayed_entries_change) ... ok
+test_drop_each (test_fadskip.TestDrop.test_drop_each) ... ok
+test_drop_out_of_range (test_fadskip.TestDrop.test_drop_out_of_range) ... ok
+test_dump_and_census (test_fadskip.TestDrop.test_dump_and_census) ... ok
+test_entries (test_fadskip.TestParse.test_entries) ... ok
+test_malformed (test_fadskip.TestParse.test_malformed) ... ok
+test_records (test_fadskip.TestParse.test_records) ... ok
+test_same_event (test_fadskip.TestParse.test_same_event) ... ok
+test_drop_both_files (test_fadskip.TestRun.test_drop_both_files) ... FADSKIP: version=0.1.0 result=OK dropped_position=2 original_event=2 entries=4 events_after=2 also=fadgen_V.fort26
+ok
+test_refuses_and_leaves_files (test_fadskip.TestRun.test_refuses_and_leaves_files) ... FADSKIP: version=0.1.0 result=FAILED no event 9 in a file of 3 events (files left unchanged)
+FADSKIP: version=0.1.0 result=FAILED record 2 is not the same event in --file and --also (files left unchanged)
+FADSKIP: version=0.1.0 result=FAILED --also has 2 events, --file has 3 (files left unchanged)
+FADSKIP: version=0.1.0 result=FAILED [Errno 2] No such file or directory: '/tmp/mv2-fadskip-test-pkui1z1v/nope' (files left unchanged)
+ok
+test_second_drop_keeps_original_numbers (test_fadskip.TestRun.test_second_drop_keeps_original_numbers) ... FADSKIP: version=0.1.0 result=OK dropped_position=1 original_event=1 entries=3 events_after=2 also=fadgen_V.fort26
+FADSKIP: version=0.1.0 result=OK dropped_position=2 original_event=3 entries=1 events_after=1 also=fadgen_V.fort26
+ok
+test_without_also (test_fadskip.TestRun.test_without_also) ... FADSKIP: version=0.1.0 result=OK dropped_position=3 original_event=3 entries=1 events_after=2 also=None
+ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.012s
+
+OK

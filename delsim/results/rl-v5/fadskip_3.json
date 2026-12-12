@@ -1,0 +1,31 @@
+{
+ "also": "fadgen_V.fort26",
+ "census": {
+  "final_K1_1": {
+   "13": 4,
+   "130": 1,
+   "14": 2,
+   "211": 10,
+   "22": 9
+  },
+  "for_delsim_K1_4": {
+   "310": 3
+  },
+  "max_abs_p": 45.59379959106445,
+  "n_entries": 69,
+  "not_finite": 0,
+  "status_counts": {
+   "1": 26,
+   "11": 20,
+   "21": 20,
+   "4": 3
+  }
+ },
+ "code_differences_file_vs_also": 0,
+ "dropped_position": 69,
+ "events_after": 459,
+ "events_before": 460,
+ "file": "my_events.fadgen",
+ "original_event": 71,
+ "tool": "mv2 fadskip 0.1.0"
+}
