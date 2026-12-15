@@ -1,0 +1,388 @@
+{
+ "N_exp_held": false,
+ "P1": {
+  "P1": "PASS",
+  "files_listed": 429,
+  "files_ok": 429,
+  "files_ok_of_listed": 429,
+  "files_seen": 429,
+  "fraction_ok": 1.0,
+  "listed_but_not_run": 0,
+  "per_slice": {
+   "y94s01": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s02": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s03": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s04": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s05": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s06": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s07": {
+    "files_ok": 54,
+    "files_run": 54
+   },
+   "y94s08": {
+    "files_ok": 51,
+    "files_run": 51
+   }
+  }
+ },
+ "P2": {
+  "N_had_btagcal": 1210467,
+  "N_had_dimusel": 1210467,
+  "N_had_used": 1210467,
+  "P2": "PASS",
+  "window": [
+   1020000.0,
+   1380000.0
+  ]
+ },
+ "P3": {
+  "P3": "NOT GRADABLE",
+  "grid_point": null,
+  "per_slice": {}
+ },
+ "P4": {
+  "P4": "PASS",
+  "data_spectra_checked": 53,
+  "non_null_window_bins": 0,
+  "problems": [],
+  "window_bins_checked": 73458
+ },
+ "P6": {
+  "P6": "PASS",
+  "eff_had_D": 0.829719,
+  "from": "dimusel",
+  "mc_cutflow": {
+   "events": 231429,
+   "hadronic": 192021,
+   "ihad4": 221172,
+   "nctr4": 221172,
+   "thrust": 192021
+  }
+ },
+ "P7": {
+  "N_Z_D": 1458888.2,
+  "P7": "PASS",
+  "window": [
+   1232000.0,
+   1568000.0
+  ]
+ },
+ "amendment": "0.54",
+ "analysis_versions": {
+  "dimusel": "mv2 dimusel 0.3.0"
+ },
+ "btag": {
+  "B1": "FAIL",
+  "B2": "NOT GRADABLE",
+  "B3": "NOT GRADABLE",
+  "B4": "NOT GRADABLE",
+  "D7": "NOT GRADABLE",
+  "btagcal_reported_wp": null,
+  "e_b_by_wp": {
+   "0.0001": 0.35219,
+   "0.0003": 0.394809,
+   "0.001": 0.447123,
+   "0.003": 0.502687,
+   "0.01": 0.576834,
+   "0.03": 0.65788,
+   "0.1": 0.767498,
+   "0.3": 0.888487,
+   "1e-05": 0.278578,
+   "3e-05": 0.31189
+  },
+  "e_b_err_by_wp": {
+   "0.0001": 0.000975,
+   "0.0003": 0.000973,
+   "0.001": 0.000969,
+   "0.003": 0.000964,
+   "0.01": 0.000955,
+   "0.03": 0.000945,
+   "0.1": 0.000943,
+   "0.3": 0.001046,
+   "1e-05": 0.000978,
+   "3e-05": 0.000976
+  },
+  "e_b_mc_by_wp": {
+   "0.0001": 0.358282,
+   "0.0003": 0.397354,
+   "0.001": 0.450533,
+   "0.003": 0.50548,
+   "0.01": 0.580312,
+   "0.03": 0.661437,
+   "0.1": 0.770276,
+   "0.3": 0.887465,
+   "1e-05": 0.28395,
+   "3e-05": 0.316973
+  },
+  "event_eff_b_by_wp": {
+   "0.0001": 0.580342,
+   "0.0003": 0.633744,
+   "0.001": 0.694327,
+   "0.003": 0.75268,
+   "0.01": 0.82093,
+   "0.03": 0.882954,
+   "0.1": 0.945943,
+   "0.3": 0.987565,
+   "1e-05": 0.479551,
+   "3e-05": 0.526505
+  },
+  "grid_point": null,
+  "note": "no grid interval reaches a 38 % event-level b efficiency",
+  "purity_single_by_wp": {
+   "0.0001": 0.937342,
+   "0.0003": 0.913728,
+   "0.001": 0.879365,
+   "0.003": 0.835366,
+   "0.01": 0.770175,
+   "0.03": 0.685781,
+   "0.1": 0.558454,
+   "0.3": 0.406185,
+   "1e-05": 0.967576,
+   "3e-05": 0.956769
+  },
+  "w_h": null,
+  "w_h_crossings": []
+ },
+ "counts": {
+  "M1": "FAIL (high)",
+  "M1_consequence": {
+   "eff_sel_scale": 1.0,
+   "rel_syst_on_N_exp": 0.347363
+  },
+  "M1_rate_data": 0.267864,
+  "M1_rate_mc": 0.228225,
+  "R_mu": 1.173682,
+  "R_mu_stat_err": 0.005973,
+  "V1": "PASS",
+  "V1_fraction_ihad4_given_nctr4_ge5": 0.959836,
+  "V1_mc_info": 0.976662,
+  "V4b": "PASS",
+  "V4b_rate_data": 0.380104,
+  "V4b_rate_mc": 0.313485,
+  "V4b_ratio": 1.212514,
+  "data": {
+   "events": 5753343,
+   "had": 1210467,
+   "had_with_P": 301093,
+   "ihad4": 1400252,
+   "mu_any_p2_ihad4": 532242,
+   "mu_sel_any": 324240,
+   "mu_sel_std": 76161,
+   "n_files": 429,
+   "nctr4_ge5": 1458845,
+   "nctr4_ge5_ihad4": 1400252
+  },
+  "f_standard_data": 0.234891,
+  "f_standard_mc": 0.267456,
+  "mc": {
+   "events": 231429,
+   "had": 192021,
+   "had_with_P": 44395,
+   "ihad4": 221172,
+   "mu_any_p2_ihad4": 69334,
+   "mu_sel_any": 43824,
+   "mu_sel_std": 11721,
+   "n_files": 80,
+   "nctr4_ge5": 226457,
+   "nctr4_ge5_ihad4": 221172
+  }
+ },
+ "data_hadronic_cutflow_per_slice": {
+  "y94s01": {
+   "events": 739833,
+   "hadronic": 147674,
+   "ihad4": 172290,
+   "nctr4": 172290,
+   "thrust": 147674
+  },
+  "y94s02": {
+   "events": 741637,
+   "hadronic": 144723,
+   "ihad4": 167445,
+   "nctr4": 167445,
+   "thrust": 144723
+  },
+  "y94s03": {
+   "events": 723939,
+   "hadronic": 155059,
+   "ihad4": 178531,
+   "nctr4": 178531,
+   "thrust": 155059
+  },
+  "y94s04": {
+   "events": 723832,
+   "hadronic": 154766,
+   "ihad4": 178843,
+   "nctr4": 178843,
+   "thrust": 154766
+  },
+  "y94s05": {
+   "events": 700805,
+   "hadronic": 150851,
+   "ihad4": 174626,
+   "nctr4": 174626,
+   "thrust": 150851
+  },
+  "y94s06": {
+   "events": 722679,
+   "hadronic": 156644,
+   "ihad4": 181139,
+   "nctr4": 181139,
+   "thrust": 156644
+  },
+  "y94s07": {
+   "events": 722616,
+   "hadronic": 154330,
+   "ihad4": 178431,
+   "nctr4": 178431,
+   "thrust": 154330
+  },
+  "y94s08": {
+   "events": 678002,
+   "hadronic": 146420,
+   "ihad4": 168947,
+   "nctr4": 168947,
+   "thrust": 146420
+  }
+ },
+ "held": false,
+ "held_reason": null,
+ "period": "y94",
+ "spectra": {
+  "bad_config": [],
+  "done": [
+   "y94s01/hemi_w1e-2 rc=0",
+   "y94s02/hemi_w1e-2 rc=0",
+   "y94s03/hemi_w1e-2 rc=0",
+   "y94s04/hemi_w1e-2 rc=0",
+   "y94s05/hemi_w1e-2 rc=0",
+   "y94s06/hemi_w1e-2 rc=0",
+   "y94s07/hemi_w1e-2 rc=0",
+   "y94s08/hemi_w1e-2 rc=0",
+   "y94mc01/hemi_w1e-2 rc=0",
+   "y94/hemi_w1e-2 combine rc=0",
+   "y94s01/hemi_w3e-3 rc=0",
+   "y94s02/hemi_w3e-3 rc=0",
+   "y94s03/hemi_w3e-3 rc=0",
+   "y94s04/hemi_w3e-3 rc=0",
+   "y94s05/hemi_w3e-3 rc=0",
+   "y94s06/hemi_w3e-3 rc=0",
+   "y94s07/hemi_w3e-3 rc=0",
+   "y94s08/hemi_w3e-3 rc=0",
+   "y94mc01/hemi_w3e-3 rc=0",
+   "y94/hemi_w3e-3 combine rc=0",
+   "y94s01/hemi_w1e-3 rc=0",
+   "y94s02/hemi_w1e-3 rc=0",
+   "y94s03/hemi_w1e-3 rc=0",
+   "y94s04/hemi_w1e-3 rc=0",
+   "y94s05/hemi_w1e-3 rc=0",
+   "y94s06/hemi_w1e-3 rc=0",
+   "y94s07/hemi_w1e-3 rc=0",
+   "y94s08/hemi_w1e-3 rc=0",
+   "y94mc01/hemi_w1e-3 rc=0",
+   "y94/hemi_w1e-3 combine rc=0",
+   "y94s01/hemi_w3e-4 rc=0",
+   "y94s02/hemi_w3e-4 rc=0",
+   "y94s03/hemi_w3e-4 rc=0",
+   "y94s04/hemi_w3e-4 rc=0",
+   "y94s05/hemi_w3e-4 rc=0",
+   "y94s06/hemi_w3e-4 rc=0",
+   "y94s07/hemi_w3e-4 rc=0",
+   "y94s08/hemi_w3e-4 rc=0",
+   "y94mc01/hemi_w3e-4 rc=0",
+   "y94/hemi_w3e-4 combine rc=0",
+   "y94s01/hemi_w1e-4 rc=0",
+   "y94s02/hemi_w1e-4 rc=0",
+   "y94s03/hemi_w1e-4 rc=0",
+   "y94s04/hemi_w1e-4 rc=0",
+   "y94s05/hemi_w1e-4 rc=0",
+   "y94s06/hemi_w1e-4 rc=0",
+   "y94s07/hemi_w1e-4 rc=0",
+   "y94s08/hemi_w1e-4 rc=0",
+   "y94mc01/hemi_w1e-4 rc=0",
+   "y94/hemi_w1e-4 combine rc=0"
+  ],
+  "skipped_for_time": []
+ },
+ "steps": {
+  "combine": {
+   "n": 8,
+   "rc": 0,
+   "s": 0.4
+  },
+  "count_pass_s": 375.0,
+  "y94mc01": {
+   "btagcal_rc": 0,
+   "btagcal_s": 6.4,
+   "dimusel_rc": 0,
+   "dimusel_s": 205.8
+  },
+  "y94s01": {
+   "btagcal_rc": 0,
+   "btagcal_s": 11.8,
+   "dimusel_rc": 0,
+   "dimusel_s": 189.5
+  },
+  "y94s02": {
+   "btagcal_rc": 0,
+   "btagcal_s": 10.9,
+   "dimusel_rc": 0,
+   "dimusel_s": 179.8
+  },
+  "y94s03": {
+   "btagcal_rc": 0,
+   "btagcal_s": 10.5,
+   "dimusel_rc": 0,
+   "dimusel_s": 198.0
+  },
+  "y94s04": {
+   "btagcal_rc": 0,
+   "btagcal_s": 11.4,
+   "dimusel_rc": 0,
+   "dimusel_s": 203.1
+  },
+  "y94s05": {
+   "btagcal_rc": 0,
+   "btagcal_s": 11.7,
+   "dimusel_rc": 0,
+   "dimusel_s": 203.2
+  },
+  "y94s06": {
+   "btagcal_rc": 0,
+   "btagcal_s": 13.1,
+   "dimusel_rc": 0,
+   "dimusel_s": 214.1
+  },
+  "y94s07": {
+   "btagcal_rc": 0,
+   "btagcal_s": 11.3,
+   "dimusel_rc": 0,
+   "dimusel_s": 215.8
+  },
+  "y94s08": {
+   "btagcal_rc": 0,
+   "btagcal_s": 10.7,
+   "dimusel_rc": 0,
+   "dimusel_s": 190.3
+  }
+ },
+ "tool": "mv2 prodana 0.1.0"
+}

@@ -1,0 +1,5 @@
+/out/tests_ana.txt:Ran 29 tests in 2.794s
+/out/tests_ana.txt:OK
+/out/tests_prodana.txt:test_none_skipped_and_no_crossing (test_prodana.TestInterp.test_none_skipped_and_no_crossing) ... ok
+/out/tests_prodana.txt:Ran 18 tests in 0.056s
+/out/tests_prodana.txt:OK
