@@ -1,0 +1,22 @@
+{
+  "name": "dimu-y95-prod-v1",
+  "kind": "compete",
+  "workdir": "E:/MV2-Pursuit/work/20261216T010643Z-science/prod95",
+  "image": "python:3.12",
+  "setup": ["(apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq proot > /dev/null 2>&1); command -v proot || echo 'proot not installed by apt (delphi_rootless.sh will try the release binary)'"],
+  "run": [
+    "cd /work && date +%s > /out/t0.txt && mkdir -p /out/a_grade /out/a_logs /out/b_spectra && sed -i 's/\\r$//' fetch95.sh pointgrade.py test_pointgrade.py && bash -n fetch95.sh && bash fetch95.sh > /out/a_logs/fetch.txt 2>&1; rc=$?; cut -c1-300 /out/a_logs/fetch.txt | grep -vE '^PIN OK' | tail -n 60; exit $rc",
+    "cd /work/ana && python -m unittest -v test_dimusel test_btagcal > /out/a_logs/tests_ana.txt 2>&1; r1=$?; cd /work && PRODANA_ANA=/work/ana python -m unittest -v test_prodana > /out/a_logs/tests_prodana.txt 2>&1; r2=$?; POINTGRADE_Y94=/work/y94grade python -m unittest -v test_pointgrade > /out/a_logs/tests_pointgrade.txt 2>&1; r3=$?; grep -E '^Ran |^OK|FAILED|skipped' /out/a_logs/tests_ana.txt /out/a_logs/tests_prodana.txt /out/a_logs/tests_pointgrade.txt; for f in tests_ana tests_prodana tests_pointgrade; do grep -qE '^(FAILED|ERROR)' /out/a_logs/$f.txt && tail -n 60 /out/a_logs/$f.txt; done; if grep -q 'skipped' /out/a_logs/tests_*.txt; then echo 'a test did not run'; exit 5; fi; exit $(( r1 | r2 | r3 ))",
+    "cd /work && python -m py_compile ocipull.py validate.py test_validate.py prodana.py test_prodana.py pointgrade.py test_pointgrade.py ana/dimusel.py ana/btagcal.py > /out/a_logs/compile.txt 2>&1; rc=$?; for f in delphi_rootless.sh delphi_env.sh run_ntuple.sh inner_prod95.sh xrdfix.sh evcap.sh; do bash -n $f >> /out/a_logs/compile.txt 2>&1 || rc=1; done; echo \"syntax rc=$rc\" >> /out/a_logs/compile.txt; cat /out/a_logs/compile.txt; exit $rc",
+    "cd /work && mkdir -p /out/prod && chmod 777 /out/prod && bash delphi_rootless.sh /work/inner_prod95.sh > /out/a_logs/rootless.txt 2>&1; rc=$?; echo \"rootless rc=$rc\" > /out/a_logs/rootless_rc.txt; grep -E '^(OCIPULL|ROOTLESS|DELPHIENV|METHOD|XRDFIX|EVCAP_HOOK|PROD_INNER|PROD_SLICE|PROD_MC):|^PROD_SLICE_|^PROD_MC |inner rc=|FATAL' /out/a_logs/rootless.txt | head -n 80; head -n 20 /out/prod/y95mc01/ntuple/mc_energies.txt 2>/dev/null | sed 's/^/MC_ENERGIES /'; tail -c 1500 /out/a_logs/rootless.txt; exit 0",
+    "cd /work && export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PRODANA_ANA=/work/ana && python prodana.py --period y95 --prod /out/prod --out /out/a_grade --spectra /out/b_spectra --t0-file /out/t0.txt --budget-min 600 > /out/a_logs/prodana.txt 2>&1; rc=$?; grep -E '^PRODANA' /out/a_logs/prodana.txt; tail -c 3000 /out/a_logs/prodana.txt | grep -v '^PRODANA'; for s in y95s01 y95s02 y95s03 y95s04 y95s05 y95mc01; do cp /out/prod/$s/ntuple/runs.txt /out/a_grade/runs_$s.txt 2>/dev/null; done; exit $rc",
+    "cd /work && python pointgrade.py --period y94=/work/y94grade --period y95=/out/a_grade --out /out/a_grade/pointgrade.json > /out/a_logs/pointgrade.txt 2>&1; rc=$?; cat /out/a_logs/pointgrade.txt | cut -c1-900; exit $rc",
+    "cd /out/prod && n=$(find . -name '*.txt.gz' | wc -l); D=/data/mv2-ntuples/dimu-y95-prod-v1; mkdir -p $D && find . -name '*.txt.gz' -exec cp --parents {} $D \\; ; m=$(cd $D && find . -name '*.txt.gz' | wc -l); echo \"NTUPLE_SAVE: in_out=$n in_data=$m dest=$D\"; du -sh $D 2>/dev/null; if [ \"$n\" -gt 0 ] && [ \"$n\" = \"$m\" ]; then find . -name '*.txt.gz' -delete; echo 'NTUPLE_SAVE: removed the .txt.gz copies from /out (kept on the data volume)'; else echo 'NTUPLE_SAVE: counts differ or none; /out copies kept'; fi; exit 0"
+  ],
+  "network": true,
+  "data_urls": [],
+  "data_key": "delphi-al9-rootfs",
+  "cpu": 1,
+  "memory_gb": 2,
+  "timeout_minutes": 720
+}
